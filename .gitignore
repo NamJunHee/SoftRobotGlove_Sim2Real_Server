@@ -1,0 +1,36 @@
+# Ignore heavy weights and model caches
+weights/
+onnx_models/
+onxx/
+trt_cache/
+
+# Ignore recorded outputs, videos, and logs
+data_out_offline_test/
+data_out_slowfast/
+data_out_videonet/
+save_video/
+# log.txt
+*.mp4
+*.png
+*.pt
+*.md
+*.pkl
+*.pth
+
+onnx_models/
+tmp/
+runs/
+logs/**/code/runs
+logs/**/code/ransac_old_code
+logs/**/code/live_test_code
+logs/**/code/projects
+
+# Python cache
+__pycache__/
+*.pyc
+plot/
+
+# IDE or OS files
+.DS_Store
+.vscode/
+.idea/

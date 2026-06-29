@@ -1,0 +1,27 @@
+nohup: ignoring input
+Session : 2026_02_19_11_40_38
+Frames  : 1118
+Weight  : /home/nmail-njh/Sim2Real_Intentions/logs/26_02_2026_23_27_41/weights/38.pt
+Output  : realtime_demo_session1.mp4
+
+Model loaded.
+
+  [  200/1118]   17.9%  pred=None  gt=None
+  [  400/1118]   35.8%  pred=None  gt=None
+  [  600/1118]   53.7%  pred=None  gt=None
+  [  800/1118]   71.6%  pred=None  gt=Release
+  [ 1000/1118]   89.4%  pred=None  gt=None
+
+=======================================================
+[ Results : 2026_02_19_11_40_38 ]
+=======================================================
+  None     | Recall=1.000  Prec=0.900  F1=0.947  (GT=1006)
+  Grasp    | Recall=0.000  Prec=0.000  F1=0.000  (GT=78)
+  Release  | Recall=0.000  Prec=0.000  F1=0.000  (GT=34)
+
+Macro F-1 : 0.3158
+Video saved → realtime_demo_session1.mp4
+Confusion:
+[[1006    0    0]
+ [  78    0    0]
+ [  34    0    0]]

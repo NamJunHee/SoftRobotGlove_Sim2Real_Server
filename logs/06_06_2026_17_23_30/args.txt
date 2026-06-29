@@ -1,0 +1,23 @@
+gpu : 3,4
+batch_size : 16
+log_location : ./logs/
+test_batch_size : 16
+num_workers : 8
+configs_path : default.yml
+epochs : 100
+rand_seed : 101
+test_plot : True
+test_plot_epoch : 1
+test_name : Sim_Noisy_Moves_SlowBranchOnly_TrueOriginal_L16S4_Train
+lstm_len : 16
+default_data_path : /mnt/RobustIntentionData230511
+train_continue : False
+load_pretrained_path : 
+interpret : False
+interpret_type : lime
+use_ransac_depth : False
+train_depth_folder : depth_stereo_recon_ransac_20260511_003819_table_norm_apm002_pr045
+test_depth_folder : depth_recon_ransac_20260511_003819_table_norm_apm002_pr045
+train_slow_depth_folder : depth_stereo_recon_ransac_20260511_003819_table_norm_apm002_pr045
+test_slow_depth_folder : depth_recon_ransac_20260511_003819_table_norm_apm002_pr045
+rand_seed : 101

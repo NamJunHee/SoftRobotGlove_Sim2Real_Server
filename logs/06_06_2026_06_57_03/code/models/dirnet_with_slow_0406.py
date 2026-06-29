@@ -1,0 +1,175 @@
+import torch
+import torch.nn as nn
+from .unet_tcn import UNetTCN_Last_Depth_Cls_Only
+
+# -------------------------------------------------------------
+# Facebook SlowFast Paper - ResNet3D Blocks for SLOW Branch
+# -------------------------------------------------------------
+class BasicBlock3D(nn.Module):
+    """3D ResNet-18 basic block: two 3x3x3 convolutions with residual connection."""
+    expansion = 1
+
+    def __init__(self, in_planes, planes, spatial_stride=1, temporal_stride=1, downsample=None):
+        super(BasicBlock3D, self).__init__()
+        self.conv1 = nn.Conv3d(
+            in_planes, planes,
+            kernel_size=3,
+            stride=(temporal_stride, spatial_stride, spatial_stride),
+            padding=1, bias=False
+        )
+        self.bn1 = nn.BatchNorm3d(planes)
+        self.relu = nn.ReLU(inplace=True)
+        self.conv2 = nn.Conv3d(
+            planes, planes,
+            kernel_size=3,
+            stride=1,
+            padding=1, bias=False
+        )
+        self.bn2 = nn.BatchNorm3d(planes)
+        self.downsample = downsample
+
+    def forward(self, x):
+        identity = x
+        out = self.relu(self.bn1(self.conv1(x)))
+        out = self.bn2(self.conv2(out))
+        if self.downsample is not None:
+            identity = self.downsample(x)
+        out += identity
+        out = self.relu(out)
+        return out
+
+class ResStage(nn.Module):
+    """A stack of BasicBlock3D blocks for one pathway."""
+
+    def __init__(self, in_planes, planes, num_blocks, spatial_stride=1, temporal_stride=1):
+        super(ResStage, self).__init__()
+        downsample = None
+        if spatial_stride != 1 or temporal_stride != 1 or in_planes != planes:
+            downsample = nn.Sequential(
+                nn.Conv3d(in_planes, planes, kernel_size=1,
+                          stride=(temporal_stride, spatial_stride, spatial_stride), bias=False),
+                nn.BatchNorm3d(planes)
+            )
+        layers = [BasicBlock3D(in_planes, planes, spatial_stride, temporal_stride, downsample)]
+        for _ in range(1, num_blocks):
+            layers.append(BasicBlock3D(planes, planes))
+        self.blocks = nn.Sequential(*layers)
+
+    def forward(self, x):
+        return self.blocks(x)
+
+# -------------------------------------------------------------
+# Hybrid Fusion Model (Fast = V3, Slow = Facebook ResNet3D)
+# -------------------------------------------------------------
+class UNetTCN_SlowFast_Cls(nn.Module):
+    """
+    Hybrid Two-stream architecture:
+    1) Fast Branch: Legacy V3 Model (UNet + 3D TCN) for fine-grained motion
+    2) Slow Branch: Facebook SlowFast Paper ResNet3D for macroscopic temporal trajectories
+    """
+    def __init__(self, bilinear=False, tcn_blocks=(1,1,2,3,3), tcn_kernel=(3,1,1), tcn_causal=True, slow_seq_len=16, slow_feat_dim=512, **kwargs):
+        super(UNetTCN_SlowFast_Cls, self).__init__()
+        
+        # 1. FAST BRANCH: The original V3 model (Preserved 100%)
+        # It expects depth image [B, 16, 1, 224, 224] -> outputs 512-dim feature
+        self.fast_branch = UNetTCN_Last_Depth_Cls_Only(
+            bilinear=bilinear, tcn_blocks=tcn_blocks, tcn_kernel=tcn_kernel, tcn_causal=tcn_causal
+        )
+        
+        # 2. SLOW BRANCH: Meta(Facebook) SlowFast ResNet3D Architecture
+        # Input: [B, 1, slow_seq_len, 224, 224] (Notice the permutation required: B, C, T, H, W)
+        in_channels = 1
+        slow_w = 64
+        
+        self.slow_stem = nn.Sequential(
+            nn.Conv3d(in_channels, slow_w, kernel_size=(1, 7, 7),
+                      stride=(1, 2, 2), padding=(0, 3, 3), bias=False),
+            nn.BatchNorm3d(slow_w),
+            nn.ReLU(inplace=True),
+            nn.MaxPool3d(kernel_size=(1, 3, 3), stride=(1, 2, 2), padding=(0, 1, 1))
+        )
+        # ResNet-18 3D Architecture
+        self.slow_res1 = ResStage(64, 64, num_blocks=2, spatial_stride=1, temporal_stride=1)
+        self.slow_res2 = ResStage(64, 128, num_blocks=2, spatial_stride=2, temporal_stride=1)
+        self.slow_res3 = ResStage(128, 256, num_blocks=2, spatial_stride=2, temporal_stride=1)
+        self.slow_res4 = ResStage(256, 512, num_blocks=2, spatial_stride=2, temporal_stride=1)
+        
+        # Spatial Average Pool to keep temporal dimension alive: [B, 512, slow_seq_len, 1, 1]
+        self.slow_spatial_pool = nn.AdaptiveAvgPool3d((slow_seq_len, 1, 1))
+        
+        # -------------------------------------------------------------
+        # TCN Block (Slow) for Macro-trajectories detection
+        # -------------------------------------------------------------
+        self.slow_tcn = nn.Sequential(
+            nn.Conv1d(512, 512, kernel_size=3, padding=2, dilation=2),
+            nn.BatchNorm1d(512),
+            nn.ReLU(inplace=True),
+            nn.Conv1d(512, 512, kernel_size=3, padding=2, dilation=2),
+            nn.BatchNorm1d(512),
+            nn.ReLU(inplace=True),
+            nn.AdaptiveAvgPool1d(1) # Final temporal pooling -> [B, 512, 1]
+        )
+
+        # 3. CAUSAL CONTEXT GATING & FUSION
+        fuse_dim = 1024
+        
+        # Causal Reasoning Gate: Linear layer only, Sigmoid is applied in forward with temperature scaling
+        self.context_gate = nn.Linear(512, 512)
+        
+        # Final classification head
+        self.fusion_cls = nn.Sequential(
+            nn.Linear(fuse_dim, 256),
+            nn.Dropout(0.5),
+            nn.ReLU(),
+            nn.Linear(256, 3)
+        )
+
+    def forward(self, depth, depth_slow=None, get_all=False):
+        """
+        depth: [B, 16, 1, 224, 224] (Fast frames, Dim: B, T, C, H, W)
+        depth_slow: [B, slow_seq_len, 1, 224, 224] (Slow frames, Dim: B, T, C, H, W)
+        """
+        if depth_slow is None:
+            depth_slow = depth
+            
+        # 1. Fast Branch Forward (Original v3 model)
+        # Fast branch expects [B, T, C, H, W]
+        feat_fast = self.fast_branch(depth, return_features=True) # -> [B, 512]
+        
+        # 2. Slow Branch Forward (Facebook ResNet3D + TCN)
+        # 3D Convs expect [B, C, T, H, W]
+        x_slow = depth_slow.transpose(1, 2).contiguous() # -> [B, 1, T_slow, 224, 224]
+        x_slow = self.slow_stem(x_slow)
+        x_slow = self.slow_res1(x_slow)
+        x_slow = self.slow_res2(x_slow)
+        x_slow = self.slow_res3(x_slow)
+        x_slow = self.slow_res4(x_slow)
+        
+        # Spatial pooling only: [B, 512, T_slow, H, W] -> [B, 512, T_slow, 1, 1]
+        x_slow = self.slow_spatial_pool(x_slow)
+        # Squeeze spatial dims to feed into 1D TCN: [B, 512, T_slow]
+        x_slow = x_slow.squeeze(-1).squeeze(-1)
+        
+        # TCN processing for macro-trajectory
+        x_slow = self.slow_tcn(x_slow)                   # -> [B, 512, 1]
+        feat_slow = x_slow.flatten(1)                    # -> [B, 512]
+        
+        # 3. Causal Reasoning Logic (Removed Gating - Simple Concat)
+        # Slow branch (temporal history) decides which Fast motion features are valid
+        gate_logits = self.context_gate(feat_slow)                 # [B, 512]
+        gate = torch.sigmoid(gate_logits)                          # Soft Sigmoid for stable gradient flow (No temperature scaling)
+        # Residual Gating: Give Fast branch minimum 50% strength to survive Slow branch suppression
+
+        # gated_fast = feat_fast * (gate + 0.5) # Element-wise soft gating
+        gated_fast = feat_fast * (gate * 0.9 + 0.1)
+        # gated_fast = feat_fast * gate
+        
+        # 4. Late Fusion & Classification (Direct Concat)
+        feat_fused = torch.cat([gated_fast, feat_slow], dim=1) # [B, 1024]
+        out = self.fusion_cls(feat_fused)
+        
+        return out
+
+    def freeze_reconstruction(self):
+        # Kept for compatibility with training scripts
+        pass

@@ -1,0 +1,15 @@
+Model: M2B-Net + Normalization
+Evaluated Frames: 1080
+Precision: 0.8170, Recall: 0.8986, F1-Score: 0.8475
+
+Model: 3D-ResNet + Normalization
+Evaluated Frames: 1080
+Precision: 0.6988, Recall: 0.7729, F1-Score: 0.7180
+
+Model: DIR-NET
+Evaluated Frames: 1080
+Precision: 0.5970, Recall: 0.6224, F1-Score: 0.5856
+
+Model: VIDEONet
+Evaluated Frames: 1080
+Precision: 0.5243, Recall: 0.5272, F1-Score: 0.4445

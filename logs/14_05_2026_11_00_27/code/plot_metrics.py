@@ -1,0 +1,810 @@
+import os
+from datetime import datetime
+import re
+import matplotlib
+matplotlib.use('Agg')  # Use non-interactive backend for server
+import matplotlib.pyplot as plt
+import numpy as np
+
+def parse_logs(log_path):
+    """Parse logs for line-chart targets.
+    Returns: (f1_data, precision_data, recall_data)
+      - f1_data[dataset_name][epoch] = [class0, class1, class2]
+      - precision_data[dataset_name][epoch] = [class0, class1, class2]
+      - recall_data[dataset_name][epoch] = [class0, class1, class2]
+    """
+    targets = [
+        "Real_Ego_0219_Data_Test",
+        "D435_intention_Real_Ego_HCL_jello_test_unfilled",
+        "D435_intention_Real_Ego_HCL_exopoly_unfilled",
+        "D435_intention_Real_Ego_HCL_pringles_unfilled",
+        "D435_intention_Real_Ego_HCL_multi_objs_unfilled"
+    ]
+    
+    f1_data = {t: {} for t in targets}
+    prec_data = {t: {} for t in targets}
+    recall_data = {t: {} for t in targets}
+    target_lookup = {t.lower(): t for t in targets}
+    
+    current_epoch = None
+    current_test_set = None
+    
+    if not os.path.exists(log_path):
+        print(f"Error: Log file not found at {log_path}")
+        return None, None
+
+    with open(log_path, 'r') as f:
+        for line in f:
+            line = line.strip()
+            
+            epoch_match = re.search(r"Testing : Epoch (\d+)", line)
+            if epoch_match:
+                current_epoch = int(epoch_match.group(1))
+                continue
+            
+            if line.startswith("Test Set :"):
+                raw_name = line.replace("Test Set :", "").strip()
+                current_test_set = target_lookup.get(raw_name.lower(), raw_name)
+                continue
+            
+            if current_epoch is not None and current_test_set in targets:
+                if line.startswith("F-1 Score per class :"):
+                    score_str = line.replace("F-1 Score per class :", "").strip()
+                    score_str = score_str.replace("[", "").replace("]", "")
+                    scores = [float(s) for s in score_str.split() if s]
+                    if len(scores) == 3:
+                        f1_data[current_test_set][current_epoch] = scores
+                
+                elif line.startswith("Precision per class :"):
+                    score_str = line.replace("Precision per class :", "").strip()
+                    score_str = score_str.replace("[", "").replace("]", "")
+                    score_str = score_str.replace("nan", "0.0")
+                    scores = [float(s) for s in score_str.split() if s]
+                    if len(scores) == 3:
+                        prec_data[current_test_set][current_epoch] = scores
+
+                elif line.startswith("Recall per class :"):
+                    score_str = line.replace("Recall per class :", "").strip()
+                    score_str = score_str.replace("[", "").replace("]", "")
+                    score_str = score_str.replace("nan", "0.0")
+                    scores = [float(s) for s in score_str.split() if s]
+                    if len(scores) == 3:
+                        recall_data[current_test_set][current_epoch] = scores
+                    
+    return f1_data, prec_data, recall_data
+
+def parse_logs_all(log_path):
+    """Parse logs and return ALL datasets found (not filtered by targets).
+    Returns: (f1_data, precision_data, recall_data)
+      - f1_data[dataset_name][epoch] = [class0, class1, class2]
+      - precision_data[dataset_name][epoch] = [class0, class1, class2]
+      - recall_data[dataset_name][epoch] = [class0, class1, class2]
+    """
+    f1_data = {}
+    precision_data = {}
+    recall_data = {}
+    current_epoch = None
+    current_test_set = None
+    
+    if not os.path.exists(log_path):
+        print(f"Error: Log file not found at {log_path}")
+        return None, None
+
+    with open(log_path, 'r') as f:
+        for line in f:
+            line = line.strip()
+            
+            epoch_match = re.search(r"Testing : Epoch (\d+)", line)
+            if epoch_match:
+                current_epoch = int(epoch_match.group(1))
+                continue
+            
+            if line.startswith("Test Set :"):
+                raw_name = line.replace("Test Set :", "").strip()
+                if raw_name.lower() == "real_ego_0219_data_test":
+                    current_test_set = "Real_Ego_0219_Data_Test"
+                else:
+                    current_test_set = raw_name
+                continue
+            
+            if current_epoch is not None and current_test_set is not None:
+                if line.startswith("F-1 Score per class :"):
+                    score_str = line.replace("F-1 Score per class :", "").strip()
+                    score_str = score_str.replace("[", "").replace("]", "")
+                    score_str = score_str.replace("nan", "0.0")
+                    scores = [float(s) for s in score_str.split() if s]
+                    
+                    if len(scores) >= 3:
+                        if current_test_set not in f1_data:
+                            f1_data[current_test_set] = {}
+                        f1_data[current_test_set][current_epoch] = scores[:3]
+                
+                elif line.startswith("Precision per class :"):
+                    score_str = line.replace("Precision per class :", "").strip()
+                    score_str = score_str.replace("[", "").replace("]", "")
+                    score_str = score_str.replace("nan", "0.0")
+                    scores = [float(s) for s in score_str.split() if s]
+                    
+                    if len(scores) >= 3:
+                        if current_test_set not in precision_data:
+                            precision_data[current_test_set] = {}
+                        precision_data[current_test_set][current_epoch] = scores[:3]
+
+                elif line.startswith("Recall per class :"):
+                    score_str = line.replace("Recall per class :", "").strip()
+                    score_str = score_str.replace("[", "").replace("]", "")
+                    score_str = score_str.replace("nan", "0.0")
+                    scores = [float(s) for s in score_str.split() if s]
+                    
+                    if len(scores) >= 3:
+                        if current_test_set not in recall_data:
+                            recall_data[current_test_set] = {}
+                        recall_data[current_test_set][current_epoch] = scores[:3]
+                    
+    return f1_data, precision_data, recall_data
+
+def find_best_average_epoch(f1_data, precision_data, recall_data, cases_of_interest):
+    """Find the epoch with the best average F1 across cases_of_interest datasets.
+    Same logic as process_logs.py best_epoch().
+    Returns: (best_epoch_num, best_f1_scores_dict, best_precision_scores_dict, best_recall_scores_dict)
+    """
+    # Collect all epochs present
+    all_epochs = set()
+    for ds in cases_of_interest:
+        if ds in f1_data:
+            all_epochs.update(f1_data[ds].keys())
+    
+    best_average = 0
+    best_epoch_num = 0
+    best_f1_scores = {}
+    best_precision_scores = {}
+    best_recall_scores = {}
+    
+    for epoch in sorted(all_epochs):
+        neutral_sum = 0
+        grasp_sum = 0
+        release_sum = 0
+        count = 0
+        epoch_f1 = {}
+        epoch_prec = {}
+        epoch_recall = {}
+        
+        for ds in cases_of_interest:
+            if ds in f1_data and epoch in f1_data[ds]:
+                scores = f1_data[ds][epoch]
+                neutral_sum += scores[0]
+                grasp_sum += scores[1]
+                release_sum += scores[2]
+                count += 1
+                epoch_f1[ds] = scores
+                if precision_data and ds in precision_data and epoch in precision_data[ds]:
+                    epoch_prec[ds] = precision_data[ds][epoch]
+                if recall_data and ds in recall_data and epoch in recall_data[ds]:
+                    epoch_recall[ds] = recall_data[ds][epoch]
+        
+        if count == 0:
+            continue
+        
+        average = [neutral_sum / count, grasp_sum / count, release_sum / count]
+        total = sum(average)
+        
+        if total > best_average:
+            best_average = total
+            best_epoch_num = epoch
+            best_f1_scores = epoch_f1
+            best_precision_scores = epoch_prec
+            best_recall_scores = epoch_recall
+    
+    return best_epoch_num, best_f1_scores, best_precision_scores, best_recall_scores
+
+def _plot_metric_bars(all_best_data, save_dir, metric_key='f1', groups=None):
+    """Plot grouped bar charts for a given metric.
+    all_best_data: dict of {legend_name: (best_epoch, scores_dict, color)}
+    metric_key: 'f1', 'precision' or 'recall' (used in titles/filenames)
+    """
+    if not all_best_data:
+        return
+    
+    if not os.path.exists(save_dir):
+        os.makedirs(save_dir)
+    
+    if metric_key == 'f1':
+        metric_label = 'F-1 Score'
+    elif metric_key == 'precision':
+        metric_label = 'Precision'
+    else:
+        metric_label = 'Recall'
+    
+    # Collect all dataset names
+    all_datasets = set()
+    for legend, (epoch, scores, color) in all_best_data.items():
+        all_datasets.update(scores.keys())
+    all_datasets = sorted(all_datasets)
+    
+    if not all_datasets:
+        print(f"No best average {metric_key} data to plot.")
+        return
+    
+    class_names = ['Neutral', 'Grasp', 'Release']
+    legends = list(all_best_data.keys())
+    n_logs = len(legends)
+    n_datasets = len(all_datasets)
+
+    # --- Group-aware bar position helper ---
+    gap_bars = 0.6  # inter-group gap in bar-width units
+    if groups and len(groups) > 1:
+        total_units = n_logs + gap_bars * (len(groups) - 1)
+    else:
+        total_units = n_logs
+    bar_width = 0.8 / total_units
+
+    def get_offsets():
+        if not groups or len(groups) <= 1:
+            return list(range(n_logs))
+        offsets = []
+        cumulative = 0
+        for gi, g_size in enumerate(groups):
+            for _ in range(g_size):
+                offsets.append(cumulative)
+                cumulative += 1
+            if gi < len(groups) - 1:
+                cumulative += gap_bars
+        return offsets
+
+    bar_offsets = get_offsets()
+    # Center: shift so the whole group is centered around x
+    center_shift = -(bar_offsets[-1] + 1) / 2 * bar_width + bar_width / 2
+
+    # --- Group-aware color palette ---
+    # Each group gets its own colormap; bars within a group share similar hues
+    _group_cmaps = [
+        plt.cm.Blues,    # group 0: blue tones
+        plt.cm.Oranges,  # group 1: orange/warm tones
+        plt.cm.Greens,   # group 2: green tones
+        plt.cm.Purples,  # group 3: purple tones
+    ]
+    if groups:
+        _auto_colors = []
+        for gi, g_size in enumerate(groups):
+            cmap = _group_cmaps[gi % len(_group_cmaps)]
+            # range 0.40 ~ 0.85 avoids too-pale and too-dark extremes
+            shades = [cmap(0.40 + 0.45 * j / max(g_size - 1, 1)) for j in range(g_size)]
+            _auto_colors.extend(shades)
+    else:
+        _auto_colors = [clr for _, (_, _, clr) in all_best_data.items()]
+
+    def bar_x(x_base, legend_idx):
+        return x_base + bar_offsets[legend_idx] * bar_width + center_shift
+
+    def xtick_center(x_base):
+        # center of all bars at this x tick
+        return x_base + (bar_offsets[0] + bar_offsets[-1]) / 2 * bar_width + center_shift
+
+    # --- Per-dataset grouped bar chart (average of 3 classes) ---
+    fig, ax = plt.subplots(figsize=(max(12, n_datasets * 2), 7))
+
+    x = np.arange(n_datasets)
+    
+    for i, legend in enumerate(legends):
+        epoch, scores, color = all_best_data[legend]
+        avg_vals = []
+        for ds in all_datasets:
+            if ds in scores:
+                avg_vals.append(sum(scores[ds]) / len(scores[ds]))
+            else:
+                avg_vals.append(0)
+        
+        bars = ax.bar(bar_x(x, i), avg_vals, bar_width, 
+                      label=f"{legend} (ep{epoch})", color=_auto_colors[i], alpha=0.85, edgecolor='black', linewidth=0.5)
+        
+        for bar, val in zip(bars, avg_vals):
+            if val > 0:
+                ax.text(bar.get_x() + bar.get_width() / 2, bar.get_height() + 0.01,
+                        f'{val:.4f}', ha='center', va='bottom', fontsize=8, fontweight='bold', rotation=90)
+    
+    ax.set_xlabel('Dataset', fontsize=12)
+    ax.set_ylabel(f'Average {metric_label}', fontsize=12)
+    ax.set_title(f'Best Average Epoch: Per-Dataset {metric_label} Comparison', fontsize=14)
+    ax.set_xticks([xtick_center(xi) for xi in x])
+    ax.set_xticklabels([ds.replace('D435_intention_Real_Ego_HCL_', '').replace('_unfilled', '') 
+                        for ds in all_datasets], rotation=30, ha='right', fontsize=9)
+    ax.set_ylim(0, 1.25)
+    ax.legend(fontsize=9, bbox_to_anchor=(1.01, 1), loc='upper left')
+    ax.grid(True, axis='y', linestyle='--', alpha=0.4)
+    plt.tight_layout()
+    
+    save_path = os.path.join(save_dir, f"best_average_per_dataset_{metric_key}.png")
+    plt.savefig(save_path, dpi=150, bbox_inches='tight')
+    plt.close()
+    print(f"Saved best average per-dataset {metric_key} bar chart to: {save_path}")
+    
+    # --- Per-dataset grouped bar chart (for each specific class) ---
+    class_names_lower = ['none', 'grasp', 'release']
+    for class_idx, cls_name in enumerate(class_names_lower):
+        fig, ax = plt.subplots(figsize=(max(12, n_datasets * 2), 7))
+        x_cls = np.arange(n_datasets)
+        
+        for i, legend in enumerate(legends):
+            epoch, scores, color = all_best_data[legend]
+            cls_vals = []
+            for ds in all_datasets:
+                if ds in scores and len(scores[ds]) > class_idx:
+                    cls_vals.append(scores[ds][class_idx])
+                else:
+                    cls_vals.append(0)
+            
+            bars = ax.bar(bar_x(x_cls, i), cls_vals, bar_width, 
+                          label=f"{legend} (ep{epoch})", color=_auto_colors[i], alpha=0.85, edgecolor='black', linewidth=0.5)
+            
+            for bar, val in zip(bars, cls_vals):
+                if val > 0:
+                    ax.text(bar.get_x() + bar.get_width() / 2, bar.get_height() + 0.01,
+                            f'{val:.4f}', ha='center', va='bottom', fontsize=8, fontweight='bold', rotation=90)
+        
+        ax.set_xlabel('Dataset', fontsize=12)
+        ax.set_ylabel(f'{cls_name.capitalize()} {metric_label}', fontsize=12)
+        ax.set_title(f'Best Average Epoch: Per-Dataset {metric_label} ({cls_name.capitalize()})', fontsize=14)
+        ax.set_xticks([xtick_center(xi) for xi in x_cls])
+        ax.set_xticklabels([ds.replace('D435_intention_Real_Ego_HCL_', '').replace('_unfilled', '') 
+                            for ds in all_datasets], rotation=30, ha='right', fontsize=9)
+        ax.set_ylim(0, 1.25)
+        ax.legend(fontsize=9, bbox_to_anchor=(1.01, 1), loc='upper left')
+        ax.grid(True, axis='y', linestyle='--', alpha=0.4)
+        plt.tight_layout()
+        
+        save_path_cls = os.path.join(save_dir, f"best_average_per_dataset_{cls_name}_{metric_key}.png")
+        plt.savefig(save_path_cls, dpi=150, bbox_inches='tight')
+        plt.close()
+        print(f"Saved best average per-dataset {cls_name} {metric_key} bar chart to: {save_path_cls}")
+
+    class_names_avg = ['Neutral', 'Grasp', 'Release', 'Average']
+    # --- Per-class grouped bar chart ---
+    fig, ax = plt.subplots(figsize=(max(8, n_logs * 3), 6))
+
+    x = np.arange(4)  # Changed from 3 to 4 to include Average
+    
+    for i, legend in enumerate(legends):
+        epoch, scores, color = all_best_data[legend]
+        class_avgs = [0, 0, 0]
+        count = 0
+        for ds in scores:
+            class_avgs[0] += scores[ds][0]
+            class_avgs[1] += scores[ds][1]
+            class_avgs[2] += scores[ds][2]
+            count += 1
+        if count > 0:
+            class_avgs = [v / count for v in class_avgs]
+            
+        overall_avg = sum(class_avgs) / 3 if len(class_avgs) > 0 else 0
+        class_avgs.append(overall_avg)
+        
+        bars = ax.bar(x + i * bar_width, class_avgs, bar_width,
+                      label=f"{legend} (ep{epoch})", color=_auto_colors[i], alpha=0.85, edgecolor='black', linewidth=0.5)
+        
+        for bar, val in zip(bars, class_avgs):
+            ax.text(bar.get_x() + bar.get_width() / 2, bar.get_height() + 0.01,
+                    f'{val:.4f}', ha='center', va='bottom', fontsize=10, fontweight='bold', rotation=90)
+    
+    ax.set_xlabel('Class', fontsize=12)
+    ax.set_ylabel(f'Average {metric_label}', fontsize=12)
+    ax.set_title(f'Best Average Epoch: Per-Class {metric_label} Comparison', fontsize=14)
+    ax.set_xticks([xtick_center(xi) for xi in x])
+    ax.set_xticklabels(class_names_avg, fontsize=11)
+    ax.set_ylim(0, 1.25)
+    ax.legend(fontsize=9, bbox_to_anchor=(1.01, 1), loc='upper left')
+    ax.grid(True, axis='y', linestyle='--', alpha=0.4)
+    plt.tight_layout()
+    
+    save_path = os.path.join(save_dir, f"best_average_per_class_{metric_key}.png")
+    plt.savefig(save_path, dpi=150, bbox_inches='tight')
+    plt.close()
+    print(f"Saved best average per-class {metric_key} bar chart to: {save_path}")
+
+    # --- Specific plot for Real_Ego_0219_Data_test ---
+    target_dataset = "Real_Ego_0219_Data_Test"
+    if target_dataset in all_datasets:
+        fig, ax = plt.subplots(figsize=(max(8, n_logs * 3), 6))
+
+        x_target = np.arange(4)  # 4 includes Average
+        
+        for i, legend in enumerate(legends):
+            epoch, scores, color = all_best_data[legend]
+            if target_dataset in scores:
+                cls_vals = scores[target_dataset][:3]
+                if len(cls_vals) < 3:
+                    cls_vals = cls_vals + [0] * (3 - len(cls_vals))
+            else:
+                cls_vals = [0, 0, 0]
+                
+            overall_avg = sum(cls_vals) / 3 if len(cls_vals) > 0 else 0
+            cls_vals.append(overall_avg)
+            
+            bars = ax.bar(bar_x(x_target, i), cls_vals, bar_width,
+                          label=f"{legend} (ep{epoch})", color=_auto_colors[i], alpha=0.85, edgecolor='black', linewidth=0.5)
+            
+            for bar, val in zip(bars, cls_vals):
+                if val > 0:
+                    ax.text(bar.get_x() + bar.get_width() / 2, bar.get_height() + 0.01,
+                            f'{val:.4f}', ha='center', va='bottom', fontsize=9, fontweight='bold', rotation=90)
+        
+        ax.set_xlabel('Class', fontsize=12)
+        ax.set_ylabel(f'{metric_label}', fontsize=12)
+        ax.set_title(f'Comparison on {target_dataset} ({metric_label})', fontsize=14)
+        ax.set_xticks([xtick_center(xi) for xi in x_target])
+        ax.set_xticklabels(class_names_avg, fontsize=11)
+        ax.set_ylim(0, 1.25)
+        ax.legend(fontsize=9, bbox_to_anchor=(1.01, 1), loc='upper left')
+        ax.grid(True, axis='y', linestyle='--', alpha=0.4)
+        plt.tight_layout()
+        
+        save_path_target = os.path.join(save_dir, f"{target_dataset}_comparison_{metric_key}.png")
+        plt.savefig(save_path_target, dpi=150, bbox_inches='tight')
+        plt.close()
+        print(f"Saved {target_dataset} {metric_key} comparison bar chart to: {save_path_target}")
+
+def save_best_results_md(all_best_data, save_dir):
+    """Save best performance results as markdown tables.
+    Generates three tables:
+      1. Best Average Per-Class F1  (= best_average_per_class_f1.png)
+      2. Real_Ego_0219_Data_Test F1 (= Real_Ego_0219_Data_Test_comparison_f1.png)
+      3. Per-Dataset Breakdown
+    """
+    if not all_best_data:
+        return
+
+    if not os.path.exists(save_dir):
+        os.makedirs(save_dir)
+
+    legends = list(all_best_data.keys())
+
+    all_datasets = set()
+    for legend, (epoch, f1, prec, recall, color) in all_best_data.items():
+        all_datasets.update(f1.keys())
+    all_datasets = sorted(all_datasets)
+
+    def fmt(val, best, thr=0.0001):
+        s = f"{val:.4f}"
+        return f"**{s}**" if abs(val - best) < thr else s
+
+    lines_md = []
+    lines_md.append("# Best Performance Results")
+    lines_md.append(f"Generated: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+    lines_md.append("")
+    lines_md.append("> Best epoch is chosen by highest average F1 across `cases_of_interest` datasets.")
+    lines_md.append("")
+
+    # ── Table 1: best_average_per_class_f1 ──────────────────────────
+    lines_md.append("## 1. Best Average Per-Class F1 (all datasets avg)")
+    lines_md.append("")
+    lines_md.append("| Model | Best Ep | None | Grasp | Release | Avg |")
+    lines_md.append("|-------|:-------:|:----:|:-----:|:-------:|:---:|")
+
+    rows_avg, none_vals, grasp_vals, rel_vals, avg_vals = [], [], [], [], []
+    for legend in legends:
+        epoch, f1, prec, recall, color = all_best_data[legend]
+        n_sum = g_sum = r_sum = cnt = 0
+        for ds in f1:
+            vals = (f1[ds] + [0, 0, 0])[:3]
+            n_sum += vals[0]; g_sum += vals[1]; r_sum += vals[2]; cnt += 1
+        n_avg = n_sum / cnt if cnt > 0 else 0.0
+        g_avg = g_sum / cnt if cnt > 0 else 0.0
+        r_avg = r_sum / cnt if cnt > 0 else 0.0
+        overall = (n_avg + g_avg + r_avg) / 3
+        rows_avg.append((legend, epoch, n_avg, g_avg, r_avg, overall))
+        none_vals.append(n_avg); grasp_vals.append(g_avg)
+        rel_vals.append(r_avg); avg_vals.append(overall)
+
+    b_none = max(none_vals) if none_vals else 0
+    b_grasp = max(grasp_vals) if grasp_vals else 0
+    b_rel = max(rel_vals) if rel_vals else 0
+    b_avg = max(avg_vals) if avg_vals else 0
+
+    for legend, epoch, n, g, r, a in rows_avg:
+        lines_md.append(f"| {legend} | {epoch} | {fmt(n, b_none)} | {fmt(g, b_grasp)} | {fmt(r, b_rel)} | {fmt(a, b_avg)} |")
+    lines_md.append("")
+
+    # ── Table 2: Real_Ego_0219_Data_Test_comparison_f1 ──────────────
+    target_0219 = "Real_Ego_0219_Data_Test"
+    lines_md.append("## 2. Real_Ego_0219_Data_Test F1")
+    lines_md.append("")
+    lines_md.append("| Model | Best Ep | F1-None | F1-Grasp | F1-Release | F1-Avg |")
+    lines_md.append("|-------|:-------:|:-------:|:--------:|:----------:|:------:|")
+
+    rows_0219, none_0219, grasp_0219, rel_0219, avg_0219 = [], [], [], [], []
+    for legend in legends:
+        epoch, f1, prec, recall, color = all_best_data[legend]
+        vals = (f1.get(target_0219, [0, 0, 0]) + [0, 0, 0])[:3]
+        n, g, r = vals[0], vals[1], vals[2]
+        a = (n + g + r) / 3
+        rows_0219.append((legend, epoch, n, g, r, a))
+        none_0219.append(n); grasp_0219.append(g); rel_0219.append(r); avg_0219.append(a)
+
+    b_none  = max(none_0219)  if none_0219  else 0
+    b_grasp = max(grasp_0219) if grasp_0219 else 0
+    b_rel   = max(rel_0219)   if rel_0219   else 0
+    b_avg   = max(avg_0219)   if avg_0219   else 0
+
+    for legend, epoch, n, g, r, a in rows_0219:
+        lines_md.append(f"| {legend} | {epoch} | {fmt(n, b_none)} | {fmt(g, b_grasp)} | {fmt(r, b_rel)} | {fmt(a, b_avg)} |")
+    lines_md.append("")
+
+    # ── Table 3: Per-Dataset Breakdown ───────────────────────────────
+    lines_md.append("## 3. Per-Dataset Breakdown")
+    lines_md.append("")
+
+    for ds in all_datasets:
+        ds_short = ds.replace('D435_intention_Real_Ego_HCL_', '').replace('_unfilled', '')
+        lines_md.append(f"### {ds_short}")
+        lines_md.append("")
+        lines_md.append("| Model | Best Ep | F1-None | F1-Grasp | F1-Release | F1-Avg | Prec-Avg | Recall-Avg |")
+        lines_md.append("|-------|:-------:|:-------:|:--------:|:----------:|:------:|:--------:|:----------:|")
+
+        rows_ds, f1_n, f1_g, f1_r = [], [], [], []
+        f1_avgs, prec_avgs, recall_avgs = [], [], []
+        for legend in legends:
+            epoch, f1, prec, recall, color = all_best_data[legend]
+            f1_vals   = (f1.get(ds, [0, 0, 0]) + [0, 0, 0])[:3]
+            prec_vals = (prec.get(ds, [0, 0, 0]) + [0, 0, 0])[:3] if prec else [0, 0, 0]
+            rec_vals  = (recall.get(ds, [0, 0, 0]) + [0, 0, 0])[:3] if recall else [0, 0, 0]
+            fa = sum(f1_vals) / 3; pa = sum(prec_vals) / 3; ra = sum(rec_vals) / 3
+            rows_ds.append((legend, epoch, f1_vals[0], f1_vals[1], f1_vals[2], fa, pa, ra))
+            f1_n.append(f1_vals[0]); f1_g.append(f1_vals[1]); f1_r.append(f1_vals[2])
+            f1_avgs.append(fa); prec_avgs.append(pa); recall_avgs.append(ra)
+
+        b_n   = max(f1_n)       if f1_n       else 0
+        b_g   = max(f1_g)       if f1_g       else 0
+        b_r   = max(f1_r)       if f1_r       else 0
+        b_fa  = max(f1_avgs)    if f1_avgs    else 0
+        b_pa  = max(prec_avgs)  if prec_avgs  else 0
+        b_ra  = max(recall_avgs)if recall_avgs else 0
+
+        for legend, epoch, n, g, r, fa, pa, ra in rows_ds:
+            lines_md.append(
+                f"| {legend} | {epoch} "
+                f"| {fmt(n, b_n)} | {fmt(g, b_g)} | {fmt(r, b_r)} "
+                f"| {fmt(fa, b_fa)} | {fmt(pa, b_pa)} | {fmt(ra, b_ra)} |"
+            )
+        lines_md.append("")
+
+    md_path = os.path.join(save_dir, "best_results.md")
+    with open(md_path, 'w', encoding='utf-8') as f:
+        f.write("\n".join(lines_md))
+    print(f"Saved best results markdown to: {md_path}")
+
+
+
+
+def plot_best_average_bar(all_best_data, save_dir, groups=None):
+    """Plot grouped bar charts for F1, Precision, and Recall.
+    all_best_data: dict of {legend_name: (best_epoch, best_f1_dict, best_prec_dict, best_recall_dict, color)}
+    groups: list of int, e.g. [6, 6] to add spacing between first 6 and next 6 models
+    """
+    # F1 bars
+    f1_data = {legend: (epoch, f1_scores, color) 
+               for legend, (epoch, f1_scores, prec_scores, recall_scores, color) in all_best_data.items()}
+    _plot_metric_bars(f1_data, save_dir, metric_key='f1', groups=groups)
+    
+    # Precision bars
+    prec_data = {legend: (epoch, prec_scores, color) 
+                 for legend, (epoch, f1_scores, prec_scores, recall_scores, color) in all_best_data.items()
+                 if prec_scores}
+    if prec_data:
+        _plot_metric_bars(prec_data, save_dir, metric_key='precision', groups=groups)
+
+    # Recall bars
+    recall_data = {legend: (epoch, recall_scores, color) 
+                 for legend, (epoch, f1_scores, prec_scores, recall_scores, color) in all_best_data.items()
+                 if recall_scores}
+    if recall_data:
+        _plot_metric_bars(recall_data, save_dir, metric_key='recall', groups=groups)
+
+def _plot_line_charts(all_logs_data, save_dir, metric_key='f1'):
+    """Generic line-chart plotter for any metric.
+    all_logs_data: dict of {legend_name: (metric_data, color)}
+    metric_key: 'f1', 'precision' or 'recall'
+    """
+    if not all_logs_data:
+        return
+    
+    if not os.path.exists(save_dir):
+        os.makedirs(save_dir)
+        print(f"Created directory: {save_dir}")
+    
+    if metric_key == 'f1':
+        metric_label = 'F-1 Score'
+        suffix = ''
+    elif metric_key == 'precision':
+        metric_label = 'Precision'
+        suffix = '_precision'
+    else:
+        metric_label = 'Recall'
+        suffix = '_recall'
+    
+    available_targets = set()
+    for log_label, (log_data, _color) in all_logs_data.items():
+        for target, epochs_data in log_data.items():
+            if epochs_data:
+                available_targets.add(target)
+    
+    for target in sorted(list(available_targets)):
+        plt.figure(figsize=(12, 7))
+        
+        has_plot = False
+        for log_label, (log_data, color) in all_logs_data.items():
+            if target in log_data and log_data[target]:
+                epochs_data = log_data[target]
+                epochs = sorted(epochs_data.keys())
+                
+                avg_scores = [sum(epochs_data[e]) / len(epochs_data[e]) for e in epochs]
+                
+                plt.plot(epochs, avg_scores, label=log_label, color=color, marker='o', linewidth=2, markersize=4)
+                
+                if avg_scores:
+                    max_score = max(avg_scores)
+                    max_epoch = epochs[avg_scores.index(max_score)]
+                    
+                    plt.annotate(f'{max_score:.3f}', 
+                                xy=(max_epoch, max_score), 
+                                xytext=(0, 12), 
+                                textcoords='offset points', 
+                                ha='center', 
+                                va='bottom',
+                                color=color,
+                                weight='bold',
+                                fontsize=11,
+                                bbox=dict(boxstyle='round,pad=0.2', fc='yellow', alpha=0.3, ec=color))
+                    
+                    plt.scatter(max_epoch, max_score, color=color, s=150, marker='*', edgecolors='black', zorder=5)
+                
+                has_plot = True
+        
+        if not has_plot:
+            plt.close()
+            continue
+
+        plt.title(f"Average {metric_label} Comparison: {target}", fontsize=16)
+        plt.xlabel("Epoch", fontsize=14)
+        plt.ylabel(f"Average {metric_label}", fontsize=14)
+        plt.ylim(0, 1.05)
+        plt.legend(fontsize=10, loc='lower right')
+        plt.grid(True, linestyle='--', alpha=0.6)
+        plt.tight_layout()
+        
+        save_path = os.path.join(save_dir, f"{target}_comparison{suffix}.png")
+        plt.savefig(save_path)
+        plt.close()
+        print(f"Saved {metric_key} comparison plot for {target} to: {save_path}")
+
+def plot_metrics(all_f1_data, all_prec_data, all_recall_data, save_dir):
+    """Plot line charts for F1, Precision, and Recall."""
+    _plot_line_charts(all_f1_data, save_dir, metric_key='f1')
+    _plot_line_charts(all_prec_data, save_dir, metric_key='precision')
+    _plot_line_charts(all_recall_data, save_dir, metric_key='recall')
+
+if __name__ == "__main__":
+    # List of (log_file_path, legend_name, color) tuples
+    # color: any matplotlib color string, e.g. 'r', 'blue', '#FF5733', 'tab:orange'
+    log_file_paths = [
+        # Setting : ("/path/to/logs.txt", "Legend Name", "color"),
+
+        # ("/home/junhee/Sim2Real_Intentions/logs/14_04_2026_23_05_38/logs.txt", "Vedio-Net / Depth_Recon","m"),
+        # ("/home/junhee/Sim2Real_Intentions/logs/16_04_2026_01_07_23/logs.txt", "Vedio-Net / Depth_Recon_Ransac","y"),
+
+        # ("/home/junhee/Sim2Real_Intentions/logs/2025_11_25_12_12_30_0402/log.txt", "DIR-NET(depth_recon + IP) / Freeze_Backbone_True / Depth_png", "r"),
+        
+        # ("/home/junhee/Sim2Real_Intentions/logs/09_05_2026_00_35_13/logs.txt", "slow_fast / recon_ransac / pr15 / table_base", "purple"),
+        # ("/home/junhee/Sim2Real_Intentions/logs/10_05_2026_07_34_47/logs.txt", "slow_fast / recon_ransac / pr30 / table_base", "orange"),
+        # ("/home/junhee/Sim2Real_Intentions/logs/07_05_2026_03_00_24/logs.txt", "slow_fast / recon_ransac_0506_234229 / pr40 / table_base", "k"),
+
+        # ("/home/junhee/Sim2Real_Intentions/logs/07_05_2026_11_42_45/logs.txt", "slow_fast / kasit_train(finetune)", "purple")        
+        # ("/home/junhee/sim2real_original/Sim2Real_Intentions/logs/03_05_2026_17_04_41/logs.txt", "DIR-NET(IP) / recon_ransac_0503_113723 / pr80  / non-normalized / table_base", "k"),
+        # ("/home/junhee/sim2real_original/Sim2Real_Intentions/logs/02_05_2026_00_18_56/logs.txt", "DIR-NET(IP) / recon_ransac_0501_151229 / pr30  / non-normalized / camera_base", "k"),
+        # ("/home/junhee/sim2real_original/Sim2Real_Intentions/logs/04_05_2026_01_30_08/logs.txt", "DIR-NET(IP) / recon_ransac_masked_0425_231813", "cyan")
+
+
+        ##------------------------------------------------------------
+        ("/home/junhee/Sim2Real_Intentions/logs/14_04_2026_23_05_38/logs.txt", "Vedio-Net / Depth_Recon","m"),
+
+        # ("", "Vedio-Net / recon_ransac_0502_133142 / pr80","y"),
+        # ("", "Vedio-Net / recon_ransac_0425_231813 / pr100","y"),
+        ("/home/junhee/Sim2Real_Intentions/logs/13_05_2026_18_58_43/logs.txt", "Vedio-Net / recon_ransac_0511_003819 / pr45","y"),
+        ("/home/junhee/Sim2Real_Intentions/logs/13_05_2026_18_59_13/logs.txt", "Vedio-Net / recon_ransac_0511_003819 / pr30","k"),
+        ("/home/junhee/Sim2Real_Intentions/logs/13_05_2026_19_02_57/logs.txt", "Vedio-Net / recon_ransac_0511_003819 / pr15","r"),
+
+
+        ("/home/junhee/sim2real_original/Sim2Real_Intentions/logs/04_04_2026_23_48_21/logs.txt", "DIR-NET(IP) / depth_recon", "navy"),
+
+        ("/home/junhee/sim2real_original/Sim2Real_Intentions/logs/02_05_2026_17_43_31/logs.txt", "DIR-NET(IP) / recon_ransac_0502_133142 / pr80  / camera_base", "steelblue"),
+        ("/home/junhee/sim2real_original/Sim2Real_Intentions/logs/26_04_2026_12_28_01/logs.txt", "DIR-NET(IP) / recon_ransac_0425_231813 / pr100 / camera_base", "cornflowerblue"),
+        ("/home/junhee/sim2real_original/Sim2Real_Intentions/logs/12_05_2026_15_42_18/logs.txt", "DIR-NET(IP) / recon_ransac_0511_003819 / pr45  / table_base", "royalblue"),
+        ("/home/junhee/sim2real_original/Sim2Real_Intentions/logs/12_05_2026_22_50_54/logs.txt", "DIR-NET(IP) / recon_ransac_0511_003819 / pr30  / table_base", "dodgerblue"),
+        ("/home/junhee/sim2real_original/Sim2Real_Intentions/logs/13_05_2026_09_32_09/logs.txt", "DIR-NET(IP) / recon_ransac_0430_005437 / pr15  / table_base", "deepskyblue"),
+        
+
+        ("/home/junhee/Sim2Real_Intentions/logs/30_04_2026_10_06_39/logs.txt", "DIP-NET / depth_recon", "darkred"),
+
+        ("/home/junhee/Sim2Real_Intentions/logs/07_05_2026_22_53_21/logs.txt","DIP-NET / recon_ransac_0502_133142 / pr80  / camera_base", "darkorange"),
+        ("/home/junhee/Sim2Real_Intentions/logs/08_05_2026_11_39_50/logs.txt","DIP-NET / recon_ransac_0425_231813 / pr100 / camera_base", "orangered"),
+        ("/home/junhee/Sim2Real_Intentions/logs/11_05_2026_05_44_52/logs.txt","DIP-NET / recon_ransac_0511_003819 / pr45 / table_base(vertical)", "tomato"),
+        ("/home/junhee/Sim2Real_Intentions/logs/11_05_2026_21_04_25/logs.txt","DIP-NET / recon_ransac_0511_003819 / pr30 / table_base(vertical)", "coral"),
+        ("/home/junhee/Sim2Real_Intentions/logs/12_05_2026_05_47_42/logs.txt","DIP-NET / recon_ransac_0511_003819 / pr15 / table_base(vertical)", "gold"),
+    ]
+
+    # groups: number of models per visual group (adds spacing between groups in bar charts)
+    # e.g. [6, 6] = first 6 are DIR-NET, next 6 are DRAG-Net -> separated by a visible gap
+    groups = [6, 6]  # adjust if you add/remove entries in log_file_paths
+
+    # cases_of_interest for best_average calculation (from process_logs.py)
+    cases_of_interest = [
+        'Sim_Noisy_Moves_Trials_Train',
+        'Real_Ego_0219_Data_Test',
+        'D435_intention_Real_Ego_HCL_jello_test_unfilled', 
+        'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+        'D435_intention_Real_Ego_HCL_nametag_unfilled', 
+        'D435_intention_Real_Ego_HCL_ourglove_unfilled',
+        'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+        'D435_intention_Real_Ego_HCL_campbell_unfilled',
+        'D435_intention_Real_Ego_HCL_pringles_unfilled',
+        'D435_intention_Real_Ego_HCL_multi_objs_unfilled'
+    ]
+    
+    all_f1_data = {}
+    all_prec_data = {}
+    all_recall_data = {}
+    all_best_data = {}
+    
+    # Generate save directory with current timestamp
+    save_dir = os.path.join("plot", datetime.now().strftime("%Y%m%d_%H%M%S"))
+    
+    for log_path, legend_name, color in log_file_paths:
+        if not os.path.exists(log_path):
+            print(f"Warning: Skipping {log_path} (not found)")
+            continue
+            
+        print(f"Reading logs from {log_path}...")
+        
+        # For epoch-line plots (uses filtered targets)
+        f1_filtered, prec_filtered, recall_filtered = parse_logs(log_path)
+        if f1_filtered:
+            all_f1_data[legend_name] = (f1_filtered, color)
+        if prec_filtered:
+            all_prec_data[legend_name] = (prec_filtered, color)
+        if recall_filtered:
+            all_recall_data[legend_name] = (recall_filtered, color)
+        
+        # For best-average bar chart (uses all datasets + cases_of_interest)
+        f1_all, prec_all, recall_all = parse_logs_all(log_path)
+        if f1_all:
+            best_epoch_num, best_f1, best_prec, best_recall = find_best_average_epoch(f1_all, prec_all, recall_all, cases_of_interest)
+            
+            print(log_path)
+            if "2025_11_25_12_12_30_0402" in log_path:
+                #/home/hochang/workspace/Sim2Real_Intentions/model_test_intention_0219_data.py
+                best_f1["Real_Ego_0219_Data_Test"] = [0.79418886, 0.6007604, 0.5986395]
+                best_prec["Real_Ego_0219_Data_Test"] = [0.73214287, 0.8061224, 0.5398773]
+                best_recall["Real_Ego_0219_Data_Test"] = [0.8675143, 0.4790419, 0.67346936] # Added based on log format
+            
+            # if "04_04_2026_23_48_21" in log_path: # DIR-NET(intention_prediction) / Depth_Recon
+            #     # /home/nmail-njh/Sim2Real_Intentions/model_test_intention_dir-net_intention_only.py
+            #     best_f1["Real_Ego_0219_Data_test"] = [0.89693594, 0.761062, 0.6691176]
+            #     best_prec["Real_Ego_0219_Data_test"] = [0.9470588, 0.7413793, 0.6453901]
+            #     best_recall["Real_Ego_0219_Data_test"] = [0.8518519, 0.7818182, 0.6946565]
+
+            # if "05_04_2026_13_53_37" in log_path: # DIR-NET(intention_prediction) / Depth_Recon_Ransac
+            #     # /home/nmail-njh/Sim2Real_Intentions/model_test_intention_dir-net_intention_only.py
+            #     best_f1["Real_Ego_0219_Data_test"] = [0.90638304, 0.7111111, 0.44324327]
+            #     best_prec["Real_Ego_0219_Data_test"] = [0.930131, 0.8296296, 0.338843]
+            #     best_recall["Real_Ego_0219_Data_test"] = [0.88381743, 0.62222224, 0.640625]
+                
+            all_best_data[legend_name] = (best_epoch_num, best_f1, best_prec, best_recall, color)
+            print(f"  Best average epoch: {best_epoch_num}")
+    
+    if all_f1_data or all_prec_data or all_recall_data:
+        plot_metrics(all_f1_data, all_prec_data, all_recall_data, save_dir)
+    
+    if all_best_data:
+        plot_best_average_bar(all_best_data, save_dir, groups=groups)
+        save_best_results_md(all_best_data, save_dir)
+    
+    if not all_f1_data and not all_best_data:
+        print("No metrics extracted from any logs.")

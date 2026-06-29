@@ -1,0 +1,2855 @@
+===================== Training : Epoch 1 ===========================
+Epoch [1/50], Step [100/853], Loss: 1.0684, LR: 1.17233e-06
+Epoch [1/50], Step [200/853], Loss: 0.9898, LR: 2.34467e-06
+Epoch [1/50], Step [300/853], Loss: 0.9222, LR: 3.517e-06
+Epoch [1/50], Step [400/853], Loss: 0.8607, LR: 4.68933e-06
+Epoch [1/50], Step [500/853], Loss: 0.7909, LR: 5.86166e-06
+Epoch [1/50], Step [600/853], Loss: 0.7255, LR: 7.034e-06
+Epoch [1/50], Step [700/853], Loss: 0.6765, LR: 8.20633e-06
+Epoch [1/50], Step [800/853], Loss: 0.6313, LR: 9.37866e-06
+===================== Testing : Epoch 1 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.88323915 1.         1.        ]
+Precision per class : [1.        0.7804878 0.6996904]
+F-1 Score per class : [0.93799996 0.8767123  0.82331514]
+Avg Loss : 0.2357
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.8509957 0.9625    0.8279883]
+Precision per class : [0.9552894 0.8078053 0.8765432]
+F-1 Score per class : [0.90013164 0.8783938  0.8515742 ]
+Avg Loss : 0.3404
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.8280582 1.        1.       ]
+Precision per class : [1.         0.66409266 0.6733524 ]
+F-1 Score per class : [0.9059429  0.79814386 0.8047945 ]
+Avg Loss : 0.3151
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.5149157 1.        1.       ]
+Precision per class : [1.        0.3188549 0.4976744]
+F-1 Score per class : [0.67979455 0.48353294 0.66459626]
+Avg Loss : 0.7609
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.825 1.    1.   ]
+Precision per class : [1.         0.6666667  0.67343974]
+F-1 Score per class : [0.90410954 0.8        0.8048569 ]
+Avg Loss : 0.3103
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.97498864 0.32947975 0.9032967 ]
+Precision per class : [0.8859504 0.9661017 0.8896104]
+F-1 Score per class : [0.9283395 0.4913793 0.8964013]
+Avg Loss : 0.2713
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.92845327 0.7173913  0.98237884]
+Precision per class : [0.95410115 0.84076434 0.77835953]
+F-1 Score per class : [0.9411025  0.7741936  0.86854917]
+Avg Loss : 0.2310
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.7798913 1.        1.       ]
+Precision per class : [1.         0.589404   0.65507245]
+F-1 Score per class : [0.8763359 0.7416667 0.7915937]
+Avg Loss : 0.3712
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.84676707 1.         0.99784946]
+Precision per class : [0.99947727 0.6535581  0.7424    ]
+F-1 Score per class : [0.9168065  0.79048705 0.8513762 ]
+Avg Loss : 0.2758
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.76933044 0.99708456 1.        ]
+Precision per class : [0.9994388  0.5377358  0.66573817]
+F-1 Score per class : [0.86941665 0.6986721  0.7993311 ]
+Avg Loss : 0.4041
+===================== Training : Epoch 2 ===========================
+Epoch [2/50], Step [100/853], Loss: 0.2512, LR: 1.11723e-05
+Epoch [2/50], Step [200/853], Loss: 0.2694, LR: 1.23447e-05
+Epoch [2/50], Step [300/853], Loss: 0.2385, LR: 1.3517e-05
+Epoch [2/50], Step [400/853], Loss: 0.2176, LR: 1.46893e-05
+Epoch [2/50], Step [500/853], Loss: 0.2038, LR: 1.58617e-05
+Epoch [2/50], Step [600/853], Loss: 0.1941, LR: 1.7034e-05
+Epoch [2/50], Step [700/853], Loss: 0.1877, LR: 1.82063e-05
+Epoch [2/50], Step [800/853], Loss: 0.1822, LR: 1.93787e-05
+===================== Testing : Epoch 2 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [1.         0.8333333  0.73893803]
+Precision per class : [0.9340369 1.        1.       ]
+F-1 Score per class : [0.96589357 0.90909094 0.8498727 ]
+Avg Loss : 0.2937
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [1.         0.2475     0.39067057]
+Precision per class : [0.5464438 0.9860558 1.       ]
+F-1 Score per class : [0.7067102  0.39568344 0.5618449 ]
+Avg Loss : 1.5274
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9982891 0.9127907 0.8      ]
+Precision per class : [0.9495525 0.9936709 0.994709 ]
+F-1 Score per class : [0.97331107 0.95151514 0.88679254]
+Avg Loss : 0.2387
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9753567  0.9318885  0.98364484]
+Precision per class : [0.98730856 0.9465409  0.9132321 ]
+F-1 Score per class : [0.9812962  0.93915755 0.94713163]
+Avg Loss : 0.0713
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9970339  0.9015958  0.92025864]
+Precision per class : [0.96950966 1.         0.983871  ]
+F-1 Score per class : [0.98307914 0.9482517  0.95100224]
+Avg Loss : 0.1154
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1. 0. 0.]
+Precision per class : [0.733 0.    0.   ]
+F-1 Score per class : [0.8459319 0.        0.       ]
+Avg Loss : 2.0554
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9987593  0.17391305 0.15638767]
+Precision per class : [0.77853   1.        0.9594595]
+F-1 Score per class : [0.875     0.2962963 0.2689394]
+Avg Loss : 1.3892
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9990942  0.7977528  0.70353985]
+Precision per class : [0.9145937  0.99649125 0.9968652 ]
+F-1 Score per class : [0.95497835 0.8861155  0.8249027 ]
+Avg Loss : 0.4124
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9977856  0.76790833 0.627957  ]
+Precision per class : [0.89868367 0.981685   1.        ]
+F-1 Score per class : [0.9456453  0.86173636 0.7714663 ]
+Avg Loss : 0.4353
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.99568033 0.8425656  0.6903766 ]
+Precision per class : [0.9194256 0.9665552 1.       ]
+F-1 Score per class : [0.9560348 0.9003115 0.8168317]
+Avg Loss : 0.3508
+===================== Training : Epoch 3 ===========================
+Epoch [3/50], Step [100/853], Loss: 0.1638, LR: 2.11723e-05
+Epoch [3/50], Step [200/853], Loss: 0.1745, LR: 2.23447e-05
+Epoch [3/50], Step [300/853], Loss: 0.1609, LR: 2.3517e-05
+Epoch [3/50], Step [400/853], Loss: 0.1597, LR: 2.46893e-05
+Epoch [3/50], Step [500/853], Loss: 0.1496, LR: 2.58617e-05
+Epoch [3/50], Step [600/853], Loss: 0.1433, LR: 2.7034e-05
+Epoch [3/50], Step [700/853], Loss: 0.1464, LR: 2.82063e-05
+Epoch [3/50], Step [800/853], Loss: 0.1415, LR: 2.93787e-05
+===================== Testing : Epoch 3 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.96327686 1.         0.99557525]
+Precision per class : [0.99902344 0.82051283 0.9259259 ]
+F-1 Score per class : [0.9808246 0.9014085 0.9594883]
+Avg Loss : 0.0695
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9246088 0.9395    0.8148688]
+Precision per class : [0.9393064  0.8456346  0.93634844]
+F-1 Score per class : [0.93189967 0.89009947 0.8713952 ]
+Avg Loss : 0.6459
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.96407187 1.         0.9829787 ]
+Precision per class : [0.9964633 0.8911917 0.9166667]
+F-1 Score per class : [0.98      0.9424658 0.9486653]
+Avg Loss : 0.1059
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.68741894 0.996904   1.        ]
+Precision per class : [0.99937147 0.34924078 0.7767695 ]
+F-1 Score per class : [0.81454915 0.5172691  0.8743616 ]
+Avg Loss : 0.8659
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.93432206 0.99734044 1.        ]
+Precision per class : [0.9995467  0.87616825 0.819788  ]
+F-1 Score per class : [0.96583444 0.9328358  0.9009709 ]
+Avg Loss : 0.1914
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.         0.00289017 0.06813187]
+Precision per class : [0.74090296 1.         1.        ]
+F-1 Score per class : [0.8511709  0.00576369 0.12757201]
+Avg Loss : 2.0223
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.98966086 0.2527174  0.38105726]
+Precision per class : [0.8139456  0.8942308  0.88265306]
+F-1 Score per class : [0.8932437  0.39406782 0.5323077 ]
+Avg Loss : 1.3844
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9782609  0.98595506 0.9756637 ]
+Precision per class : [0.99264705 0.94101876 0.9443255 ]
+F-1 Score per class : [0.98540145 0.962963   0.9597389 ]
+Avg Loss : 0.0789
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.97431356 0.8510029  0.9677419 ]
+Precision per class : [0.98920864 0.9        0.8687259 ]
+F-1 Score per class : [0.98170465 0.87481594 0.91556466]
+Avg Loss : 0.1503
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.94686824 0.89504373 0.9853557 ]
+Precision per class : [0.99545866 0.8575419  0.8177083 ]
+F-1 Score per class : [0.97055566 0.8758916  0.8937381 ]
+Avg Loss : 0.1941
+===================== Training : Epoch 4 ===========================
+Epoch [4/50], Step [100/853], Loss: 0.2127, LR: 3.11723e-05
+Epoch [4/50], Step [200/853], Loss: 0.1537, LR: 3.23447e-05
+Epoch [4/50], Step [300/853], Loss: 0.1547, LR: 3.3517e-05
+Epoch [4/50], Step [400/853], Loss: 0.1634, LR: 3.46893e-05
+Epoch [4/50], Step [500/853], Loss: 0.1723, LR: 3.58617e-05
+Epoch [4/50], Step [600/853], Loss: 0.1711, LR: 3.7034e-05
+Epoch [4/50], Step [700/853], Loss: 0.1650, LR: 3.82063e-05
+Epoch [4/50], Step [800/853], Loss: 0.1628, LR: 3.93787e-05
+===================== Testing : Epoch 4 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9830508  0.9270833  0.99557525]
+Precision per class : [0.99239546 0.98888886 0.92975205]
+F-1 Score per class : [0.98770106 0.9569892  0.9615385 ]
+Avg Loss : 0.0974
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.94807965 0.842      0.81778425]
+Precision per class : [0.86868685 0.86714727 0.95652175]
+F-1 Score per class : [0.9066485  0.85438865 0.8817288 ]
+Avg Loss : 0.7718
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9786142  0.9883721  0.98723406]
+Precision per class : [0.9956484 0.9444444 0.9392713]
+F-1 Score per class : [0.9870578  0.96590906 0.96265566]
+Avg Loss : 0.0938
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9213143  0.95665634 1.        ]
+Precision per class : [0.9934732  0.8512397  0.76978415]
+F-1 Score per class : [0.95603406 0.9008746  0.86991864]
+Avg Loss : 0.2842
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.94788134 0.9946808  1.        ]
+Precision per class : [0.99910676 0.9326683  0.82857144]
+F-1 Score per class : [0.97282016 0.962677   0.90625   ]
+Avg Loss : 0.1514
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1. 0. 0.]
+Precision per class : [0.733 0.    0.   ]
+F-1 Score per class : [0.8459319 0.        0.       ]
+Avg Loss : 4.2496
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.99462366 0.1576087  0.1585903 ]
+Precision per class : [0.776558   0.96666664 0.8674699 ]
+F-1 Score per class : [0.8721668  0.27102804 0.2681564 ]
+Avg Loss : 3.3918
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9904891  0.9073034  0.96902657]
+Precision per class : [0.9789615 0.9847561 0.9647577]
+F-1 Score per class : [0.98469156 0.9444444  0.9668874 ]
+Avg Loss : 0.1409
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.989814   0.90544415 0.94623655]
+Precision per class : [0.97470564 0.98136646 0.96280086]
+F-1 Score per class : [0.98220176 0.94187784 0.9544469 ]
+Avg Loss : 0.2214
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9710583  0.95626825 0.98953974]
+Precision per class : [0.9911817  0.95348835 0.90267175]
+F-1 Score per class : [0.9810168  0.95487624 0.9441118 ]
+Avg Loss : 0.1316
+===================== Training : Epoch 5 ===========================
+Epoch [5/50], Step [100/853], Loss: 0.2146, LR: 4.11723e-05
+Epoch [5/50], Step [200/853], Loss: 0.1677, LR: 4.23447e-05
+Epoch [5/50], Step [300/853], Loss: 0.1583, LR: 4.3517e-05
+Epoch [5/50], Step [400/853], Loss: 0.1506, LR: 4.46893e-05
+Epoch [5/50], Step [500/853], Loss: 0.1521, LR: 4.58617e-05
+Epoch [5/50], Step [600/853], Loss: 0.1538, LR: 4.7034e-05
+Epoch [5/50], Step [700/853], Loss: 0.1453, LR: 4.82063e-05
+Epoch [5/50], Step [800/853], Loss: 0.1431, LR: 4.93787e-05
+===================== Testing : Epoch 5 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9472693  0.9895833  0.96902657]
+Precision per class : [0.99211043 0.7480315  0.90123457]
+F-1 Score per class : [0.9691715  0.85201794 0.9339019 ]
+Avg Loss : 0.1699
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9118065 0.9415    0.8294461]
+Precision per class : [0.9395383  0.8481982  0.92145747]
+F-1 Score per class : [0.92546475 0.8924171  0.8730341 ]
+Avg Loss : 0.7350
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9632164  0.99418604 0.9404255 ]
+Precision per class : [0.98685366 0.9        0.90204084]
+F-1 Score per class : [0.9748918  0.9447514  0.92083335]
+Avg Loss : 0.2092
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.65326416 0.9659443  1.        ]
+Precision per class : [0.99277264 0.35214448 0.652439  ]
+F-1 Score per class : [0.7880052 0.516129  0.7896679]
+Avg Loss : 0.8392
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9487288  0.9946808  0.99568963]
+Precision per class : [0.9982167  0.91219515 0.84460694]
+F-1 Score per class : [0.9728438  0.95165396 0.91394657]
+Avg Loss : 0.1268
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1. 0. 0.]
+Precision per class : [0.733 0.    0.   ]
+F-1 Score per class : [0.8459319 0.        0.       ]
+Avg Loss : 4.3597
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.99462366 0.17391305 0.14537445]
+Precision per class : [0.776558   0.92753625 0.8918919 ]
+F-1 Score per class : [0.8721668 0.2929062 0.25     ]
+Avg Loss : 3.3373
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.97644925 0.94382024 0.9159292 ]
+Precision per class : [0.97380304 0.9682997  0.9098901 ]
+F-1 Score per class : [0.97512436 0.9559033  0.91289973]
+Avg Loss : 0.2891
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.97254205 0.97707736 0.92258066]
+Precision per class : [0.98035717 0.94198895 0.912766  ]
+F-1 Score per class : [0.976434   0.95921236 0.91764706]
+Avg Loss : 0.2247
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.94341254 0.96209913 0.95188284]
+Precision per class : [0.9837838  0.8753316  0.84415585]
+F-1 Score per class : [0.9631753 0.9166667 0.8947886]
+Avg Loss : 0.3186
+===================== Training : Epoch 6 ===========================
+Epoch [6/50], Step [100/853], Loss: 0.2446, LR: 4.99992e-05
+Epoch [6/50], Step [200/853], Loss: 0.2060, LR: 4.99967e-05
+Epoch [6/50], Step [300/853], Loss: 0.1752, LR: 4.99925e-05
+Epoch [6/50], Step [400/853], Loss: 0.2028, LR: 4.99866e-05
+Epoch [6/50], Step [500/853], Loss: 0.1981, LR: 4.99791e-05
+Epoch [6/50], Step [600/853], Loss: 0.1822, LR: 4.99699e-05
+Epoch [6/50], Step [700/853], Loss: 0.1753, LR: 4.9959e-05
+Epoch [6/50], Step [800/853], Loss: 0.1650, LR: 4.99464e-05
+===================== Testing : Epoch 6 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9679849  1.         0.99115044]
+Precision per class : [0.99805826 0.9230769  0.896     ]
+F-1 Score per class : [0.98279154 0.96000004 0.9411765 ]
+Avg Loss : 0.1178
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.905761  0.9595    0.7718659]
+Precision per class : [0.96185803 0.7989176  0.93386245]
+F-1 Score per class : [0.932967  0.8718764 0.8451717]
+Avg Loss : 0.8289
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.95893925 0.99418604 0.97021276]
+Precision per class : [0.9929141 0.8769231 0.9047619]
+F-1 Score per class : [0.975631  0.9318801 0.9363449]
+Avg Loss : 0.1845
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.83700824 0.9876161  0.9953271 ]
+Precision per class : [0.997424  0.6218324 0.6983607]
+F-1 Score per class : [0.91020215 0.76315796 0.8208093 ]
+Avg Loss : 0.5098
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9385593  0.99734044 1.        ]
+Precision per class : [0.99954873 0.9057971  0.81403506]
+F-1 Score per class : [0.9680944 0.9493671 0.8974855]
+Avg Loss : 0.2045
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1. 0. 0.]
+Precision per class : [0.733 0.    0.   ]
+F-1 Score per class : [0.8459319 0.        0.       ]
+Avg Loss : 5.8360
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.99214226 0.1603261  0.13215859]
+Precision per class : [0.773372  0.880597  0.8450704]
+F-1 Score per class : [0.8692029  0.27126437 0.22857143]
+Avg Loss : 4.7488
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9719203  0.96067417 0.9358407 ]
+Precision per class : [0.98260075 0.92432433 0.91558444]
+F-1 Score per class : [0.9772314  0.94214875 0.9256018 ]
+Avg Loss : 0.2573
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9645704  0.96561605 0.9483871 ]
+Precision per class : [0.9846293  0.88684213 0.91875   ]
+F-1 Score per class : [0.97449666 0.92455417 0.93333334]
+Avg Loss : 0.2322
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9326134 0.9446064 0.9769874]
+Precision per class : [0.9871971 0.8       0.8584559]
+F-1 Score per class : [0.9591292  0.8663101  0.91389436]
+Avg Loss : 0.3807
+===================== Training : Epoch 7 ===========================
+Epoch [7/50], Step [100/853], Loss: 0.0909, LR: 4.9924e-05
+Epoch [7/50], Step [200/853], Loss: 0.1280, LR: 4.99072e-05
+Epoch [7/50], Step [300/853], Loss: 0.1344, LR: 4.98888e-05
+Epoch [7/50], Step [400/853], Loss: 0.1419, LR: 4.98687e-05
+Epoch [7/50], Step [500/853], Loss: 0.1323, LR: 4.98469e-05
+Epoch [7/50], Step [600/853], Loss: 0.1490, LR: 4.98234e-05
+Epoch [7/50], Step [700/853], Loss: 0.1443, LR: 4.97983e-05
+Epoch [7/50], Step [800/853], Loss: 0.1501, LR: 4.97716e-05
+===================== Testing : Epoch 7 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9679849  0.96875    0.99557525]
+Precision per class : [0.996124   0.9489796  0.88582677]
+F-1 Score per class : [0.9818529  0.9587629  0.93750006]
+Avg Loss : 0.1268
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9459459 0.872     0.7587463]
+Precision per class : [0.88814694 0.829686   0.9576817 ]
+F-1 Score per class : [0.9161357  0.85031694 0.84668565]
+Avg Loss : 0.8728
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.97433704 0.98255813 0.99148935]
+Precision per class : [0.9956294  0.93370163 0.92828685]
+F-1 Score per class : [0.98486817 0.9575071  0.95884776]
+Avg Loss : 0.1352
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.8599222  0.97832817 1.        ]
+Precision per class : [0.996493  0.7133183 0.6848   ]
+F-1 Score per class : [0.92318404 0.82506526 0.8129155 ]
+Avg Loss : 0.3931
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.93686444 0.9946808  1.        ]
+Precision per class : [0.9990963 0.9166667 0.8013817]
+F-1 Score per class : [0.9669801  0.95408165 0.8897411 ]
+Avg Loss : 0.1938
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1. 0. 0.]
+Precision per class : [0.733 0.    0.   ]
+F-1 Score per class : [0.8459319 0.        0.       ]
+Avg Loss : 6.3386
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9937965  0.14130434 0.14537445]
+Precision per class : [0.77341485 0.962963   0.835443  ]
+F-1 Score per class : [0.86986417 0.24644548 0.2476548 ]
+Avg Loss : 5.4615
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.98233694 0.94382024 0.9756637 ]
+Precision per class : [0.9859091  0.973913   0.93630576]
+F-1 Score per class : [0.98411983 0.95863056 0.9555797 ]
+Avg Loss : 0.1489
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.969442   0.97421205 0.9806452 ]
+Precision per class : [0.9922937  0.94182825 0.9029703 ]
+F-1 Score per class : [0.98073477 0.9577465  0.94020617]
+Avg Loss : 0.1275
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9490281 0.9591837 0.9958159]
+Precision per class : [0.99277    0.91135734 0.8469751 ]
+F-1 Score per class : [0.97040635 0.93465906 0.9153846 ]
+Avg Loss : 0.2227
+===================== Training : Epoch 8 ===========================
+Epoch [8/50], Step [100/853], Loss: 0.0795, LR: 4.97274e-05
+Epoch [8/50], Step [200/853], Loss: 0.0986, LR: 4.96964e-05
+Epoch [8/50], Step [300/853], Loss: 0.1006, LR: 4.96638e-05
+Epoch [8/50], Step [400/853], Loss: 0.0835, LR: 4.96296e-05
+Epoch [8/50], Step [500/853], Loss: 0.1271, LR: 4.95936e-05
+Epoch [8/50], Step [600/853], Loss: 0.1286, LR: 4.95561e-05
+Epoch [8/50], Step [700/853], Loss: 0.1133, LR: 4.95169e-05
+Epoch [8/50], Step [800/853], Loss: 0.1176, LR: 4.9476e-05
+===================== Testing : Epoch 8 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.97551787 0.96875    0.99115044]
+Precision per class : [0.99519694 0.93939394 0.91803277]
+F-1 Score per class : [0.9852592  0.9538461  0.95319146]
+Avg Loss : 0.1116
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.93100995 0.945      0.87609327]
+Precision per class : [0.94649315 0.88276505 0.9412686 ]
+F-1 Score per class : [0.9386877  0.912823   0.90751225]
+Avg Loss : 0.9134
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.97604793 0.99418604 0.96595746]
+Precision per class : [0.9921739  0.9293478  0.93801653]
+F-1 Score per class : [0.98404485 0.96067417 0.9517819 ]
+Avg Loss : 0.2115
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.5871163 0.9752322 1.       ]
+Precision per class : [0.9941435  0.33475026 0.5653897 ]
+F-1 Score per class : [0.7382441  0.49841774 0.7223629 ]
+Avg Loss : 1.3876
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.94491524 0.99202126 1.        ]
+Precision per class : [0.9986565 0.9097561 0.8330341]
+F-1 Score per class : [0.9710429  0.94910944 0.90891284]
+Avg Loss : 0.1939
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.         0.         0.02197802]
+Precision per class : [0.7354515 0.        1.       ]
+F-1 Score per class : [0.8475622  0.         0.04301075]
+Avg Loss : 3.5460
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9888337  0.17934783 0.2819383 ]
+Precision per class : [0.7919841 0.8918919 0.8707483]
+F-1 Score per class : [0.8795291  0.29864255 0.42595673]
+Avg Loss : 3.3251
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.98007244 0.9353933  0.95132744]
+Precision per class : [0.9796288  0.95415473 0.93886465]
+F-1 Score per class : [0.97985053 0.94468087 0.945055  ]
+Avg Loss : 0.2861
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9720992  0.9398281  0.95913976]
+Precision per class : [0.98210293 0.92394364 0.9253112 ]
+F-1 Score per class : [0.97707546 0.9318182  0.9419219 ]
+Avg Loss : 0.3177
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9239741  0.93877554 0.9832636 ]
+Precision per class : [0.98662364 0.8029925  0.8289242 ]
+F-1 Score per class : [0.95427173 0.86559135 0.8995215 ]
+Avg Loss : 0.4609
+===================== Training : Epoch 9 ===========================
+Epoch [9/50], Step [100/853], Loss: 0.0904, LR: 4.94103e-05
+Epoch [9/50], Step [200/853], Loss: 0.0939, LR: 4.93653e-05
+Epoch [9/50], Step [300/853], Loss: 0.0897, LR: 4.93187e-05
+Epoch [9/50], Step [400/853], Loss: 0.0948, LR: 4.92705e-05
+Epoch [9/50], Step [500/853], Loss: 0.1038, LR: 4.92206e-05
+Epoch [9/50], Step [600/853], Loss: 0.1170, LR: 4.91691e-05
+Epoch [9/50], Step [700/853], Loss: 0.1146, LR: 4.91159e-05
+Epoch [9/50], Step [800/853], Loss: 0.1085, LR: 4.90612e-05
+===================== Testing : Epoch 9 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.980226   1.         0.99115044]
+Precision per class : [0.99808246 0.95049506 0.93333334]
+F-1 Score per class : [0.98907363 0.9746193  0.9613734 ]
+Avg Loss : 0.0746
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9491465  0.7945     0.81559765]
+Precision per class : [0.8427534  0.87984496 0.9240297 ]
+F-1 Score per class : [0.89279145 0.83499736 0.8664344 ]
+Avg Loss : 0.9760
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9674936  0.9883721  0.99148935]
+Precision per class : [0.99647576 0.90425533 0.9209486 ]
+F-1 Score per class : [0.9817708 0.9444444 0.954918 ]
+Avg Loss : 0.1280
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9295288  0.98142415 1.        ]
+Precision per class : [0.99721706 0.87327826 0.7853211 ]
+F-1 Score per class : [0.9621839  0.9241982  0.87975335]
+Avg Loss : 0.2771
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9483051 0.9946808 1.       ]
+Precision per class : [0.9991071 0.9211823 0.8375451]
+F-1 Score per class : [0.9730434  0.95652175 0.9115913 ]
+Avg Loss : 0.1707
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.         0.         0.03296703]
+Precision per class : [0.7376719 0.        0.7894737]
+F-1 Score per class : [0.8490348  0.         0.06329114]
+Avg Loss : 4.9353
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9917287  0.18478261 0.22026432]
+Precision per class : [0.7867454 0.9577465 0.8264463]
+F-1 Score per class : [0.8774241  0.30979496 0.34782606]
+Avg Loss : 3.7850
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9882246  0.94382024 0.960177  ]
+Precision per class : [0.98288286 0.96275073 0.9709172 ]
+F-1 Score per class : [0.9855465 0.9531915 0.9655173]
+Avg Loss : 0.1440
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9853853 0.9340974 0.9548387]
+Precision per class : [0.9806082  0.9476744  0.96732026]
+F-1 Score per class : [0.982991   0.9408369  0.96103895]
+Avg Loss : 0.1831
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9688985  0.93002915 0.9707113 ]
+Precision per class : [0.9833406 0.8985916 0.928    ]
+F-1 Score per class : [0.9760662  0.91404015 0.9488753 ]
+Avg Loss : 0.1904
+===================== Training : Epoch 10 ===========================
+Epoch [10/50], Step [100/853], Loss: 0.0685, LR: 4.89743e-05
+Epoch [10/50], Step [200/853], Loss: 0.1682, LR: 4.89155e-05
+Epoch [10/50], Step [300/853], Loss: 0.1324, LR: 4.88551e-05
+Epoch [10/50], Step [400/853], Loss: 0.1176, LR: 4.87931e-05
+Epoch [10/50], Step [500/853], Loss: 0.1057, LR: 4.87295e-05
+Epoch [10/50], Step [600/853], Loss: 0.0960, LR: 4.86643e-05
+Epoch [10/50], Step [700/853], Loss: 0.0992, LR: 4.85975e-05
+Epoch [10/50], Step [800/853], Loss: 0.0971, LR: 4.85292e-05
+===================== Testing : Epoch 10 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.95386064 0.9895833  0.99557525]
+Precision per class : [0.99802953 0.7307692  0.9414226 ]
+F-1 Score per class : [0.9754453  0.84070796 0.9677419 ]
+Avg Loss : 0.1214
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9434566 0.9035    0.8688047]
+Precision per class : [0.90856165 0.895885   0.9558942 ]
+F-1 Score per class : [0.9256804 0.8996763 0.9102711]
+Avg Loss : 0.5602
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.97604793 0.99418604 0.9829787 ]
+Precision per class : [0.995637   0.91935486 0.9467213 ]
+F-1 Score per class : [0.98574513 0.9553073  0.9645094 ]
+Avg Loss : 0.0933
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.794639   0.99380803 0.99766356]
+Precision per class : [0.99837047 0.4769688  0.7763636 ]
+F-1 Score per class : [0.88493013 0.64457834 0.8732106 ]
+Avg Loss : 0.5156
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.95508474 0.9946808  1.        ]
+Precision per class : [0.9991135  0.9396985  0.84981686]
+F-1 Score per class : [0.97660315 0.96640825 0.9188119 ]
+Avg Loss : 0.1088
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1. 0. 0.]
+Precision per class : [0.733 0.    0.   ]
+F-1 Score per class : [0.8459319 0.        0.       ]
+Avg Loss : 5.0519
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.990488   0.20108695 0.18722467]
+Precision per class : [0.7831916 0.902439  0.85     ]
+F-1 Score per class : [0.87472606 0.32888886 0.30685923]
+Avg Loss : 4.0144
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.98777175 0.9522472  0.94690263]
+Precision per class : [0.98154813 0.9576271  0.9727273 ]
+F-1 Score per class : [0.9846502  0.95492953 0.9596412 ]
+Avg Loss : 0.1532
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.98892826 0.9369627  0.8967742 ]
+Precision per class : [0.96960485 0.95335275 0.97887325]
+F-1 Score per class : [0.9791713  0.94508666 0.93602693]
+Avg Loss : 0.2731
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9684665  0.95335275 0.9539749 ]
+Precision per class : [0.98333335 0.88617885 0.936345  ]
+F-1 Score per class : [0.9758433 0.9185393 0.9450778]
+Avg Loss : 0.1563
+===================== Training : Epoch 11 ===========================
+Epoch [11/50], Step [100/853], Loss: 0.0251, LR: 4.84215e-05
+Epoch [11/50], Step [200/853], Loss: 0.0885, LR: 4.83492e-05
+Epoch [11/50], Step [300/853], Loss: 0.0664, LR: 4.82753e-05
+Epoch [11/50], Step [400/853], Loss: 0.0947, LR: 4.81999e-05
+Epoch [11/50], Step [500/853], Loss: 0.0925, LR: 4.81228e-05
+Epoch [11/50], Step [600/853], Loss: 0.0905, LR: 4.80443e-05
+Epoch [11/50], Step [700/853], Loss: 0.0931, LR: 4.79642e-05
+Epoch [11/50], Step [800/853], Loss: 0.0877, LR: 4.78825e-05
+===================== Testing : Epoch 11 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9557439  0.96875    0.99115044]
+Precision per class : [0.99509805 0.744      0.9372385 ]
+F-1 Score per class : [0.9750241  0.841629   0.96344084]
+Avg Loss : 0.1694
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.928165   0.945      0.81997085]
+Precision per class : [0.94978166 0.8385093  0.9517766 ]
+F-1 Score per class : [0.938849  0.8885755 0.880971 ]
+Avg Loss : 0.9771
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9863131  0.9883721  0.97021276]
+Precision per class : [0.99225473 0.9497207  0.97021276]
+F-1 Score per class : [0.98927504 0.968661   0.97021276]
+Avg Loss : 0.1696
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9126675 0.9721362 1.       ]
+Precision per class : [0.9957547  0.7621359  0.80451125]
+F-1 Score per class : [0.9524024  0.85442173 0.8916666 ]
+Avg Loss : 0.3262
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9576271  0.99202126 1.        ]
+Precision per class : [0.99867433 0.9301746  0.86567163]
+F-1 Score per class : [0.9777201 0.9601029 0.928    ]
+Avg Loss : 0.1493
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.         0.01734104 0.        ]
+Precision per class : [0.73446894 1.         0.        ]
+F-1 Score per class : [0.8469093  0.03409091 0.        ]
+Avg Loss : 5.1339
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9950372  0.1548913  0.14977974]
+Precision per class : [0.77537864 0.9661017  0.8717949 ]
+F-1 Score per class : [0.8715812  0.26697892 0.2556391 ]
+Avg Loss : 4.9776
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.99230075 0.9353933  0.9579646 ]
+Precision per class : [0.9811912 0.9823009 0.9752252]
+F-1 Score per class : [0.9867148 0.9582734 0.9665178]
+Avg Loss : 0.2440
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9875997  0.95415473 0.95913976]
+Precision per class : [0.98454744 0.95965415 0.9695652 ]
+F-1 Score per class : [0.9860712  0.95689654 0.96432436]
+Avg Loss : 0.1841
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9572354  0.96209913 0.9853557 ]
+Precision per class : [0.9910554  0.8967391  0.88533837]
+F-1 Score per class : [0.97385186 0.92827004 0.9326733 ]
+Avg Loss : 0.2402
+===================== Training : Epoch 12 ===========================
+Epoch [12/50], Step [100/853], Loss: 0.2377, LR: 4.77546e-05
+Epoch [12/50], Step [200/853], Loss: 0.1920, LR: 4.76691e-05
+Epoch [12/50], Step [300/853], Loss: 0.1432, LR: 4.75821e-05
+Epoch [12/50], Step [400/853], Loss: 0.1324, LR: 4.74936e-05
+Epoch [12/50], Step [500/853], Loss: 0.1355, LR: 4.74035e-05
+Epoch [12/50], Step [600/853], Loss: 0.1278, LR: 4.7312e-05
+Epoch [12/50], Step [700/853], Loss: 0.1217, LR: 4.72189e-05
+Epoch [12/50], Step [800/853], Loss: 0.1112, LR: 4.71244e-05
+===================== Testing : Epoch 12 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9444444  0.9895833  0.99115044]
+Precision per class : [0.9970179 0.7037037 0.9218107]
+F-1 Score per class : [0.9700194  0.82251084 0.95522386]
+Avg Loss : 0.2090
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.93634427 0.9465     0.8921283 ]
+Precision per class : [0.9529497 0.8920829 0.9422633]
+F-1 Score per class : [0.94457406 0.9184861  0.9165107 ]
+Avg Loss : 0.7579
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.97775877 0.9883721  0.98723406]
+Precision per class : [0.9956446  0.92896175 0.94693875]
+F-1 Score per class : [0.9866206  0.95774645 0.9666666 ]
+Avg Loss : 0.1451
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.6822309 0.9628483 1.       ]
+Precision per class : [0.99245286 0.36078885 0.6993464 ]
+F-1 Score per class : [0.8086088  0.52489454 0.82307696]
+Avg Loss : 1.1353
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9322034 0.9946808 1.       ]
+Precision per class : [0.99909174 0.87383175 0.81403506]
+F-1 Score per class : [0.9644893  0.93034816 0.8974855 ]
+Avg Loss : 0.2202
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1. 0. 0.]
+Precision per class : [0.733 0.    0.   ]
+F-1 Score per class : [0.8459319 0.        0.       ]
+Avg Loss : 4.9265
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.98759305 0.18478261 0.20264317]
+Precision per class : [0.7829508 0.8607595 0.8288288]
+F-1 Score per class : [0.8734456  0.30425057 0.32566372]
+Avg Loss : 3.5790
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.98867756 0.9325843  0.9623894 ]
+Precision per class : [0.98156476 0.98224854 0.9581498 ]
+F-1 Score per class : [0.9851084 0.9567724 0.960265 ]
+Avg Loss : 0.2460
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9836138 0.9398281 0.9677419]
+Precision per class : [0.9840496  0.95072466 0.9574468 ]
+F-1 Score per class : [0.98383164 0.94524497 0.9625668 ]
+Avg Loss : 0.2102
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.94038874 0.95335275 0.9874477 ]
+Precision per class : [0.9899955 0.8278481 0.8708487]
+F-1 Score per class : [0.9645548  0.8861788  0.92549014]
+Avg Loss : 0.3330
+===================== Training : Epoch 13 ===========================
+Epoch [13/50], Step [100/853], Loss: 0.0242, LR: 4.69769e-05
+Epoch [13/50], Step [200/853], Loss: 0.0432, LR: 4.68786e-05
+Epoch [13/50], Step [300/853], Loss: 0.0640, LR: 4.67789e-05
+Epoch [13/50], Step [400/853], Loss: 0.0774, LR: 4.66777e-05
+Epoch [13/50], Step [500/853], Loss: 0.0756, LR: 4.6575e-05
+Epoch [13/50], Step [600/853], Loss: 0.0700, LR: 4.6471e-05
+Epoch [13/50], Step [700/853], Loss: 0.0768, LR: 4.63654e-05
+Epoch [13/50], Step [800/853], Loss: 0.0677, LR: 4.62585e-05
+===================== Testing : Epoch 13 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.95856875 0.96875    0.9867257 ]
+Precision per class : [0.9941406  0.75       0.94491524]
+F-1 Score per class : [0.97603065 0.8454546  0.96536803]
+Avg Loss : 0.1622
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.91002846 0.936      0.85495627]
+Precision per class : [0.9520089 0.8509091 0.9050926]
+F-1 Score per class : [0.9305454  0.8914286  0.87931037]
+Avg Loss : 0.6687
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9846022  0.9883721  0.96595746]
+Precision per class : [0.9913867 0.9497207 0.9618644]
+F-1 Score per class : [0.98798287 0.968661   0.9639066 ]
+Avg Loss : 0.1301
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.74275833 0.996904   1.        ]
+Precision per class : [0.99941826 0.41655886 0.74825174]
+F-1 Score per class : [0.85218257 0.58759123 0.856     ]
+Avg Loss : 0.6890
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9105932  0.99734044 1.        ]
+Precision per class : [0.9995349 0.7747934 0.819788 ]
+F-1 Score per class : [0.9529934 0.872093  0.9009709]
+Avg Loss : 0.2777
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.         0.         0.00659341]
+Precision per class : [0.7337337 0.        1.       ]
+F-1 Score per class : [0.84642035 0.         0.01310044]
+Avg Loss : 6.3919
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9888337  0.16304348 0.24889868]
+Precision per class : [0.78677195 0.90909094 0.837037  ]
+F-1 Score per class : [0.87630564 0.27649772 0.38370118]
+Avg Loss : 4.0947
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.98097825 0.94101125 0.9712389 ]
+Precision per class : [0.98454547 0.95170456 0.9461207 ]
+F-1 Score per class : [0.98275864 0.9463277  0.9585152 ]
+Avg Loss : 0.1735
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9716563 0.9312321 0.9763441]
+Precision per class : [0.9842979 0.900277  0.9419087]
+F-1 Score per class : [0.97793627 0.91549295 0.9588173 ]
+Avg Loss : 0.2179
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.91187906 0.9504373  0.9874477 ]
+Precision per class : [0.9892221  0.7409091  0.83985764]
+F-1 Score per class : [0.9489773  0.83269477 0.9076923 ]
+Avg Loss : 0.3278
+===================== Training : Epoch 14 ===========================
+Epoch [14/50], Step [100/853], Loss: 0.0312, LR: 4.60921e-05
+Epoch [14/50], Step [200/853], Loss: 0.0585, LR: 4.59815e-05
+Epoch [14/50], Step [300/853], Loss: 0.0594, LR: 4.58696e-05
+Epoch [14/50], Step [400/853], Loss: 0.0984, LR: 4.57562e-05
+Epoch [14/50], Step [500/853], Loss: 0.0973, LR: 4.56415e-05
+Epoch [14/50], Step [600/853], Loss: 0.1001, LR: 4.55253e-05
+Epoch [14/50], Step [700/853], Loss: 0.1025, LR: 4.54078e-05
+Epoch [14/50], Step [800/853], Loss: 0.0925, LR: 4.5289e-05
+===================== Testing : Epoch 14 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.98775893 0.9479167  0.9867257 ]
+Precision per class : [0.9924314  0.9680851  0.95708156]
+F-1 Score per class : [0.99008965 0.95789474 0.97167754]
+Avg Loss : 0.1094
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9427454 0.9245    0.8622449]
+Precision per class : [0.938075   0.88257754 0.93665874]
+F-1 Score per class : [0.94040436 0.9030525  0.8979127 ]
+Avg Loss : 0.8029
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9888794  0.9883721  0.97021276]
+Precision per class : [0.9922747  0.9497207  0.98275864]
+F-1 Score per class : [0.9905741 0.968661  0.9764454]
+Avg Loss : 0.1602
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.92736703 0.9597523  1.        ]
+Precision per class : [0.9939759 0.8072917 0.8199234]
+F-1 Score per class : [0.9595169  0.87694484 0.90105265]
+Avg Loss : 0.3162
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9601695 0.9893617 1.       ]
+Precision per class : [0.9982379  0.9465649  0.86405957]
+F-1 Score per class : [0.97883373 0.9674902  0.92707294]
+Avg Loss : 0.1481
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1. 0. 0.]
+Precision per class : [0.733 0.    0.   ]
+F-1 Score per class : [0.8459319 0.        0.       ]
+Avg Loss : 4.0207
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9954508  0.10597826 0.2092511 ]
+Precision per class : [0.7822555 1.        0.766129 ]
+F-1 Score per class : [0.8760692  0.19164619 0.3287197 ]
+Avg Loss : 3.7895
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9941123  0.91573036 0.94690263]
+Precision per class : [0.9764235  0.9819277  0.98165137]
+F-1 Score per class : [0.98518854 0.9476744  0.96396387]
+Avg Loss : 0.2584
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9906997 0.9226361 0.9354839]
+Precision per class : [0.97515255 0.9583333  0.98416287]
+F-1 Score per class : [0.9828647  0.94014597 0.95920616]
+Avg Loss : 0.2669
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.96241903 0.9329446  0.9832636 ]
+Precision per class : [0.9862771  0.9039548  0.89866155]
+F-1 Score per class : [0.974202   0.91822094 0.939061  ]
+Avg Loss : 0.2703
+===================== Training : Epoch 15 ===========================
+Epoch [15/50], Step [100/853], Loss: 0.0567, LR: 4.51045e-05
+Epoch [15/50], Step [200/853], Loss: 0.0941, LR: 4.49822e-05
+Epoch [15/50], Step [300/853], Loss: 0.0772, LR: 4.48586e-05
+Epoch [15/50], Step [400/853], Loss: 0.0827, LR: 4.47336e-05
+Epoch [15/50], Step [500/853], Loss: 0.0812, LR: 4.46073e-05
+Epoch [15/50], Step [600/853], Loss: 0.0781, LR: 4.44797e-05
+Epoch [15/50], Step [700/853], Loss: 0.0820, LR: 4.43508e-05
+Epoch [15/50], Step [800/853], Loss: 0.0820, LR: 4.42206e-05
+===================== Testing : Epoch 15 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.92655367 1.         0.99557525]
+Precision per class : [0.99898475 0.6666667  0.88235295]
+F-1 Score per class : [0.96140695 0.8        0.9355509 ]
+Avg Loss : 0.2391
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.89082503 0.9445     0.8746356 ]
+Precision per class : [0.94706994 0.857078   0.8988764 ]
+F-1 Score per class : [0.9180869  0.89866793 0.88659036]
+Avg Loss : 0.8032
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9657827  0.99418604 0.98723406]
+Precision per class : [0.99646956 0.89528793 0.9206349 ]
+F-1 Score per class : [0.9808862 0.9421488 0.9527721]
+Avg Loss : 0.1642
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.91526157 0.9597523  1.        ]
+Precision per class : [0.9938967  0.8051948  0.77959925]
+F-1 Score per class : [0.9529598 0.8757062 0.8761515]
+Avg Loss : 0.3873
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9275424 0.9946808 1.       ]
+Precision per class : [0.99908715 0.8779343  0.79588336]
+F-1 Score per class : [0.9619864  0.9326683  0.88634187]
+Avg Loss : 0.2862
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.9990905  0.02890173 0.08791209]
+Precision per class : [0.745251  0.8333333 1.       ]
+F-1 Score per class : [0.8537012  0.05586592 0.16161616]
+Avg Loss : 3.8100
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9834574  0.24456522 0.36343613]
+Precision per class : [0.80801904 0.8910891  0.84183675]
+F-1 Score per class : [0.8871479 0.3837953 0.5076923]
+Avg Loss : 2.8454
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9723732  0.96348315 0.9778761 ]
+Precision per class : [0.9894009 0.9245283 0.9305263]
+F-1 Score per class : [0.9808132 0.9436039 0.9536138]
+Avg Loss : 0.1419
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.95659876 0.9885387  0.9806452 ]
+Precision per class : [0.9940175  0.88917524 0.8923679 ]
+F-1 Score per class : [0.9749492  0.9362279  0.93442625]
+Avg Loss : 0.1482
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.90712744 0.97959185 1.        ]
+Precision per class : [0.99667776 0.79058826 0.7913907 ]
+F-1 Score per class : [0.9497965  0.875      0.88354903]
+Avg Loss : 0.3509
+===================== Training : Epoch 16 ===========================
+Epoch [16/50], Step [100/853], Loss: 0.1072, LR: 4.40189e-05
+Epoch [16/50], Step [200/853], Loss: 0.1246, LR: 4.38855e-05
+Epoch [16/50], Step [300/853], Loss: 0.0952, LR: 4.37508e-05
+Epoch [16/50], Step [400/853], Loss: 0.0989, LR: 4.36149e-05
+Epoch [16/50], Step [500/853], Loss: 0.0950, LR: 4.34777e-05
+Epoch [16/50], Step [600/853], Loss: 0.0947, LR: 4.33392e-05
+Epoch [16/50], Step [700/853], Loss: 0.0848, LR: 4.31995e-05
+Epoch [16/50], Step [800/853], Loss: 0.0876, LR: 4.30587e-05
+===================== Testing : Epoch 16 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9595104  0.9895833  0.99115044]
+Precision per class : [0.9970646  0.77868855 0.93333334]
+F-1 Score per class : [0.9779271 0.8715596 0.9613734]
+Avg Loss : 0.1650
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.91073966 0.959      0.82580173]
+Precision per class : [0.9613363 0.8393873 0.9174089]
+F-1 Score per class : [0.9353542  0.89521587 0.8691983 ]
+Avg Loss : 0.7063
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.98203593 0.99418604 0.9787234 ]
+Precision per class : [0.9948007 0.9144385 0.9787234]
+F-1 Score per class : [0.9883771  0.95264626 0.9787234 ]
+Avg Loss : 0.1510
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.7825335  0.99380803 1.        ]
+Precision per class : [0.99889624 0.44769874 0.8       ]
+F-1 Score per class : [0.87757576 0.6173077  0.88888896]
+Avg Loss : 0.5887
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.94237286 0.99202126 1.        ]
+Precision per class : [0.9986529 0.8923445 0.836036 ]
+F-1 Score per class : [0.96969694 0.9395466  0.9106968 ]
+Avg Loss : 0.2421
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.9995453 0.        0.       ]
+Precision per class : [0.732911 0.       0.      ]
+F-1 Score per class : [0.84571 0.      0.     ]
+Avg Loss : 5.1659
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.99421006 0.16304348 0.16079295]
+Precision per class : [0.7772389 0.9230769 0.8902439]
+F-1 Score per class : [0.87243694 0.2771363  0.27238804]
+Avg Loss : 4.9154
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.98324275 0.94101125 0.94690263]
+Precision per class : [0.9796931 0.9254144 0.977169 ]
+F-1 Score per class : [0.9814647  0.93314767 0.9617978 ]
+Avg Loss : 0.2788
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9645704  0.9455587  0.96344084]
+Precision per class : [0.98373985 0.835443   0.9676026 ]
+F-1 Score per class : [0.97406083 0.88709676 0.9655172 ]
+Avg Loss : 0.3302
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.92181426 0.9591837  0.9874477 ]
+Precision per class : [0.99071497 0.7477273  0.8708487 ]
+F-1 Score per class : [0.9550235  0.8403576  0.92549014]
+Avg Loss : 0.4345
+===================== Training : Epoch 17 ===========================
+Epoch [17/50], Step [100/853], Loss: 0.0947, LR: 4.28408e-05
+Epoch [17/50], Step [200/853], Loss: 0.0690, LR: 4.26968e-05
+Epoch [17/50], Step [300/853], Loss: 0.0470, LR: 4.25517e-05
+Epoch [17/50], Step [400/853], Loss: 0.0491, LR: 4.24054e-05
+Epoch [17/50], Step [500/853], Loss: 0.0521, LR: 4.2258e-05
+Epoch [17/50], Step [600/853], Loss: 0.0520, LR: 4.21094e-05
+Epoch [17/50], Step [700/853], Loss: 0.0478, LR: 4.19596e-05
+Epoch [17/50], Step [800/853], Loss: 0.0543, LR: 4.18087e-05
+===================== Testing : Epoch 17 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9868173  0.96875    0.96902657]
+Precision per class : [0.9905482 0.9489796 0.9605263]
+F-1 Score per class : [0.9886792 0.9587629 0.9647577]
+Avg Loss : 0.1752
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.93669987 0.9425     0.8294461 ]
+Precision per class : [0.944086   0.86151737 0.94361526]
+F-1 Score per class : [0.9403784  0.90019107 0.88285494]
+Avg Loss : 0.8195
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9786142 0.9883721 0.9617021]
+Precision per class : [0.9904762 0.9189189 0.9576271]
+F-1 Score per class : [0.9845094 0.952381  0.9596603]
+Avg Loss : 0.1931
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.94076955 0.98452014 1.        ]
+Precision per class : [0.9977075  0.88088644 0.8199234 ]
+F-1 Score per class : [0.9684023  0.9298246  0.90105265]
+Avg Loss : 0.2672
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9504237 0.9893617 0.9978448]
+Precision per class : [0.9977758 0.9140049 0.8495413]
+F-1 Score per class : [0.9735243  0.95019156 0.91774035]
+Avg Loss : 0.2083
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1. 0. 0.]
+Precision per class : [0.733 0.    0.   ]
+F-1 Score per class : [0.8459319 0.        0.       ]
+Avg Loss : 6.0530
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9937965  0.1548913  0.16960353]
+Precision per class : [0.7774183  0.890625   0.90588236]
+F-1 Score per class : [0.8723907  0.2638889  0.28571427]
+Avg Loss : 5.2655
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9882246  0.91573036 0.9424779 ]
+Precision per class : [0.9749777 0.964497  0.9681818]
+F-1 Score per class : [0.9815565  0.93948126 0.955157  ]
+Avg Loss : 0.2742
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9840567  0.9226361  0.93978494]
+Precision per class : [0.9758454  0.92528737 0.97762865]
+F-1 Score per class : [0.97993386 0.9239598  0.9583333 ]
+Avg Loss : 0.2956
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9438445  0.9504373  0.98117155]
+Precision per class : [0.9882406  0.85117495 0.86531365]
+F-1 Score per class : [0.9655325  0.89807165 0.9196079 ]
+Avg Loss : 0.3299
+===================== Training : Epoch 18 ===========================
+Epoch [18/50], Step [100/853], Loss: 0.0941, LR: 4.15757e-05
+Epoch [18/50], Step [200/853], Loss: 0.0665, LR: 4.14219e-05
+Epoch [18/50], Step [300/853], Loss: 0.0567, LR: 4.12671e-05
+Epoch [18/50], Step [400/853], Loss: 0.0669, LR: 4.11112e-05
+Epoch [18/50], Step [500/853], Loss: 0.0679, LR: 4.09542e-05
+Epoch [18/50], Step [600/853], Loss: 0.0650, LR: 4.07961e-05
+Epoch [18/50], Step [700/853], Loss: 0.0658, LR: 4.0637e-05
+Epoch [18/50], Step [800/853], Loss: 0.0601, LR: 4.04768e-05
+===================== Testing : Epoch 18 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.98775893 0.9583333  0.9867257 ]
+Precision per class : [0.9933712  0.96842104 0.95708156]
+F-1 Score per class : [0.9905571  0.9633508  0.97167754]
+Avg Loss : 0.1242
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.8954481  0.9525     0.80029154]
+Precision per class : [0.9519849  0.81900257 0.90519375]
+F-1 Score per class : [0.9228514 0.8807212 0.8495164]
+Avg Loss : 0.9427
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9863131 0.9883721 0.9787234]
+Precision per class : [0.9939655 0.9444444 0.9745763]
+F-1 Score per class : [0.9901245  0.96590906 0.9766454 ]
+Avg Loss : 0.1241
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.91958493 0.9690403  1.        ]
+Precision per class : [0.99532056 0.8005115  0.79850745]
+F-1 Score per class : [0.955955  0.8767507 0.8879668]
+Avg Loss : 0.3498
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.95254236 0.99202126 1.        ]
+Precision per class : [0.99866724 0.91646194 0.8560886 ]
+F-1 Score per class : [0.9750596 0.9527458 0.9224652]
+Avg Loss : 0.1993
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1. 0. 0.]
+Precision per class : [0.733 0.    0.   ]
+F-1 Score per class : [0.8459319 0.        0.       ]
+Avg Loss : 5.2435
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.99421006 0.18206522 0.19823788]
+Precision per class : [0.783317   0.95714283 0.8910891 ]
+F-1 Score per class : [0.8762529  0.30593607 0.32432434]
+Avg Loss : 4.3217
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.98913044 0.93820226 0.95132744]
+Precision per class : [0.9802514 0.9709302 0.9684685]
+F-1 Score per class : [0.9846709 0.9542857 0.9598214]
+Avg Loss : 0.1999
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9800708 0.9713467 0.9548387]
+Precision per class : [0.9861854  0.92622954 0.96103895]
+F-1 Score per class : [0.9831186  0.9482517  0.95792884]
+Avg Loss : 0.1868
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9183585  0.98542273 0.99372387]
+Precision per class : [0.99625117 0.78971964 0.82752615]
+F-1 Score per class : [0.95572037 0.8767834  0.9030419 ]
+Avg Loss : 0.3178
+===================== Training : Epoch 19 ===========================
+Epoch [19/50], Step [100/853], Loss: 0.0034, LR: 4.02298e-05
+Epoch [19/50], Step [200/853], Loss: 0.0026, LR: 4.0067e-05
+Epoch [19/50], Step [300/853], Loss: 0.0364, LR: 3.99032e-05
+Epoch [19/50], Step [400/853], Loss: 0.0358, LR: 3.97385e-05
+Epoch [19/50], Step [500/853], Loss: 0.0382, LR: 3.95727e-05
+Epoch [19/50], Step [600/853], Loss: 0.0522, LR: 3.9406e-05
+Epoch [19/50], Step [700/853], Loss: 0.0523, LR: 3.92383e-05
+Epoch [19/50], Step [800/853], Loss: 0.0476, LR: 3.90696e-05
+===================== Testing : Epoch 19 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.98775893 0.9375     0.9823009 ]
+Precision per class : [0.99055713 0.9782609  0.9527897 ]
+F-1 Score per class : [0.98915607 0.9574468  0.9673203 ]
+Avg Loss : 0.1688
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9242532  0.842      0.91253644]
+Precision per class : [0.9272208 0.9386845 0.7889099]
+F-1 Score per class : [0.92573464 0.8877175  0.84623194]
+Avg Loss : 0.7406
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.98802394 0.98255813 0.9744681 ]
+Precision per class : [0.992268   0.96022725 0.970339  ]
+F-1 Score per class : [0.99014145 0.97126436 0.9723992 ]
+Avg Loss : 0.1781
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9130999 0.9628483 1.       ]
+Precision per class : [0.99435025 0.84281844 0.74956214]
+F-1 Score per class : [0.95199454 0.898844   0.8568568 ]
+Avg Loss : 0.4106
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.95974576 0.9840425  1.        ]
+Precision per class : [0.99735796 0.9536083  0.85767096]
+F-1 Score per class : [0.9781904  0.9685864  0.92338306]
+Avg Loss : 0.1755
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.        0.        0.0021978]
+Precision per class : [0.7332444 0.        1.       ]
+F-1 Score per class : [0.84609467 0.         0.00438596]
+Avg Loss : 5.7810
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9950372  0.14673913 0.1585903 ]
+Precision per class : [0.7756286  0.96428573 0.8780488 ]
+F-1 Score per class : [0.8717391  0.25471696 0.2686567 ]
+Avg Loss : 5.7375
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.99003625 0.9044944  0.960177  ]
+Precision per class : [0.976765  0.9877301 0.960177 ]
+F-1 Score per class : [0.9833559  0.9442815  0.96017706]
+Avg Loss : 0.2841
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.986271  0.9025788 0.9483871]
+Precision per class : [0.97461706 0.96330273 0.95869565]
+F-1 Score per class : [0.9804094  0.93195266 0.95351344]
+Avg Loss : 0.3444
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9429806 0.9650146 0.9832636]
+Precision per class : [0.9909215 0.8710526 0.8499096]
+F-1 Score per class : [0.9663569 0.9156293 0.9117362]
+Avg Loss : 0.2910
+===================== Training : Epoch 20 ===========================
+Epoch [20/50], Step [100/853], Loss: 0.0606, LR: 3.88097e-05
+Epoch [20/50], Step [200/853], Loss: 0.0546, LR: 3.86387e-05
+Epoch [20/50], Step [300/853], Loss: 0.0385, LR: 3.84668e-05
+Epoch [20/50], Step [400/853], Loss: 0.0411, LR: 3.82939e-05
+Epoch [20/50], Step [500/853], Loss: 0.0635, LR: 3.81202e-05
+Epoch [20/50], Step [600/853], Loss: 0.0743, LR: 3.79456e-05
+Epoch [20/50], Step [700/853], Loss: 0.0735, LR: 3.77701e-05
+Epoch [20/50], Step [800/853], Loss: 0.0686, LR: 3.75938e-05
+===================== Testing : Epoch 20 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.98399246 0.9270833  0.99557525]
+Precision per class : [0.9924027 0.9673913 0.9414226]
+F-1 Score per class : [0.9881796  0.94680846 0.9677419 ]
+Avg Loss : 0.1516
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.93029875 0.929      0.8979592 ]
+Precision per class : [0.94679695 0.9006302  0.9072165 ]
+F-1 Score per class : [0.9384753 0.9145952 0.9025641]
+Avg Loss : 0.6487
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.98374677 0.9767442  0.98723406]
+Precision per class : [0.9939499  0.9655172  0.94693875]
+F-1 Score per class : [0.98882204 0.97109824 0.9666666 ]
+Avg Loss : 0.1575
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9286641  0.95665634 1.        ]
+Precision per class : [0.9935245  0.87288135 0.7810219 ]
+F-1 Score per class : [0.96000004 0.91285086 0.8770492 ]
+Avg Loss : 0.4189
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.954661   0.98138297 1.        ]
+Precision per class : [0.99690264 0.95844156 0.836036  ]
+F-1 Score per class : [0.9753247 0.9697766 0.9106968]
+Avg Loss : 0.2428
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.        0.        0.0043956]
+Precision per class : [0.733489 0.       1.      ]
+F-1 Score per class : [0.8462574  0.         0.00875274]
+Avg Loss : 4.8397
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9917287  0.1576087  0.24889868]
+Precision per class : [0.7864874  0.96666664 0.86259544]
+F-1 Score per class : [0.8772636  0.27102804 0.38632482]
+Avg Loss : 3.6427
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.990942  0.9016854 0.9424779]
+Precision per class : [0.97287685 0.9876923  0.9638009 ]
+F-1 Score per class : [0.98182636 0.9427313  0.9530201 ]
+Avg Loss : 0.3036
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9875997 0.8853868 0.9354839]
+Precision per class : [0.9695652  0.95665634 0.9688196 ]
+F-1 Score per class : [0.97849935 0.91964287 0.95185995]
+Avg Loss : 0.4011
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.96976244 0.92419827 0.9853557 ]
+Precision per class : [0.9855136  0.92690057 0.9127907 ]
+F-1 Score per class : [0.97757465 0.9255475  0.9476862 ]
+Avg Loss : 0.2117
+===================== Training : Epoch 21 ===========================
+Epoch [21/50], Step [100/853], Loss: 0.0094, LR: 3.73224e-05
+Epoch [21/50], Step [200/853], Loss: 0.0415, LR: 3.71439e-05
+Epoch [21/50], Step [300/853], Loss: 0.0610, LR: 3.69647e-05
+Epoch [21/50], Step [400/853], Loss: 0.0458, LR: 3.67846e-05
+Epoch [21/50], Step [500/853], Loss: 0.0373, LR: 3.66038e-05
+Epoch [21/50], Step [600/853], Loss: 0.0423, LR: 3.64222e-05
+Epoch [21/50], Step [700/853], Loss: 0.0379, LR: 3.62398e-05
+Epoch [21/50], Step [800/853], Loss: 0.0345, LR: 3.60566e-05
+===================== Testing : Epoch 21 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9905838 0.96875   0.9823009]
+Precision per class : [0.99338996 0.96875    0.9694323 ]
+F-1 Score per class : [0.99198484 0.96875    0.9758242 ]
+Avg Loss : 0.0983
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9157184 0.9475    0.8731778]
+Precision per class : [0.94948375 0.8672769  0.9308469 ]
+F-1 Score per class : [0.93229544 0.90561527 0.9010907 ]
+Avg Loss : 0.8698
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.98802394 0.98255813 0.97021276]
+Precision per class : [0.99141634 0.9494382  0.9785408 ]
+F-1 Score per class : [0.9897173  0.96571434 0.9743589 ]
+Avg Loss : 0.1803
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9368785  0.9597523  0.99766356]
+Precision per class : [0.99358094 0.8757062  0.8071834 ]
+F-1 Score per class : [0.96439695 0.91580504 0.89237195]
+Avg Loss : 0.4377
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9559322 0.9893617 0.9978448]
+Precision per class : [0.9977886 0.9276808 0.8605948]
+F-1 Score per class : [0.97641206 0.957529   0.9241517 ]
+Avg Loss : 0.2032
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.9990905  0.02023121 0.07032967]
+Precision per class : [0.74298275 0.7777778  0.9411765 ]
+F-1 Score per class : [0.852211   0.03943662 0.13087934]
+Avg Loss : 3.9322
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9884202  0.23369566 0.28414097]
+Precision per class : [0.79746413 0.9347826  0.8543046 ]
+F-1 Score per class : [0.8827331  0.37391308 0.42644626]
+Avg Loss : 3.4272
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9945652  0.92134833 0.9292035 ]
+Precision per class : [0.9734042  0.98203593 0.9859155 ]
+F-1 Score per class : [0.9838709 0.9507247 0.9567198]
+Avg Loss : 0.3232
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.989814   0.91690546 0.9204301 ]
+Precision per class : [0.9713168 0.9467456 0.9884527]
+F-1 Score per class : [0.98047817 0.9315866  0.95322937]
+Avg Loss : 0.3815
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9701944  0.94752187 0.9790795 ]
+Precision per class : [0.9876869  0.89041096 0.9416499 ]
+F-1 Score per class : [0.9788625 0.9180791 0.96     ]
+Avg Loss : 0.2157
+===================== Training : Epoch 22 ===========================
+Epoch [22/50], Step [100/853], Loss: 0.0427, LR: 3.5775e-05
+Epoch [22/50], Step [200/853], Loss: 0.0216, LR: 3.559e-05
+Epoch [22/50], Step [300/853], Loss: 0.0147, LR: 3.54043e-05
+Epoch [22/50], Step [400/853], Loss: 0.0244, LR: 3.52179e-05
+Epoch [22/50], Step [500/853], Loss: 0.0409, LR: 3.50308e-05
+Epoch [22/50], Step [600/853], Loss: 0.0381, LR: 3.48431e-05
+Epoch [22/50], Step [700/853], Loss: 0.0383, LR: 3.46547e-05
+Epoch [22/50], Step [800/853], Loss: 0.0377, LR: 3.44656e-05
+===================== Testing : Epoch 22 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.972693 1.       1.      ]
+Precision per class : [1.        0.9411765 0.9076305]
+F-1 Score per class : [0.98615754 0.969697   0.951579  ]
+Avg Loss : 0.1173
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9192745 0.954     0.8389213]
+Precision per class : [0.9556377 0.8559892 0.9208   ]
+F-1 Score per class : [0.93710345 0.902341   0.87795573]
+Avg Loss : 0.8552
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9734816  0.99418604 0.98723406]
+Precision per class : [0.9964974  0.92432433 0.93172693]
+F-1 Score per class : [0.984855  0.9579832 0.9586777]
+Avg Loss : 0.1790
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9299611  0.97832817 1.        ]
+Precision per class : [0.99675626 0.8681319  0.7896679 ]
+F-1 Score per class : [0.9622009  0.9199417  0.88247424]
+Avg Loss : 0.4147
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.94533896 0.99734044 1.        ]
+Precision per class : [0.99955195 0.92137593 0.8270945 ]
+F-1 Score per class : [0.9716899 0.9578544 0.9053658]
+Avg Loss : 0.2795
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.9990905  0.01156069 0.01758242]
+Precision per class : [0.7357669 0.8       0.8888889]
+F-1 Score per class : [0.8474446  0.02279202 0.03448276]
+Avg Loss : 4.1066
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9863524  0.20108695 0.23348017]
+Precision per class : [0.7879088  0.87058824 0.828125  ]
+F-1 Score per class : [0.876033   0.32671082 0.36426115]
+Avg Loss : 3.4817
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9859601  0.96629214 0.9623894 ]
+Precision per class : [0.986854   0.96358544 0.9602649 ]
+F-1 Score per class : [0.9864069  0.9649369  0.96132594]
+Avg Loss : 0.1609
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9800708  0.9455587  0.96344084]
+Precision per class : [0.9839929  0.9322034  0.95522386]
+F-1 Score per class : [0.98202795 0.93883365 0.95931476]
+Avg Loss : 0.2299
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9438445  0.96793    0.99372387]
+Precision per class : [0.99363345 0.8447837  0.8731618 ]
+F-1 Score per class : [0.96809924 0.9021739  0.92954993]
+Avg Loss : 0.2707
+===================== Training : Epoch 23 ===========================
+Epoch [23/50], Step [100/853], Loss: 0.0407, LR: 3.41751e-05
+Epoch [23/50], Step [200/853], Loss: 0.0788, LR: 3.39845e-05
+Epoch [23/50], Step [300/853], Loss: 0.0718, LR: 3.37933e-05
+Epoch [23/50], Step [400/853], Loss: 0.0563, LR: 3.36014e-05
+Epoch [23/50], Step [500/853], Loss: 0.0542, LR: 3.3409e-05
+Epoch [23/50], Step [600/853], Loss: 0.0481, LR: 3.32161e-05
+Epoch [23/50], Step [700/853], Loss: 0.0487, LR: 3.30225e-05
+Epoch [23/50], Step [800/853], Loss: 0.0492, LR: 3.28285e-05
+===================== Testing : Epoch 23 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.98775893 0.96875    0.99115044]
+Precision per class : [0.9952562  0.96875    0.95726496]
+F-1 Score per class : [0.9914934 0.96875   0.9739131]
+Avg Loss : 0.0913
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.878734   0.9565     0.71865886]
+Precision per class : [0.95442253 0.7707494  0.885894  ]
+F-1 Score per class : [0.9150157  0.85363674 0.79356134]
+Avg Loss : 0.9612
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9811805 0.9883721 0.9744681]
+Precision per class : [0.9930736  0.9392265  0.95416665]
+F-1 Score per class : [0.9870912 0.9631728 0.9642105]
+Avg Loss : 0.1472
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.871163   0.996904   0.99065423]
+Precision per class : [0.99950397 0.61923075 0.8030303 ]
+F-1 Score per class : [0.9309309  0.7639383  0.88702935]
+Avg Loss : 0.4607
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9419491 0.9946808 0.9978448]
+Precision per class : [0.9986523  0.86374134 0.85582256]
+F-1 Score per class : [0.96947235 0.9245983  0.92139304]
+Avg Loss : 0.2107
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1. 0. 0.]
+Precision per class : [0.733 0.    0.   ]
+F-1 Score per class : [0.8459319 0.        0.       ]
+Avg Loss : 4.4288
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9929694  0.16304348 0.15418503]
+Precision per class : [0.776269   0.90909094 0.86419755]
+F-1 Score per class : [0.8713482  0.27649772 0.26168224]
+Avg Loss : 4.4388
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9492754  0.9803371  0.96902657]
+Precision per class : [0.9900803 0.8041475 0.9419355]
+F-1 Score per class : [0.9692486  0.8835443  0.95528895]
+Avg Loss : 0.1939
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.96501327 0.95988536 0.9419355 ]
+Precision per class : [0.98330325 0.8210784  0.9776786 ]
+F-1 Score per class : [0.9740724  0.8850726  0.95947427]
+Avg Loss : 0.2209
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.8570194  0.9825073  0.98117155]
+Precision per class : [0.99249625 0.6127273  0.79897785]
+F-1 Score per class : [0.919796  0.7547592 0.8807512]
+Avg Loss : 0.5769
+===================== Training : Epoch 24 ===========================
+Epoch [24/50], Step [100/853], Loss: 0.0084, LR: 3.25306e-05
+Epoch [24/50], Step [200/853], Loss: 0.0542, LR: 3.23352e-05
+Epoch [24/50], Step [300/853], Loss: 0.0645, LR: 3.21394e-05
+Epoch [24/50], Step [400/853], Loss: 0.0511, LR: 3.1943e-05
+Epoch [24/50], Step [500/853], Loss: 0.0409, LR: 3.17462e-05
+Epoch [24/50], Step [600/853], Loss: 0.0403, LR: 3.1549e-05
+Epoch [24/50], Step [700/853], Loss: 0.0357, LR: 3.13513e-05
+Epoch [24/50], Step [800/853], Loss: 0.0429, LR: 3.11532e-05
+===================== Testing : Epoch 24 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9679849 0.9375    0.9734513]
+Precision per class : [0.98846155 0.7692308  0.969163  ]
+F-1 Score per class : [0.97811615 0.8450704  0.9713024 ]
+Avg Loss : 0.2056
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.8993599  0.9425     0.84329444]
+Precision per class : [0.9422504  0.8418937  0.91752577]
+F-1 Score per class : [0.9203057  0.8893607  0.87884545]
+Avg Loss : 0.8677
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.99315655 0.98255813 0.9744681 ]
+Precision per class : [0.99230766 0.97126436 0.98706895]
+F-1 Score per class : [0.9927319  0.97687864 0.98072803]
+Avg Loss : 0.1674
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.8945093  0.95046437 1.        ]
+Precision per class : [0.99232614 0.6587983  0.83430797]
+F-1 Score per class : [0.94088227 0.77820027 0.9096706 ]
+Avg Loss : 0.4368
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9483051  0.99202126 0.99568963]
+Precision per class : [0.99777085 0.8714953  0.8733459 ]
+F-1 Score per class : [0.97240925 0.9278607  0.9305136 ]
+Avg Loss : 0.1822
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1. 0. 0.]
+Precision per class : [0.733 0.    0.   ]
+F-1 Score per class : [0.8459319 0.        0.       ]
+Avg Loss : 4.0214
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.99421006 0.1875     0.26431718]
+Precision per class : [0.7915706  0.97183096 0.90909094]
+F-1 Score per class : [0.8813932  0.3143508  0.40955633]
+Avg Loss : 3.2802
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9927536  0.8988764  0.92477876]
+Precision per class : [0.9690539 0.9667674 0.9881797]
+F-1 Score per class : [0.98076063 0.9315867  0.9554286 ]
+Avg Loss : 0.3388
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.99335694 0.9025788  0.89462364]
+Precision per class : [0.9643164  0.9692308  0.98812354]
+F-1 Score per class : [0.9786213  0.93471813 0.9390519 ]
+Avg Loss : 0.3718
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.97062635 0.9329446  0.95606697]
+Precision per class : [0.9807944  0.9221902  0.91767067]
+F-1 Score per class : [0.9756839  0.92753625 0.93647546]
+Avg Loss : 0.1990
+===================== Training : Epoch 25 ===========================
+Epoch [25/50], Step [100/853], Loss: 0.0128, LR: 3.08493e-05
+Epoch [25/50], Step [200/853], Loss: 0.0174, LR: 3.06502e-05
+Epoch [25/50], Step [300/853], Loss: 0.0193, LR: 3.04507e-05
+Epoch [25/50], Step [400/853], Loss: 0.0230, LR: 3.02508e-05
+Epoch [25/50], Step [500/853], Loss: 0.0257, LR: 3.00506e-05
+Epoch [25/50], Step [600/853], Loss: 0.0240, LR: 2.985e-05
+Epoch [25/50], Step [700/853], Loss: 0.0319, LR: 2.96492e-05
+Epoch [25/50], Step [800/853], Loss: 0.0354, LR: 2.9448e-05
+===================== Testing : Epoch 25 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9783428  0.9479167  0.99115044]
+Precision per class : [0.9933078 0.91      0.9411765]
+F-1 Score per class : [0.98576856 0.92857146 0.9655173 ]
+Avg Loss : 0.1469
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.928165   0.9375     0.93002915]
+Precision per class : [0.9501274  0.92137593 0.9101284 ]
+F-1 Score per class : [0.93901783 0.92936796 0.9199712 ]
+Avg Loss : 0.6167
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9846022 0.9883721 0.9829787]
+Precision per class : [0.99481416 0.96045196 0.95454544]
+F-1 Score per class : [0.98968184 0.974212   0.9685534 ]
+Avg Loss : 0.1549
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9347168 0.9597523 1.       ]
+Precision per class : [0.99402297 0.87818694 0.79850745]
+F-1 Score per class : [0.96345806 0.9171598  0.8879668 ]
+Avg Loss : 0.4234
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.95508474 0.99202126 0.9978448 ]
+Precision per class : [0.99822855 0.9443038  0.8464351 ]
+F-1 Score per class : [0.97618014 0.9675746  0.91592485]
+Avg Loss : 0.2450
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.         0.         0.01978022]
+Precision per class : [0.7352056 0.        1.       ]
+F-1 Score per class : [0.8473988 0.        0.0387931]
+Avg Loss : 4.9182
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9909016  0.14673913 0.26211452]
+Precision per class : [0.7884172 0.9818182 0.8150685]
+F-1 Score per class : [0.8781381  0.25531915 0.39666665]
+Avg Loss : 3.7503
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.98913044 0.91853935 0.9557522 ]
+Precision per class : [0.97805643 0.9761194  0.96428573]
+F-1 Score per class : [0.98356223 0.9464544  0.96      ]
+Avg Loss : 0.2556
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.98715675 0.88825214 0.944086  ]
+Precision per class : [0.9742133  0.95384616 0.95642704]
+F-1 Score per class : [0.9806423  0.91988134 0.9502165 ]
+Avg Loss : 0.3587
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.94600433 0.941691   0.98953974]
+Precision per class : [0.9887133 0.8567639 0.8694853]
+F-1 Score per class : [0.9668875  0.8972222  0.92563605]
+Avg Loss : 0.2786
+===================== Training : Epoch 26 ===========================
+Epoch [26/50], Step [100/853], Loss: 0.0086, LR: 2.91396e-05
+Epoch [26/50], Step [200/853], Loss: 0.0398, LR: 2.89376e-05
+Epoch [26/50], Step [300/853], Loss: 0.0299, LR: 2.87355e-05
+Epoch [26/50], Step [400/853], Loss: 0.0245, LR: 2.8533e-05
+Epoch [26/50], Step [500/853], Loss: 0.0196, LR: 2.83303e-05
+Epoch [26/50], Step [600/853], Loss: 0.0180, LR: 2.81274e-05
+Epoch [26/50], Step [700/853], Loss: 0.0166, LR: 2.79243e-05
+Epoch [26/50], Step [800/853], Loss: 0.0216, LR: 2.7721e-05
+===================== Testing : Epoch 26 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9623352  0.9895833  0.99557525]
+Precision per class : [0.9980469 0.76      0.9574468]
+F-1 Score per class : [0.9798658 0.8597285 0.9761389]
+Avg Loss : 0.1284
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.91358465 0.956      0.90233237]
+Precision per class : [0.95786726 0.8909599  0.91297936]
+F-1 Score per class : [0.93520206 0.9223348  0.90762466]
+Avg Loss : 0.6887
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.98203593 0.9883721  0.99148935]
+Precision per class : [0.9965278  0.92896175 0.966805  ]
+F-1 Score per class : [0.9892287  0.95774645 0.97899157]
+Avg Loss : 0.1427
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.8115002  0.99380803 1.        ]
+Precision per class : [0.9989356  0.50630915 0.7767695 ]
+F-1 Score per class : [0.8955152 0.6708464 0.8743616]
+Avg Loss : 0.6575
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.94237286 0.99734044 1.        ]
+Precision per class : [0.9995506  0.89928055 0.83154124]
+F-1 Score per class : [0.97012   0.9457755 0.9080235]
+Avg Loss : 0.2757
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1. 0. 0.]
+Precision per class : [0.733 0.    0.   ]
+F-1 Score per class : [0.8459319 0.        0.       ]
+Avg Loss : 5.6834
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.993383   0.18478261 0.20044053]
+Precision per class : [0.78368676 0.9714286  0.8666667 ]
+F-1 Score per class : [0.87616265 0.31050232 0.3255814 ]
+Avg Loss : 4.2019
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9805254  0.96067417 0.960177  ]
+Precision per class : [0.9854347  0.94214875 0.9517544 ]
+F-1 Score per class : [0.98297393 0.95132124 0.95594716]
+Avg Loss : 0.1802
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.97874224 0.9426934  0.9612903 ]
+Precision per class : [0.98309606 0.92676055 0.9530917 ]
+F-1 Score per class : [0.98091435 0.9346591  0.9571734 ]
+Avg Loss : 0.2386
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9196544  0.97084546 0.99372387]
+Precision per class : [0.9939309 0.75      0.8636364]
+F-1 Score per class : [0.9553511  0.8462516  0.92412454]
+Avg Loss : 0.3641
+===================== Training : Epoch 27 ===========================
+Epoch [27/50], Step [100/853], Loss: 0.0311, LR: 2.74096e-05
+Epoch [27/50], Step [200/853], Loss: 0.0284, LR: 2.72059e-05
+Epoch [27/50], Step [300/853], Loss: 0.0318, LR: 2.7002e-05
+Epoch [27/50], Step [400/853], Loss: 0.0352, LR: 2.6798e-05
+Epoch [27/50], Step [500/853], Loss: 0.0304, LR: 2.65939e-05
+Epoch [27/50], Step [600/853], Loss: 0.0287, LR: 2.63896e-05
+Epoch [27/50], Step [700/853], Loss: 0.0292, LR: 2.61853e-05
+Epoch [27/50], Step [800/853], Loss: 0.0257, LR: 2.59809e-05
+===================== Testing : Epoch 27 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9566855  0.96875    0.99557525]
+Precision per class : [0.99607843 0.7265625  0.9533898 ]
+F-1 Score per class : [0.97598463 0.83035713 0.97402596]
+Avg Loss : 0.2092
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.88904697 0.944      0.8381924 ]
+Precision per class : [0.94804704 0.8328187  0.8984375 ]
+F-1 Score per class : [0.91759956 0.88493085 0.86726993]
+Avg Loss : 1.0332
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9846022 0.9883721 0.9829787]
+Precision per class : [0.99481416 0.9444444  0.9665272 ]
+F-1 Score per class : [0.98968184 0.96590906 0.9746836 ]
+Avg Loss : 0.1574
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.8019888 0.9690403 1.       ]
+Precision per class : [0.9946381  0.46577382 0.8121442 ]
+F-1 Score per class : [0.88798475 0.62914574 0.89633507]
+Avg Loss : 0.6270
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9440678  0.99734044 1.        ]
+Precision per class : [0.99955136 0.89498806 0.8405797 ]
+F-1 Score per class : [0.97101766 0.9433963  0.9133858 ]
+Avg Loss : 0.2402
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.         0.00289017 0.        ]
+Precision per class : [0.7332444 1.        0.       ]
+F-1 Score per class : [0.84609467 0.00576369 0.        ]
+Avg Loss : 5.2261
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9913151  0.19565217 0.23127754]
+Precision per class : [0.78796846 0.972973   0.8467742 ]
+F-1 Score per class : [0.878022   0.32579187 0.36332178]
+Avg Loss : 3.6242
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.98913044 0.94382024 0.9579646 ]
+Precision per class : [0.98245615 0.97109824 0.9686801 ]
+F-1 Score per class : [0.98578197 0.95726496 0.96329254]
+Avg Loss : 0.1923
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9844996  0.96275073 0.95913976]
+Precision per class : [0.9858093  0.95184135 0.9612069 ]
+F-1 Score per class : [0.985154   0.95726496 0.9601722 ]
+Avg Loss : 0.1837
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.93347734 0.9825073  0.98953974]
+Precision per class : [0.9949356  0.82800984 0.8491921 ]
+F-1 Score per class : [0.9632271 0.8986667 0.9140097]
+Avg Loss : 0.2925
+===================== Training : Epoch 28 ===========================
+Epoch [28/50], Step [100/853], Loss: 0.0075, LR: 2.5668e-05
+Epoch [28/50], Step [200/853], Loss: 0.0089, LR: 2.54634e-05
+Epoch [28/50], Step [300/853], Loss: 0.0067, LR: 2.52588e-05
+Epoch [28/50], Step [400/853], Loss: 0.0052, LR: 2.50542e-05
+Epoch [28/50], Step [500/853], Loss: 0.0068, LR: 2.48496e-05
+Epoch [28/50], Step [600/853], Loss: 0.0058, LR: 2.4645e-05
+Epoch [28/50], Step [700/853], Loss: 0.0050, LR: 2.44404e-05
+Epoch [28/50], Step [800/853], Loss: 0.0079, LR: 2.42359e-05
+===================== Testing : Epoch 28 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9613936  0.96875    0.99115044]
+Precision per class : [0.9951267  0.75       0.95726496]
+F-1 Score per class : [0.97796935 0.8454546  0.9739131 ]
+Avg Loss : 0.1792
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.90362734 0.94       0.7973761 ]
+Precision per class : [0.9463687  0.81845886 0.91014975]
+F-1 Score per class : [0.9245043 0.8750291 0.8500389]
+Avg Loss : 0.9974
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9863131 0.9883721 0.9829787]
+Precision per class : [0.9948231 0.9497207 0.9705882]
+F-1 Score per class : [0.99054986 0.968661   0.9767442 ]
+Avg Loss : 0.1654
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.8871595 0.9628483 1.       ]
+Precision per class : [0.99418604 0.663113   0.80602634]
+F-1 Score per class : [0.93762857 0.7853535  0.8925964 ]
+Avg Loss : 0.4532
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.95084745 0.99202126 0.9978448 ]
+Precision per class : [0.9982206  0.9348371  0.83725137]
+F-1 Score per class : [0.9739583 0.9625806 0.9105212]
+Avg Loss : 0.2601
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.         0.         0.02637363]
+Precision per class : [0.7359438 0.        1.       ]
+F-1 Score per class : [0.84788895 0.         0.05139186]
+Avg Loss : 4.3568
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.98759305 0.20108695 0.2555066 ]
+Precision per class : [0.79072845 0.94871795 0.8169014 ]
+F-1 Score per class : [0.87826407 0.33183855 0.38926175]
+Avg Loss : 3.6843
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.98913044 0.9269663  0.94690263]
+Precision per class : [0.97761863 0.98214287 0.9596413 ]
+F-1 Score per class : [0.9833408  0.9537572  0.95322937]
+Avg Loss : 0.2672
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.98715675 0.9512894  0.944086  ]
+Precision per class : [0.9810739  0.96511626 0.9627193 ]
+F-1 Score per class : [0.9841059  0.95815295 0.9533116 ]
+Avg Loss : 0.2662
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9425486  0.97376096 0.98953974]
+Precision per class : [0.99362475 0.8520408  0.8631387 ]
+F-1 Score per class : [0.96741295 0.9088435  0.92202723]
+Avg Loss : 0.2531
+===================== Training : Epoch 29 ===========================
+Epoch [29/50], Step [100/853], Loss: 0.0147, LR: 2.39231e-05
+Epoch [29/50], Step [200/853], Loss: 0.0086, LR: 2.37187e-05
+Epoch [29/50], Step [300/853], Loss: 0.0057, LR: 2.35144e-05
+Epoch [29/50], Step [400/853], Loss: 0.0056, LR: 2.33102e-05
+Epoch [29/50], Step [500/853], Loss: 0.0113, LR: 2.31061e-05
+Epoch [29/50], Step [600/853], Loss: 0.0096, LR: 2.29021e-05
+Epoch [29/50], Step [700/853], Loss: 0.0162, LR: 2.26983e-05
+Epoch [29/50], Step [800/853], Loss: 0.0225, LR: 2.24947e-05
+===================== Testing : Epoch 29 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9896422  0.9791667  0.99557525]
+Precision per class : [0.9971537 0.9591837 0.9698276]
+F-1 Score per class : [0.99338377 0.96907216 0.9825328 ]
+Avg Loss : 0.0825
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9189189  0.9415     0.77478135]
+Precision per class : [0.94582725 0.8162115  0.9283843 ]
+F-1 Score per class : [0.932179   0.8743905  0.84465635]
+Avg Loss : 1.1213
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.98802394 0.98255813 0.9829787 ]
+Precision per class : [0.9939759  0.94413406 0.9829787 ]
+F-1 Score per class : [0.99099094 0.9629629  0.9829787 ]
+Avg Loss : 0.1659
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9290964  0.99071205 0.99766356]
+Precision per class : [0.9981421  0.81841433 0.8211538 ]
+F-1 Score per class : [0.96238244 0.89635855 0.9008439 ]
+Avg Loss : 0.3390
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9563559 0.9946808 0.9978448]
+Precision per class : [0.99867254 0.92574257 0.86380595]
+F-1 Score per class : [0.97705626 0.95897436 0.92600006]
+Avg Loss : 0.1934
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.        0.        0.0021978]
+Precision per class : [0.7332444 0.        1.       ]
+F-1 Score per class : [0.84609467 0.         0.00438596]
+Avg Loss : 4.7075
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9929694  0.17663044 0.16299559]
+Precision per class : [0.77853435 0.9285714  0.8604651 ]
+F-1 Score per class : [0.8727736  0.29680365 0.27407408]
+Avg Loss : 4.4816
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9932065 0.9297753 0.9402655]
+Precision per class : [0.9768374  0.98219585 0.97926265]
+F-1 Score per class : [0.98495394 0.95526695 0.95936793]
+Avg Loss : 0.2541
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.986271   0.95988536 0.9505376 ]
+Precision per class : [0.98365724 0.95170456 0.96929824]
+F-1 Score per class : [0.9849624  0.95577747 0.95982635]
+Avg Loss : 0.2140
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9537797  0.97376096 0.9853557 ]
+Precision per class : [0.9928058  0.87664044 0.8870056 ]
+F-1 Score per class : [0.9729016  0.92265195 0.9335976 ]
+Avg Loss : 0.2437
+===================== Training : Epoch 30 ===========================
+Epoch [30/50], Step [100/853], Loss: 0.0029, LR: 2.21834e-05
+Epoch [30/50], Step [200/853], Loss: 0.0226, LR: 2.19802e-05
+Epoch [30/50], Step [300/853], Loss: 0.0151, LR: 2.17772e-05
+Epoch [30/50], Step [400/853], Loss: 0.0144, LR: 2.15744e-05
+Epoch [30/50], Step [500/853], Loss: 0.0115, LR: 2.13718e-05
+Epoch [30/50], Step [600/853], Loss: 0.0096, LR: 2.11695e-05
+Epoch [30/50], Step [700/853], Loss: 0.0083, LR: 2.09674e-05
+Epoch [30/50], Step [800/853], Loss: 0.0123, LR: 2.07656e-05
+===================== Testing : Epoch 30 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9868173  0.9791667  0.99557525]
+Precision per class : [0.9971456  0.96907216 0.9533898 ]
+F-1 Score per class : [0.99195457 0.97409326 0.97402596]
+Avg Loss : 0.1287
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.8997155 0.937     0.9052478]
+Precision per class : [0.9447349 0.8873106 0.8909613]
+F-1 Score per class : [0.92167574 0.91147864 0.8980477 ]
+Avg Loss : 0.9059
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.98545766 0.98255813 0.98723406]
+Precision per class : [0.9948186  0.9494382  0.96666664]
+F-1 Score per class : [0.990116   0.96571434 0.9768421 ]
+Avg Loss : 0.1888
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.92736703 0.9628483  1.        ]
+Precision per class : [0.99443674 0.88101983 0.77256316]
+F-1 Score per class : [0.9597316 0.9201184 0.8716904]
+Avg Loss : 0.5367
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.95381355 0.99202126 1.        ]
+Precision per class : [0.998669   0.9443038  0.84210527]
+F-1 Score per class : [0.975726  0.9675746 0.9142857]
+Avg Loss : 0.2989
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1. 0. 0.]
+Precision per class : [0.733 0.    0.   ]
+F-1 Score per class : [0.8459319 0.        0.       ]
+Avg Loss : 6.4900
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.990488   0.16576087 0.18942732]
+Precision per class : [0.78013027 0.953125   0.8113208 ]
+F-1 Score per class : [0.8728134  0.2824074  0.30714282]
+Avg Loss : 4.9315
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9927536  0.9016854  0.95353985]
+Precision per class : [0.97508895 0.9907407  0.9707207 ]
+F-1 Score per class : [0.983842   0.94411767 0.96205354]
+Avg Loss : 0.3935
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.98715675 0.91690546 0.9612903 ]
+Precision per class : [0.97934973 0.969697   0.95922744]
+F-1 Score per class : [0.98323774 0.94256264 0.96025777]
+Avg Loss : 0.3851
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9520518  0.94752187 0.98953974]
+Precision per class : [0.9896722  0.89041096 0.8694853 ]
+F-1 Score per class : [0.97049755 0.9180791  0.92563605]
+Avg Loss : 0.3367
+===================== Training : Epoch 31 ===========================
+Epoch [31/50], Step [100/853], Loss: 0.0052, LR: 2.04574e-05
+Epoch [31/50], Step [200/853], Loss: 0.0395, LR: 2.02564e-05
+Epoch [31/50], Step [300/853], Loss: 0.0266, LR: 2.00557e-05
+Epoch [31/50], Step [400/853], Loss: 0.0264, LR: 1.98553e-05
+Epoch [31/50], Step [500/853], Loss: 0.0213, LR: 1.96552e-05
+Epoch [31/50], Step [600/853], Loss: 0.0178, LR: 1.94555e-05
+Epoch [31/50], Step [700/853], Loss: 0.0205, LR: 1.92562e-05
+Epoch [31/50], Step [800/853], Loss: 0.0181, LR: 1.90572e-05
+===================== Testing : Epoch 31 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9915254 0.96875   0.9867257]
+Precision per class : [0.9943343 0.96875   0.9737991]
+F-1 Score per class : [0.9929279 0.96875   0.9802198]
+Avg Loss : 0.1247
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9263869  0.932      0.82361513]
+Precision per class : [0.93570405 0.8445854  0.94719195]
+F-1 Score per class : [0.93102217 0.8861422  0.88109165]
+Avg Loss : 0.9832
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.98802394 0.9883721  0.9829787 ]
+Precision per class : [0.99483204 0.9444444  0.9829787 ]
+F-1 Score per class : [0.9914163  0.96590906 0.9829787 ]
+Avg Loss : 0.1750
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.94293123 0.94736844 0.99766356]
+Precision per class : [0.99181443 0.85714287 0.8405512 ]
+F-1 Score per class : [0.9667553  0.9        0.91239315]
+Avg Loss : 0.3922
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9601695  0.98670214 0.9978448 ]
+Precision per class : [0.99735916 0.9392405  0.8686679 ]
+F-1 Score per class : [0.9784111  0.96238655 0.92878634]
+Avg Loss : 0.1891
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.         0.         0.01098901]
+Precision per class : [0.7342237 0.        1.       ]
+F-1 Score per class : [0.84674627 0.         0.02173913]
+Avg Loss : 4.9035
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.99255586 0.16304348 0.16519824]
+Precision per class : [0.77745384 0.95238096 0.8333333 ]
+F-1 Score per class : [0.8719346 0.2784223 0.2757353]
+Avg Loss : 4.9567
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9927536  0.9016854  0.92699116]
+Precision per class : [0.9699115 0.9846626 0.9744186]
+F-1 Score per class : [0.9811997  0.94134897 0.95011336]
+Avg Loss : 0.4189
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9906997 0.9111748 0.9311828]
+Precision per class : [0.9726087 0.9695122 0.9752252]
+F-1 Score per class : [0.9815709  0.9394387  0.95269525]
+Avg Loss : 0.3397
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.97062635 0.95335275 0.9853557 ]
+Precision per class : [0.98986787 0.92897725 0.91634244]
+F-1 Score per class : [0.98015267 0.9410072  0.9495968 ]
+Avg Loss : 0.2289
+===================== Training : Epoch 32 ===========================
+Epoch [32/50], Step [100/853], Loss: 0.0317, LR: 1.87536e-05
+Epoch [32/50], Step [200/853], Loss: 0.0177, LR: 1.85557e-05
+Epoch [32/50], Step [300/853], Loss: 0.0118, LR: 1.83582e-05
+Epoch [32/50], Step [400/853], Loss: 0.0095, LR: 1.81612e-05
+Epoch [32/50], Step [500/853], Loss: 0.0167, LR: 1.79646e-05
+Epoch [32/50], Step [600/853], Loss: 0.0160, LR: 1.77685e-05
+Epoch [32/50], Step [700/853], Loss: 0.0137, LR: 1.75729e-05
+Epoch [32/50], Step [800/853], Loss: 0.0120, LR: 1.73778e-05
+===================== Testing : Epoch 32 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9651601  0.9583333  0.99557525]
+Precision per class : [0.9951456 0.779661  0.9533898]
+F-1 Score per class : [0.9799235  0.85981303 0.97402596]
+Avg Loss : 0.1189
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.92354196 0.9385     0.82361513]
+Precision per class : [0.9436773  0.84932125 0.9247136 ]
+F-1 Score per class : [0.93350106 0.8916864  0.87124133]
+Avg Loss : 0.9848
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9863131  0.98255813 0.98723406]
+Precision per class : [0.9948231 0.9494382 0.9707113]
+F-1 Score per class : [0.99054986 0.96571434 0.97890294]
+Avg Loss : 0.1750
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.93169045 0.9659443  1.        ]
+Precision per class : [0.9949215  0.8739496  0.79112756]
+F-1 Score per class : [0.9622684  0.91764706 0.88338494]
+Avg Loss : 0.4223
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9555085 0.9946808 1.       ]
+Precision per class : [0.99911386 0.9492386  0.84517306]
+F-1 Score per class : [0.97682476 0.9714286  0.9160908 ]
+Avg Loss : 0.2493
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.99863577 0.         0.16703297]
+Precision per class : [0.7517973  0.         0.96202534]
+F-1 Score per class : [0.8578125 0.        0.2846442]
+Avg Loss : 3.9201
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.98717946 0.1603261  0.39427313]
+Precision per class : [0.8034332  0.93650794 0.86893207]
+F-1 Score per class : [0.88587856 0.27378193 0.54242426]
+Avg Loss : 3.9689
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.99139494 0.89325845 0.9424779 ]
+Precision per class : [0.97159344 0.9875776  0.9659864 ]
+F-1 Score per class : [0.9813943  0.93805313 0.9540874 ]
+Avg Loss : 0.4057
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.98715675 0.9140401  0.9505376 ]
+Precision per class : [0.97677475 0.96666664 0.96086955]
+F-1 Score per class : [0.98193824 0.939617   0.9556756 ]
+Avg Loss : 0.3476
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9529158  0.93586004 0.9853557 ]
+Precision per class : [0.9870246 0.8818681 0.877095 ]
+F-1 Score per class : [0.9696703 0.9080623 0.9280789]
+Avg Loss : 0.3115
+===================== Training : Epoch 33 ===========================
+Epoch [33/50], Step [100/853], Loss: 0.0114, LR: 1.70802e-05
+Epoch [33/50], Step [200/853], Loss: 0.0057, LR: 1.68864e-05
+Epoch [33/50], Step [300/853], Loss: 0.0040, LR: 1.66932e-05
+Epoch [33/50], Step [400/853], Loss: 0.0036, LR: 1.65005e-05
+Epoch [33/50], Step [500/853], Loss: 0.0031, LR: 1.63083e-05
+Epoch [33/50], Step [600/853], Loss: 0.0033, LR: 1.61168e-05
+Epoch [33/50], Step [700/853], Loss: 0.0029, LR: 1.59258e-05
+Epoch [33/50], Step [800/853], Loss: 0.0025, LR: 1.57355e-05
+===================== Testing : Epoch 33 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.98399246 0.9791667  0.99115044]
+Precision per class : [0.99618685 0.9306931  0.95726496]
+F-1 Score per class : [0.9900521 0.9543147 0.9739131]
+Avg Loss : 0.0719
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9327881 0.937     0.8520408]
+Precision per class : [0.9404805 0.8736597 0.9352   ]
+F-1 Score per class : [0.93661845 0.9042219  0.8916858 ]
+Avg Loss : 0.9598
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9888794 0.9883721 0.9787234]
+Precision per class : [0.99398106 0.9497207  0.982906  ]
+F-1 Score per class : [0.99142367 0.968661   0.9808102 ]
+Avg Loss : 0.1751
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9420666 0.9690403 1.       ]
+Precision per class : [0.9954317  0.88668555 0.8199234 ]
+F-1 Score per class : [0.96801424 0.9260356  0.90105265]
+Avg Loss : 0.4092
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9559322 0.9946808 0.9978448]
+Precision per class : [0.998672  0.9211823 0.8654206]
+F-1 Score per class : [0.9768349  0.95652175 0.9269269 ]
+Avg Loss : 0.2415
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.        0.        0.0021978]
+Precision per class : [0.7332444 0.        1.       ]
+F-1 Score per class : [0.84609467 0.         0.00438596]
+Avg Loss : 4.9262
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9892473  0.17119566 0.27753305]
+Precision per class : [0.7907438 0.9402985 0.8513514]
+F-1 Score per class : [0.8789271  0.28965518 0.41860467]
+Avg Loss : 4.0614
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.99003625 0.91853935 0.9402655 ]
+Precision per class : [0.9750223  0.97904193 0.96590906]
+F-1 Score per class : [0.9824719 0.9478261 0.9529148]
+Avg Loss : 0.3681
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.986271   0.9255014  0.95268816]
+Precision per class : [0.9789011 0.9556213 0.9651416]
+F-1 Score per class : [0.98257226 0.9403202  0.9588744 ]
+Avg Loss : 0.3403
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.95809937 0.9591837  0.9832636 ]
+Precision per class : [0.9901786  0.89159894 0.89184064]
+F-1 Score per class : [0.97387487 0.9241573  0.9353234 ]
+Avg Loss : 0.2914
+===================== Training : Epoch 34 ===========================
+Epoch [34/50], Step [100/853], Loss: 0.0448, LR: 1.54454e-05
+Epoch [34/50], Step [200/853], Loss: 0.0246, LR: 1.52567e-05
+Epoch [34/50], Step [300/853], Loss: 0.0164, LR: 1.50686e-05
+Epoch [34/50], Step [400/853], Loss: 0.0130, LR: 1.48811e-05
+Epoch [34/50], Step [500/853], Loss: 0.0115, LR: 1.46944e-05
+Epoch [34/50], Step [600/853], Loss: 0.0096, LR: 1.45083e-05
+Epoch [34/50], Step [700/853], Loss: 0.0156, LR: 1.43229e-05
+Epoch [34/50], Step [800/853], Loss: 0.0152, LR: 1.41383e-05
+===================== Testing : Epoch 34 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9858757  0.9583333  0.99115044]
+Precision per class : [0.994302   0.9484536  0.95726496]
+F-1 Score per class : [0.99007094 0.9533679  0.9739131 ]
+Avg Loss : 0.0975
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.8993599 0.9485    0.8505831]
+Precision per class : [0.94861215 0.85335135 0.9011583 ]
+F-1 Score per class : [0.92332965 0.8984135  0.87514055]
+Avg Loss : 0.8202
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.98374677 0.9883721  0.9829787 ]
+Precision per class : [0.9948097  0.93406594 0.9705882 ]
+F-1 Score per class : [0.9892473 0.960452  0.9767442]
+Avg Loss : 0.1629
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9368785  0.97832817 0.99766356]
+Precision per class : [0.99632186 0.8426667  0.8307393 ]
+F-1 Score per class : [0.96568626 0.90544415 0.90658176]
+Avg Loss : 0.3924
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9491525 0.9946808 1.       ]
+Precision per class : [0.99910796 0.9012048  0.854512  ]
+F-1 Score per class : [0.97348976 0.9456384  0.92154914]
+Avg Loss : 0.2488
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.9995453  0.01734104 0.02857143]
+Precision per class : [0.7375839  0.85714287 1.        ]
+F-1 Score per class : [0.84881246 0.03399434 0.05555555]
+Avg Loss : 3.5140
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9884202  0.19021739 0.30396476]
+Precision per class : [0.79560584 0.90909094 0.8679245 ]
+F-1 Score per class : [0.88159347 0.31460673 0.4502447 ]
+Avg Loss : 3.3242
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.98686594 0.94101125 0.95132744]
+Precision per class : [0.98064804 0.95988536 0.96629214]
+F-1 Score per class : [0.9837471  0.95035464 0.9587514 ]
+Avg Loss : 0.2445
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9751993 0.9455587 0.9569892]
+Precision per class : [0.98303574 0.9041096  0.9528908 ]
+F-1 Score per class : [0.97910184 0.9243698  0.9549356 ]
+Avg Loss : 0.2588
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.94038874 0.9766764  0.99372387]
+Precision per class : [0.9949726  0.84382874 0.86206895]
+F-1 Score per class : [0.9669109  0.90540546 0.9232265 ]
+Avg Loss : 0.2834
+===================== Training : Epoch 35 ===========================
+Epoch [35/50], Step [100/853], Loss: 0.0007, LR: 1.38572e-05
+Epoch [35/50], Step [200/853], Loss: 0.0018, LR: 1.36744e-05
+Epoch [35/50], Step [300/853], Loss: 0.0013, LR: 1.34924e-05
+Epoch [35/50], Step [400/853], Loss: 0.0010, LR: 1.33111e-05
+Epoch [35/50], Step [500/853], Loss: 0.0008, LR: 1.31306e-05
+Epoch [35/50], Step [600/853], Loss: 0.0007, LR: 1.2951e-05
+Epoch [35/50], Step [700/853], Loss: 0.0006, LR: 1.27721e-05
+Epoch [35/50], Step [800/853], Loss: 0.0013, LR: 1.2594e-05
+===================== Testing : Epoch 35 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9858757  0.96875    0.99115044]
+Precision per class : [0.9952471 0.96875   0.9491525]
+F-1 Score per class : [0.99053925 0.96875    0.96969694]
+Avg Loss : 0.0964
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9128734 0.942     0.9285714]
+Precision per class : [0.9475821  0.9154519  0.89908254]
+F-1 Score per class : [0.929904  0.9285362 0.9135891]
+Avg Loss : 0.6798
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.98545766 0.9883721  0.99148935]
+Precision per class : [0.9965398 0.9497207 0.966805 ]
+F-1 Score per class : [0.9909677  0.968661   0.97899157]
+Avg Loss : 0.1600
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.93039346 0.9690403  1.        ]
+Precision per class : [0.9953747  0.86944443 0.7896679 ]
+F-1 Score per class : [0.9617877  0.9165446  0.88247424]
+Avg Loss : 0.4373
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.95381355 0.99202126 1.        ]
+Precision per class : [0.998669   0.93718594 0.84671533]
+F-1 Score per class : [0.975726   0.9638243  0.91699606]
+Avg Loss : 0.2701
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.         0.         0.02637363]
+Precision per class : [0.7359438 0.        1.       ]
+F-1 Score per class : [0.84788895 0.         0.05139186]
+Avg Loss : 4.0136
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9913151  0.16576087 0.2709251 ]
+Precision per class : [0.7897858  0.93846154 0.87857145]
+F-1 Score per class : [0.879149   0.2817552  0.41414142]
+Avg Loss : 3.9341
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.98641306 0.9269663  0.9557522 ]
+Precision per class : [0.97931653 0.9705882  0.9557522 ]
+F-1 Score per class : [0.982852   0.94827586 0.9557522 ]
+Avg Loss : 0.2468
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9800708 0.9455587 0.9677419]
+Precision per class : [0.9848687 0.9455587 0.9453781]
+F-1 Score per class : [0.98246384 0.9455587  0.9564293 ]
+Avg Loss : 0.2684
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.93347734 0.97084546 0.99372387]
+Precision per class : [0.9940202 0.8626943 0.8246528]
+F-1 Score per class : [0.96279794 0.9135803  0.90132827]
+Avg Loss : 0.3555
+===================== Training : Epoch 36 ===========================
+Epoch [36/50], Step [100/853], Loss: 0.0000, LR: 1.23232e-05
+Epoch [36/50], Step [200/853], Loss: 0.0043, LR: 1.21473e-05
+Epoch [36/50], Step [300/853], Loss: 0.0028, LR: 1.19722e-05
+Epoch [36/50], Step [400/853], Loss: 0.0022, LR: 1.1798e-05
+Epoch [36/50], Step [500/853], Loss: 0.0059, LR: 1.16247e-05
+Epoch [36/50], Step [600/853], Loss: 0.0125, LR: 1.14523e-05
+Epoch [36/50], Step [700/853], Loss: 0.0107, LR: 1.12808e-05
+Epoch [36/50], Step [800/853], Loss: 0.0134, LR: 1.11102e-05
+===================== Testing : Epoch 36 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9868173 0.96875   0.9867257]
+Precision per class : [0.9943074 0.96875   0.9529914]
+F-1 Score per class : [0.9905482 0.96875   0.9695652]
+Avg Loss : 0.0906
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9324324  0.935      0.86297375]
+Precision per class : [0.94045913 0.8779343  0.93522906]
+F-1 Score per class : [0.93642855 0.905569   0.89764977]
+Avg Loss : 0.8312
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9863131  0.98255813 0.9787234 ]
+Precision per class : [0.9931094 0.9494382 0.9704641]
+F-1 Score per class : [0.98969954 0.96571434 0.97457623]
+Avg Loss : 0.1735
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9412019  0.9628483  0.99766356]
+Precision per class : [0.9940639  0.8687151  0.82751936]
+F-1 Score per class : [0.966911  0.9133627 0.904661 ]
+Avg Loss : 0.3786
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9588983  0.99202126 0.9978448 ]
+Precision per class : [0.9982356 0.9467005 0.8589981]
+F-1 Score per class : [0.97817165 0.9688312  0.92323023]
+Avg Loss : 0.2328
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.        0.        0.0043956]
+Precision per class : [0.733489 0.       1.      ]
+F-1 Score per class : [0.8462574  0.         0.00875274]
+Avg Loss : 4.8328
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9917287  0.17391305 0.2444934 ]
+Precision per class : [0.7875205  0.9846154  0.85384613]
+F-1 Score per class : [0.87790596 0.29561204 0.38013697]
+Avg Loss : 4.0026
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9904891  0.91292137 0.9446903 ]
+Precision per class : [0.97503346 0.9818731  0.9660633 ]
+F-1 Score per class : [0.9827006  0.9461426  0.95525724]
+Avg Loss : 0.3294
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9875997  0.9455587  0.95913976]
+Precision per class : [0.98324513 0.9537572  0.9737991 ]
+F-1 Score per class : [0.98541766 0.9496403  0.96641386]
+Avg Loss : 0.2692
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9585313  0.9591837  0.98953974]
+Precision per class : [0.9915103  0.89402175 0.89245284]
+F-1 Score per class : [0.974742   0.9254571  0.93849206]
+Avg Loss : 0.2570
+===================== Training : Epoch 37 ===========================
+Epoch [37/50], Step [100/853], Loss: 0.0011, LR: 1.0851e-05
+Epoch [37/50], Step [200/853], Loss: 0.0006, LR: 1.06828e-05
+Epoch [37/50], Step [300/853], Loss: 0.0007, LR: 1.05156e-05
+Epoch [37/50], Step [400/853], Loss: 0.0005, LR: 1.03493e-05
+Epoch [37/50], Step [500/853], Loss: 0.0004, LR: 1.0184e-05
+Epoch [37/50], Step [600/853], Loss: 0.0004, LR: 1.00197e-05
+Epoch [37/50], Step [700/853], Loss: 0.0005, LR: 9.85635e-06
+Epoch [37/50], Step [800/853], Loss: 0.0005, LR: 9.69406e-06
+===================== Testing : Epoch 37 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9868173 0.96875   1.       ]
+Precision per class : [0.9971456 0.96875   0.9535865]
+F-1 Score per class : [0.99195457 0.96875    0.9762419 ]
+Avg Loss : 0.0810
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9224751  0.938      0.86516035]
+Precision per class : [0.94430286 0.875817   0.9166023 ]
+F-1 Score per class : [0.9332614  0.90584266 0.89013875]
+Avg Loss : 0.9096
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9863131  0.98255813 0.9829787 ]
+Precision per class : [0.9939655 0.9494382 0.9705882]
+F-1 Score per class : [0.9901245  0.96571434 0.9767442 ]
+Avg Loss : 0.1898
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.94033724 0.9659443  1.        ]
+Precision per class : [0.994968   0.88135594 0.8167939 ]
+F-1 Score per class : [0.9668816  0.9217134  0.89915967]
+Avg Loss : 0.4235
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.95677966 0.9946808  0.9978448 ]
+Precision per class : [0.99867314 0.9420655  0.8542435 ]
+F-1 Score per class : [0.97727764 0.9676584  0.9204771 ]
+Avg Loss : 0.2545
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.         0.         0.01318681]
+Precision per class : [0.73446894 0.         1.        ]
+F-1 Score per class : [0.8469093  0.         0.02603037]
+Avg Loss : 4.9243
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.99007446 0.17934783 0.30396476]
+Precision per class : [0.7948207  0.95652175 0.8679245 ]
+F-1 Score per class : [0.881768   0.30205947 0.4502447 ]
+Avg Loss : 4.0637
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.99139494 0.92134833 0.94690263]
+Precision per class : [0.9767961 0.9879518 0.96614  ]
+F-1 Score per class : [0.9840414 0.9534884 0.9564246]
+Avg Loss : 0.3449
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9853853  0.9398281  0.95268816]
+Precision per class : [0.98104054 0.9479769  0.9672489 ]
+F-1 Score per class : [0.9832081 0.9438849 0.9599133]
+Avg Loss : 0.3155
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.95421165 0.96793    0.98953974]
+Precision per class : [0.992809   0.88770056 0.8808194 ]
+F-1 Score per class : [0.9731277  0.9260809  0.93201965]
+Avg Loss : 0.2970
+===================== Training : Epoch 38 ===========================
+Epoch [38/50], Step [100/853], Loss: 0.0001, LR: 9.44774e-06
+Epoch [38/50], Step [200/853], Loss: 0.0142, LR: 9.28807e-06
+Epoch [38/50], Step [300/853], Loss: 0.0094, LR: 9.12944e-06
+Epoch [38/50], Step [400/853], Loss: 0.0071, LR: 8.97188e-06
+Epoch [38/50], Step [500/853], Loss: 0.0057, LR: 8.8154e-06
+Epoch [38/50], Step [600/853], Loss: 0.0047, LR: 8.65999e-06
+Epoch [38/50], Step [700/853], Loss: 0.0041, LR: 8.50569e-06
+Epoch [38/50], Step [800/853], Loss: 0.0036, LR: 8.35248e-06
+===================== Testing : Epoch 38 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.98775893 0.9583333  0.99115044]
+Precision per class : [0.9943128  0.96842104 0.95726496]
+F-1 Score per class : [0.99102503 0.9633508  0.9739131 ]
+Avg Loss : 0.1252
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.9089616 0.9405    0.9016035]
+Precision per class : [0.9445676  0.89273846 0.90226114]
+F-1 Score per class : [0.92642266 0.9159971  0.9019322 ]
+Avg Loss : 0.8160
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.98802394 0.98255813 0.9787234 ]
+Precision per class : [0.99312127 0.9494382  0.9787234 ]
+F-1 Score per class : [0.9905661  0.96571434 0.9787234 ]
+Avg Loss : 0.1751
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.93990487 0.9628483  1.        ]
+Precision per class : [0.99451053 0.88101983 0.8152381 ]
+F-1 Score per class : [0.96643704 0.9201184  0.8982162 ]
+Avg Loss : 0.4541
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9559322 0.9946808 1.       ]
+Precision per class : [0.9991143  0.94683546 0.84826326]
+F-1 Score per class : [0.9770464  0.9701686  0.91790307]
+Avg Loss : 0.2713
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.99863577 0.         0.17362638]
+Precision per class : [0.7525703 0.        0.9634146]
+F-1 Score per class : [0.8583154 0.        0.2942272]
+Avg Loss : 3.9831
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9867659  0.17934783 0.438326  ]
+Precision per class : [0.8107374  0.95652175 0.872807  ]
+F-1 Score per class : [0.8901325  0.30205947 0.58357775]
+Avg Loss : 3.5673
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9918478  0.92134833 0.95353985]
+Precision per class : [0.9781152 0.9909366 0.9663677]
+F-1 Score per class : [0.9849336  0.95487636 0.9599109 ]
+Avg Loss : 0.3251
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.98272806 0.9426934  0.95268816]
+Precision per class : [0.98142415 0.9454023  0.95680344]
+F-1 Score per class : [0.9820757  0.94404596 0.9547414 ]
+Avg Loss : 0.3134
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9473002 0.96793   0.9874477]
+Precision per class : [0.99230766 0.8924731  0.8519856 ]
+F-1 Score per class : [0.96928173 0.9286713  0.9147287 ]
+Avg Loss : 0.3463
+===================== Training : Epoch 39 ===========================
+Epoch [39/50], Step [100/853], Loss: 0.0001, LR: 8.12024e-06
+Epoch [39/50], Step [200/853], Loss: 0.0001, LR: 7.96988e-06
+Epoch [39/50], Step [300/853], Loss: 0.0000, LR: 7.82066e-06
+Epoch [39/50], Step [400/853], Loss: 0.0014, LR: 7.67259e-06
+Epoch [39/50], Step [500/853], Loss: 0.0043, LR: 7.52567e-06
+Epoch [39/50], Step [600/853], Loss: 0.0035, LR: 7.37993e-06
+Epoch [39/50], Step [700/853], Loss: 0.0030, LR: 7.23538e-06
+Epoch [39/50], Step [800/853], Loss: 0.0035, LR: 7.09201e-06
+===================== Testing : Epoch 39 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9896422  0.96875    0.99115044]
+Precision per class : [0.9952651 0.96875   0.9655172]
+F-1 Score per class : [0.9924457 0.96875   0.9781659]
+Avg Loss : 0.1203
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.90042675 0.9405     0.8658892 ]
+Precision per class : [0.94336814 0.86284405 0.9       ]
+F-1 Score per class : [0.92139745 0.90000004 0.88261515]
+Avg Loss : 0.9359
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9905903  0.98255813 0.9787234 ]
+Precision per class : [0.9931389  0.9548023  0.98712444]
+F-1 Score per class : [0.99186295 0.96848136 0.982906  ]
+Avg Loss : 0.1741
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.94033724 0.9690403  1.        ]
+Precision per class : [0.9954233 0.8767507 0.8199234]
+F-1 Score per class : [0.9670965  0.92058825 0.90105265]
+Avg Loss : 0.4018
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9559322  0.99202126 0.9978448 ]
+Precision per class : [0.9982301 0.9395466 0.8526704]
+F-1 Score per class : [0.97662336 0.9650711  0.9195631 ]
+Avg Loss : 0.2468
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.         0.         0.01978022]
+Precision per class : [0.7352056 0.        1.       ]
+F-1 Score per class : [0.8473988 0.        0.0387931]
+Avg Loss : 4.5108
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9913151  0.17391305 0.36563876]
+Precision per class : [0.80194044 0.9846154  0.8924731 ]
+F-1 Score per class : [0.88662845 0.29561204 0.51875   ]
+Avg Loss : 3.7542
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.99003625 0.9241573  0.960177  ]
+Precision per class : [0.97982967 0.9791667  0.96659243]
+F-1 Score per class : [0.98490655 0.95086706 0.963374  ]
+Avg Loss : 0.2733
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9853853  0.94842404 0.9505376 ]
+Precision per class : [0.9819064  0.94842404 0.9671773 ]
+F-1 Score per class : [0.98364276 0.94842404 0.9587853 ]
+Avg Loss : 0.2883
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.94514036 0.97084546 0.9832636 ]
+Precision per class : [0.9918404 0.8694517 0.8592322]
+F-1 Score per class : [0.96792746 0.9173553  0.9170732 ]
+Avg Loss : 0.3365
+===================== Training : Epoch 40 ===========================
+Epoch [40/50], Step [100/853], Loss: 0.0000, LR: 6.87497e-06
+Epoch [40/50], Step [200/853], Loss: 0.0000, LR: 6.73466e-06
+Epoch [40/50], Step [300/853], Loss: 0.0000, LR: 6.59556e-06
+Epoch [40/50], Step [400/853], Loss: 0.0000, LR: 6.4577e-06
+Epoch [40/50], Step [500/853], Loss: 0.0000, LR: 6.32109e-06
+Epoch [40/50], Step [600/853], Loss: 0.0000, LR: 6.18572e-06
+Epoch [40/50], Step [700/853], Loss: 0.0003, LR: 6.05161e-06
+Epoch [40/50], Step [800/853], Loss: 0.0003, LR: 5.91878e-06
+===================== Testing : Epoch 40 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9849341 0.9479167 0.9823009]
+Precision per class : [0.9914692 0.9009901 0.9736842]
+F-1 Score per class : [0.9881908 0.9238579 0.9779735]
+Avg Loss : 0.1426
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.90398294 0.9395     0.8389213 ]
+Precision per class : [0.9397412  0.85061115 0.90629923]
+F-1 Score per class : [0.92151535 0.8928487  0.87130964]
+Avg Loss : 1.0322
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9888794 0.9883721 0.9744681]
+Precision per class : [0.99312717 0.9497207  0.9828326 ]
+F-1 Score per class : [0.9909987 0.968661  0.9786325]
+Avg Loss : 0.1896
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.94811934 0.95665634 0.9929907 ]
+Precision per class : [0.99230766 0.8631285  0.85685486]
+F-1 Score per class : [0.96971035 0.90748894 0.9199134 ]
+Avg Loss : 0.3603
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9627119  0.9946808  0.99568963]
+Precision per class : [0.99824256 0.93734336 0.88      ]
+F-1 Score per class : [0.9801553  0.96516126 0.93427706]
+Avg Loss : 0.1964
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1. 0. 0.]
+Precision per class : [0.733 0.    0.   ]
+F-1 Score per class : [0.8459319 0.        0.       ]
+Avg Loss : 4.9849
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.99214226 0.1875     0.27973568]
+Precision per class : [0.79305786 0.9583333  0.8881119 ]
+F-1 Score per class : [0.8814992 0.3136364 0.4254606]
+Avg Loss : 4.0987
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9918478 0.9297753 0.9424779]
+Precision per class : [0.9772423  0.98219585 0.9726027 ]
+F-1 Score per class : [0.98449093 0.95526695 0.9573034 ]
+Avg Loss : 0.3332
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9867139  0.96561605 0.9376344 ]
+Precision per class : [0.9819304  0.94929576 0.97321427]
+F-1 Score per class : [0.98431635 0.95738643 0.9550931 ]
+Avg Loss : 0.3187
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9473002 0.9766764 0.9748954]
+Precision per class : [0.9909625 0.8723958 0.864564 ]
+F-1 Score per class : [0.9686396 0.9215956 0.9164209]
+Avg Loss : 0.3200
+===================== Training : Epoch 41 ===========================
+Epoch [41/50], Step [100/853], Loss: 0.0000, LR: 5.71801e-06
+Epoch [41/50], Step [200/853], Loss: 0.0000, LR: 5.58842e-06
+Epoch [41/50], Step [300/853], Loss: 0.0000, LR: 5.46014e-06
+Epoch [41/50], Step [400/853], Loss: 0.0000, LR: 5.33316e-06
+Epoch [41/50], Step [500/853], Loss: 0.0000, LR: 5.2075e-06
+Epoch [41/50], Step [600/853], Loss: 0.0000, LR: 5.08317e-06
+Epoch [41/50], Step [700/853], Loss: 0.0000, LR: 4.96016e-06
+Epoch [41/50], Step [800/853], Loss: 0.0000, LR: 4.83851e-06
+===================== Testing : Epoch 41 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9896422 0.9583333 0.9823009]
+Precision per class : [0.9924457  0.96842104 0.9652174 ]
+F-1 Score per class : [0.991042  0.9633508 0.9736842]
+Avg Loss : 0.1303
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.8990043 0.943     0.8702624]
+Precision per class : [0.9461078  0.86474097 0.8970699 ]
+F-1 Score per class : [0.92195475 0.90217656 0.8834628 ]
+Avg Loss : 0.9454
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9897348 0.9883721 0.9787234]
+Precision per class : [0.99398625 0.9497207  0.98712444]
+F-1 Score per class : [0.99185604 0.968661   0.982906  ]
+Avg Loss : 0.1866
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9446606  0.9659443  0.99766356]
+Precision per class : [0.994538   0.87150836 0.8388998 ]
+F-1 Score per class : [0.96895784 0.9162996  0.9114194 ]
+Avg Loss : 0.3861
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9555085  0.9946808  0.99568963]
+Precision per class : [0.9982293  0.92574257 0.8603352 ]
+F-1 Score per class : [0.97640187 0.95897436 0.9230769 ]
+Avg Loss : 0.2414
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [1.         0.00289017 0.03736264]
+Precision per class : [0.73742455 1.         1.        ]
+F-1 Score per class : [0.8488709  0.00576369 0.0720339 ]
+Avg Loss : 4.4103
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9880066  0.20380434 0.40748897]
+Precision per class : [0.80955607 0.9259259  0.8894231 ]
+F-1 Score per class : [0.88992363 0.33407572 0.55891234]
+Avg Loss : 3.5936
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9895833  0.9325843  0.95132744]
+Precision per class : [0.97938144 0.98224854 0.96196866]
+F-1 Score per class : [0.9844559 0.9567724 0.9566185]
+Avg Loss : 0.3056
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9840567  0.95988536 0.9483871 ]
+Precision per class : [0.9831858 0.9463277 0.9628821]
+F-1 Score per class : [0.9836211  0.9530583  0.95557964]
+Avg Loss : 0.3170
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.94038874 0.97959185 0.98117155]
+Precision per class : [0.99270403 0.85714287 0.85117966]
+F-1 Score per class : [0.9658385  0.91428566 0.91156465]
+Avg Loss : 0.3526
+===================== Training : Epoch 42 ===========================
+Epoch [42/50], Step [100/853], Loss: 0.0000, LR: 4.65499e-06
+Epoch [42/50], Step [200/853], Loss: 0.0000, LR: 4.53676e-06
+Epoch [42/50], Step [300/853], Loss: 0.0000, LR: 4.41991e-06
+Epoch [42/50], Step [400/853], Loss: 0.0000, LR: 4.30443e-06
+Epoch [42/50], Step [500/853], Loss: 0.0019, LR: 4.19034e-06
+Epoch [42/50], Step [600/853], Loss: 0.0016, LR: 4.07764e-06
+Epoch [42/50], Step [700/853], Loss: 0.0014, LR: 3.96635e-06
+Epoch [42/50], Step [800/853], Loss: 0.0012, LR: 3.85646e-06
+===================== Testing : Epoch 42 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9849341 0.9583333 0.9823009]
+Precision per class : [0.9924099 0.9484536 0.9527897]
+F-1 Score per class : [0.98865783 0.9533679  0.9673203 ]
+Avg Loss : 0.1399
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.88015646 0.9535     0.872449  ]
+Precision per class : [0.9530227 0.8566936 0.8795004]
+F-1 Score per class : [0.91514134 0.9025083  0.8759605 ]
+Avg Loss : 0.9445
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.98802394 0.98255813 0.9787234 ]
+Precision per class : [0.99312127 0.9494382  0.9787234 ]
+F-1 Score per class : [0.9905661  0.96571434 0.9787234 ]
+Avg Loss : 0.1830
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9420666  0.9690403  0.99766356]
+Precision per class : [0.9949772  0.8718663  0.82912624]
+F-1 Score per class : [0.96779925 0.9178885  0.90562034]
+Avg Loss : 0.3775
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9487288  0.9946808  0.99568963]
+Precision per class : [0.9982167  0.907767   0.84770644]
+F-1 Score per class : [0.9728438  0.9492386  0.91575813]
+Avg Loss : 0.2612
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.99863577 0.00867052 0.16043957]
+Precision per class : [0.7517973  0.75       0.97333336]
+F-1 Score per class : [0.8578125  0.01714286 0.2754717 ]
+Avg Loss : 4.0656
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.98717946 0.20108695 0.48678413]
+Precision per class : [0.81914896 0.93670887 0.8947368 ]
+F-1 Score per class : [0.89534885 0.3310962  0.6305278 ]
+Avg Loss : 3.4871
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.98641306 0.9325843  0.95353985]
+Precision per class : [0.9797571  0.97360706 0.95353985]
+F-1 Score per class : [0.98307383 0.9526543  0.95353985]
+Avg Loss : 0.2871
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.97342783 0.9512894  0.9548387 ]
+Precision per class : [0.98300534 0.9247911  0.9308176 ]
+F-1 Score per class : [0.9781931  0.93785316 0.9426751 ]
+Avg Loss : 0.3218
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.92786175 0.9825073  0.9832636 ]
+Precision per class : [0.9935245 0.8341584 0.8245614]
+F-1 Score per class : [0.9595711  0.9022758  0.89694655]
+Avg Loss : 0.3906
+===================== Training : Epoch 43 ===========================
+Epoch [43/50], Step [100/853], Loss: 0.0000, LR: 3.69108e-06
+Epoch [43/50], Step [200/853], Loss: 0.0000, LR: 3.58479e-06
+Epoch [43/50], Step [300/853], Loss: 0.0000, LR: 3.47994e-06
+Epoch [43/50], Step [400/853], Loss: 0.0000, LR: 3.37653e-06
+Epoch [43/50], Step [500/853], Loss: 0.0000, LR: 3.27456e-06
+Epoch [43/50], Step [600/853], Loss: 0.0000, LR: 3.17405e-06
+Epoch [43/50], Step [700/853], Loss: 0.0000, LR: 3.07501e-06
+Epoch [43/50], Step [800/853], Loss: 0.0000, LR: 2.97743e-06
+===================== Testing : Epoch 43 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.972693  0.9791667 0.9867257]
+Precision per class : [0.99518305 0.8468468  0.94893616]
+F-1 Score per class : [0.98380953 0.90821254 0.96746206]
+Avg Loss : 0.1295
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.886202   0.949      0.86734694]
+Precision per class : [0.95114505 0.8518851  0.8907186 ]
+F-1 Score per class : [0.9175258  0.89782405 0.8788774 ]
+Avg Loss : 0.9917
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9863131  0.9883721  0.98723406]
+Precision per class : [0.99568224 0.9497207  0.9707113 ]
+F-1 Score per class : [0.9909755  0.968661   0.97890294]
+Avg Loss : 0.1821
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9412019  0.9659443  0.99766356]
+Precision per class : [0.99451804 0.8788732  0.8211538 ]
+F-1 Score per class : [0.9671258 0.920354  0.9008439]
+Avg Loss : 0.4322
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9516949 0.9946808 0.9978448]
+Precision per class : [0.99866605 0.9211823  0.8495413 ]
+F-1 Score per class : [0.97461486 0.95652175 0.91774035]
+Avg Loss : 0.2981
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.9990905  0.01156069 0.07912088]
+Precision per class : [0.7427316 0.6666667 1.       ]
+F-1 Score per class : [0.85204583 0.02272727 0.14663951]
+Avg Loss : 4.1009
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.98552525 0.20923913 0.4801762 ]
+Precision per class : [0.81890035 0.89534885 0.89344263]
+F-1 Score per class : [0.8945195  0.33920702 0.62464184]
+Avg Loss : 3.4386
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.98550725 0.93820226 0.9557522 ]
+Precision per class : [0.981064   0.9681159  0.95364237]
+F-1 Score per class : [0.9832806 0.9529244 0.9546962]
+Avg Loss : 0.2697
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9791851  0.95702004 0.9569892 ]
+Precision per class : [0.9844167 0.9408451 0.9447983]
+F-1 Score per class : [0.98179394 0.9488637  0.9508547 ]
+Avg Loss : 0.3118
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9295896  0.97959185 0.98953974]
+Precision per class : [0.99445474 0.81751823 0.84313726]
+F-1 Score per class : [0.9609288 0.8912467 0.9104908]
+Avg Loss : 0.3634
+===================== Training : Epoch 44 ===========================
+Epoch [44/50], Step [100/853], Loss: 0.0000, LR: 2.83099e-06
+Epoch [44/50], Step [200/853], Loss: 0.0000, LR: 2.73716e-06
+Epoch [44/50], Step [300/853], Loss: 0.0013, LR: 2.64482e-06
+Epoch [44/50], Step [400/853], Loss: 0.0010, LR: 2.55397e-06
+Epoch [44/50], Step [500/853], Loss: 0.0008, LR: 2.46463e-06
+Epoch [44/50], Step [600/853], Loss: 0.0007, LR: 2.3768e-06
+Epoch [44/50], Step [700/853], Loss: 0.0006, LR: 2.29048e-06
+Epoch [44/50], Step [800/853], Loss: 0.0005, LR: 2.20569e-06
+===================== Testing : Epoch 44 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9717514  0.9791667  0.99557525]
+Precision per class : [0.9971014  0.83928573 0.9493671 ]
+F-1 Score per class : [0.98426324 0.9038462  0.9719223 ]
+Avg Loss : 0.1181
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.8847795 0.9495    0.8556851]
+Precision per class : [0.951434   0.84362507 0.89074355]
+F-1 Score per class : [0.91689694 0.89343685 0.8728624 ]
+Avg Loss : 1.0284
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9863131  0.9883721  0.99148935]
+Precision per class : [0.9965428  0.9497207  0.97083336]
+F-1 Score per class : [0.99140155 0.968661   0.9810527 ]
+Avg Loss : 0.1790
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.94076955 0.9690403  0.99766356]
+Precision per class : [0.99497026 0.8718663  0.8243243 ]
+F-1 Score per class : [0.9671111 0.9178885 0.9027484]
+Avg Loss : 0.4152
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9491525  0.99734044 0.9978448 ]
+Precision per class : [0.99910796 0.9168704  0.84335154]
+F-1 Score per class : [0.97348976 0.95541406 0.9141165 ]
+Avg Loss : 0.2914
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.99772626 0.00867052 0.2021978 ]
+Precision per class : [0.75655174 0.75       0.9583333 ]
+F-1 Score per class : [0.86056095 0.01714286 0.3339383 ]
+Avg Loss : 3.7756
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9834574  0.20923913 0.5110132 ]
+Precision per class : [0.82255274 0.89534885 0.88212925]
+F-1 Score per class : [0.89583725 0.33920702 0.64714086]
+Avg Loss : 3.1883
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9859601 0.9466292 0.9557522]
+Precision per class : [0.9824007  0.9711816  0.95364237]
+F-1 Score per class : [0.98417723 0.9587482  0.9546962 ]
+Avg Loss : 0.2539
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9791851  0.95702004 0.96344084]
+Precision per class : [0.9857334 0.9303621 0.9531915]
+F-1 Score per class : [0.98244834 0.94350284 0.9582887 ]
+Avg Loss : 0.2923
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9265659  0.97376096 0.99372387]
+Precision per class : [0.99443674 0.8186275  0.8318739 ]
+F-1 Score per class : [0.95930237 0.8894807  0.9056244 ]
+Avg Loss : 0.3806
+===================== Training : Epoch 45 ===========================
+Epoch [45/50], Step [100/853], Loss: 0.0000, LR: 2.07891e-06
+Epoch [45/50], Step [200/853], Loss: 0.0000, LR: 1.99799e-06
+Epoch [45/50], Step [300/853], Loss: 0.0000, LR: 1.9186e-06
+Epoch [45/50], Step [400/853], Loss: 0.0000, LR: 1.84077e-06
+Epoch [45/50], Step [500/853], Loss: 0.0000, LR: 1.76449e-06
+Epoch [45/50], Step [600/853], Loss: 0.0000, LR: 1.68976e-06
+Epoch [45/50], Step [700/853], Loss: 0.0000, LR: 1.61659e-06
+Epoch [45/50], Step [800/853], Loss: 0.0000, LR: 1.545e-06
+===================== Testing : Epoch 45 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.97363466 0.9791667  0.9867257 ]
+Precision per class : [0.9951877 0.8468468 0.9529914]
+F-1 Score per class : [0.9842932  0.90821254 0.9695652 ]
+Avg Loss : 0.1218
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.88904697 0.9525     0.851312  ]
+Precision per class : [0.9531071  0.84404075 0.8957055 ]
+F-1 Score per class : [0.91996324 0.89499646 0.8729447 ]
+Avg Loss : 0.9886
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9863131  0.9883721  0.98723406]
+Precision per class : [0.99568224 0.9497207  0.9707113 ]
+F-1 Score per class : [0.9909755  0.968661   0.97890294]
+Avg Loss : 0.1681
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.94163424 0.9690403  1.        ]
+Precision per class : [0.99542964 0.8743017  0.82625484]
+F-1 Score per class : [0.9677849 0.9192364 0.9048626]
+Avg Loss : 0.3893
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9512712  0.99734044 0.9978448 ]
+Precision per class : [0.9991099 0.9191176 0.8495413]
+F-1 Score per class : [0.9746039  0.9566326  0.91774035]
+Avg Loss : 0.2724
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.9990905  0.01156069 0.11208791]
+Precision per class : [0.7465172 0.8       0.9807692]
+F-1 Score per class : [0.85453135 0.02279202 0.20118344]
+Avg Loss : 3.9853
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9880066  0.19836956 0.4493392 ]
+Precision per class : [0.8142468 0.9125    0.9026549]
+F-1 Score per class : [0.8927504  0.32589284 0.6       ]
+Avg Loss : 3.5499
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9859601  0.94382024 0.9557522 ]
+Precision per class : [0.9819576  0.97109824 0.95364237]
+F-1 Score per class : [0.98395485 0.95726496 0.9546962 ]
+Avg Loss : 0.2574
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.97962797 0.95702004 0.95913976]
+Precision per class : [0.98486197 0.93296087 0.9529914 ]
+F-1 Score per class : [0.982238   0.94483733 0.9560557 ]
+Avg Loss : 0.2882
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9300216  0.9825073  0.98953974]
+Precision per class : [0.9949168  0.81995136 0.84313726]
+F-1 Score per class : [0.96137524 0.8938992  0.9104908 ]
+Avg Loss : 0.3525
+===================== Training : Epoch 46 ===========================
+Epoch [46/50], Step [100/853], Loss: 0.0005, LR: 1.43849e-06
+Epoch [46/50], Step [200/853], Loss: 0.0003, LR: 1.37088e-06
+Epoch [46/50], Step [300/853], Loss: 0.0002, LR: 1.30484e-06
+Epoch [46/50], Step [400/853], Loss: 0.0001, LR: 1.2404e-06
+Epoch [46/50], Step [500/853], Loss: 0.0001, LR: 1.17754e-06
+Epoch [46/50], Step [600/853], Loss: 0.0001, LR: 1.11629e-06
+Epoch [46/50], Step [700/853], Loss: 0.0001, LR: 1.05663e-06
+Epoch [46/50], Step [800/853], Loss: 0.0001, LR: 9.98575e-07
+===================== Testing : Epoch 46 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9830508  0.9583333  0.99557525]
+Precision per class : [0.99523354 0.96842104 0.9375    ]
+F-1 Score per class : [0.9891046 0.9633508 0.9656653]
+Avg Loss : 0.1052
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.8901138 0.9485    0.8877551]
+Precision per class : [0.95026577 0.87138265 0.8871085 ]
+F-1 Score per class : [0.91920674 0.90830743 0.8874317 ]
+Avg Loss : 0.9693
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9863131  0.9883721  0.99148935]
+Precision per class : [0.9965428  0.9497207  0.97083336]
+F-1 Score per class : [0.99140155 0.968661   0.9810527 ]
+Avg Loss : 0.1811
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9360138 0.9690403 1.       ]
+Precision per class : [0.9954023  0.8718663  0.80754715]
+F-1 Score per class : [0.96479505 0.9178885  0.8935282 ]
+Avg Loss : 0.4688
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.95084745 0.99734044 1.        ]
+Precision per class : [0.9995546 0.9305211 0.8405797]
+F-1 Score per class : [0.9745928 0.9627728 0.9133858]
+Avg Loss : 0.3307
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.9972715  0.00289017 0.31868133]
+Precision per class : [0.77001405 1.         0.9602649 ]
+F-1 Score per class : [0.8690311  0.00576369 0.47854787]
+Avg Loss : 3.8547
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.98304385 0.19293478 0.5506608 ]
+Precision per class : [0.82592076 0.9102564  0.8802817 ]
+F-1 Score per class : [0.89765865 0.31838566 0.67750674]
+Avg Loss : 3.3644
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9850544 0.9466292 0.960177 ]
+Precision per class : [0.983273  0.9739884 0.9475983]
+F-1 Score per class : [0.98416287 0.960114   0.9538462 ]
+Avg Loss : 0.2458
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9800708  0.95702004 0.96344084]
+Precision per class : [0.9857461 0.9408451 0.9491525]
+F-1 Score per class : [0.98290026 0.9488637  0.95624334]
+Avg Loss : 0.2776
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9265659  0.97959185 0.99372387]
+Precision per class : [0.9953596 0.8379052 0.8189655]
+F-1 Score per class : [0.9597315  0.90322584 0.8979206 ]
+Avg Loss : 0.4093
+===================== Training : Epoch 47 ===========================
+Epoch [47/50], Step [100/853], Loss: 0.0000, LR: 9.12865e-07
+Epoch [47/50], Step [200/853], Loss: 0.0000, LR: 8.58885e-07
+Epoch [47/50], Step [300/853], Loss: 0.0000, LR: 8.06523e-07
+Epoch [47/50], Step [400/853], Loss: 0.0000, LR: 7.55781e-07
+Epoch [47/50], Step [500/853], Loss: 0.0000, LR: 7.06664e-07
+Epoch [47/50], Step [600/853], Loss: 0.0000, LR: 6.59173e-07
+Epoch [47/50], Step [700/853], Loss: 0.0000, LR: 6.13313e-07
+Epoch [47/50], Step [800/853], Loss: 0.0000, LR: 5.69087e-07
+===================== Testing : Epoch 47 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9679849 0.9583333 0.9867257]
+Precision per class : [0.9932367 0.8       0.9529914]
+F-1 Score per class : [0.98044825 0.8720379  0.9695652 ]
+Avg Loss : 0.1273
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.8901138  0.9485     0.84766763]
+Precision per class : [0.95026577 0.84198844 0.89668465]
+F-1 Score per class : [0.91920674 0.89207613 0.8714874 ]
+Avg Loss : 1.0435
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9863131  0.9883721  0.99148935]
+Precision per class : [0.9965428  0.9497207  0.97083336]
+F-1 Score per class : [0.99140155 0.968661   0.9810527 ]
+Avg Loss : 0.1728
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.94163424 0.9690403  1.        ]
+Precision per class : [0.99542964 0.867036   0.831068  ]
+F-1 Score per class : [0.9677849  0.9152047  0.90774125]
+Avg Loss : 0.4052
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.95211864 0.99734044 0.9978448 ]
+Precision per class : [0.9991107  0.92137593 0.85110295]
+F-1 Score per class : [0.9750488 0.9578544 0.9186508]
+Avg Loss : 0.2768
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.9990905  0.00867052 0.08791209]
+Precision per class : [0.7434856 0.75      0.9756098]
+F-1 Score per class : [0.8525417  0.01714286 0.16129033]
+Avg Loss : 4.1125
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.98717946 0.20652173 0.44052863]
+Precision per class : [0.8138425  0.89411765 0.9009009 ]
+F-1 Score per class : [0.89216965 0.33554083 0.591716  ]
+Avg Loss : 3.5470
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.98641306 0.94101125 0.9557522 ]
+Precision per class : [0.9815232  0.9738372  0.95364237]
+F-1 Score per class : [0.98396206 0.95714283 0.9546962 ]
+Avg Loss : 0.2611
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.9822852  0.95988536 0.9612903 ]
+Precision per class : [0.9857778  0.94101125 0.95922744]
+F-1 Score per class : [0.9840284  0.95035464 0.96025777]
+Avg Loss : 0.2794
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.9313175 0.9825073 0.9853557]
+Precision per class : [0.99400645 0.8239609  0.84408605]
+F-1 Score per class : [0.9616414 0.8962766 0.9092664]
+Avg Loss : 0.3617
+===================== Training : Epoch 48 ===========================
+Epoch [48/50], Step [100/853], Loss: 0.0000, LR: 5.04589e-07
+Epoch [48/50], Step [200/853], Loss: 0.0000, LR: 4.64508e-07
+Epoch [48/50], Step [300/853], Loss: 0.0000, LR: 4.26071e-07
+Epoch [48/50], Step [400/853], Loss: 0.0000, LR: 3.8928e-07
+Epoch [48/50], Step [500/853], Loss: 0.0000, LR: 3.54137e-07
+Epoch [48/50], Step [600/853], Loss: 0.0000, LR: 3.20645e-07
+Epoch [48/50], Step [700/853], Loss: 0.0000, LR: 2.88807e-07
+Epoch [48/50], Step [800/853], Loss: 0.0000, LR: 2.58624e-07
+===================== Testing : Epoch 48 ===========================
+Test Set : D435_intention_Real_Ego_HCL_jello_unfilled
+Recall per class : [0.9661017 0.9791667 0.9867257]
+Precision per class : [0.9951503  0.8034188  0.94491524]
+F-1 Score per class : [0.98041093 0.8826291  0.96536803]
+Avg Loss : 0.1237
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.88300145 0.951      0.83965015]
+Precision per class : [0.95207053 0.832021   0.89302325]
+F-1 Score per class : [0.9162361  0.8875408  0.86551464]
+Avg Loss : 1.0673
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.98545766 0.9883721  0.99148935]
+Precision per class : [0.9965398  0.9444444  0.97083336]
+F-1 Score per class : [0.9909677  0.96590906 0.9810527 ]
+Avg Loss : 0.1669
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.9373109 0.9690403 1.       ]
+Precision per class : [0.99540865 0.862259   0.8183556 ]
+F-1 Score per class : [0.9654866  0.91253644 0.9001052 ]
+Avg Loss : 0.4078
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.9487288  0.99734044 0.9978448 ]
+Precision per class : [0.99910754 0.91240877 0.84489053]
+F-1 Score per class : [0.97326666 0.952986   0.91501975]
+Avg Loss : 0.2859

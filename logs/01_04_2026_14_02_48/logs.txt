@@ -1,0 +1,93 @@
+===================== Training : Epoch 1 ===========================
+Epoch [1/100], Step [100/1769], Loss: 1.1018, LR: 5.65291e-07
+Epoch [1/100], Step [200/1769], Loss: 1.0689, LR: 1.13058e-06
+Epoch [1/100], Step [300/1769], Loss: 1.0339, LR: 1.69587e-06
+Epoch [1/100], Step [400/1769], Loss: 1.0020, LR: 2.26116e-06
+Epoch [1/100], Step [500/1769], Loss: 0.9598, LR: 2.82646e-06
+Epoch [1/100], Step [600/1769], Loss: 0.9217, LR: 3.39175e-06
+Epoch [1/100], Step [700/1769], Loss: 0.8782, LR: 3.95704e-06
+Epoch [1/100], Step [800/1769], Loss: 0.8371, LR: 4.52233e-06
+Epoch [1/100], Step [900/1769], Loss: 0.7971, LR: 5.08762e-06
+Epoch [1/100], Step [1000/1769], Loss: 0.7592, LR: 5.65291e-06
+Epoch [1/100], Step [1100/1769], Loss: 0.7249, LR: 6.2182e-06
+Epoch [1/100], Step [1200/1769], Loss: 0.6906, LR: 6.78349e-06
+Epoch [1/100], Step [1300/1769], Loss: 0.6611, LR: 7.34878e-06
+Epoch [1/100], Step [1400/1769], Loss: 0.6316, LR: 7.91408e-06
+Epoch [1/100], Step [1500/1769], Loss: 0.6079, LR: 8.47937e-06
+Epoch [1/100], Step [1600/1769], Loss: 0.5830, LR: 9.04466e-06
+Epoch [1/100], Step [1700/1769], Loss: 0.5614, LR: 9.60995e-06
+===================== Testing : Epoch 1 ===========================
+Test Set : Sim_Noisy_Moves_Trials_Train
+Recall per class : [0.9973535  0.37109375 0.7583187 ]
+Precision per class : [0.89819545 1.         0.9840909 ]
+F-1 Score per class : [0.94518095 0.54131055 0.8565776 ]
+Avg Loss : 0.2961
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.910299   0.8296703  0.36090225]
+Precision per class : [0.7025641 0.9496855 0.7164179]
+F-1 Score per class : [0.79305357 0.88563055 0.48000005]
+Avg Loss : 0.6896
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.9375     0.7222222  0.72727275]
+Precision per class : [0.9051724 1.        0.6956522]
+F-1 Score per class : [0.92105263 0.83870965 0.71111107]
+Avg Loss : 0.4338
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.8787879  0.9705882  0.74358976]
+Precision per class : [0.94859815 0.825      0.58      ]
+F-1 Score per class : [0.91235954 0.89189184 0.65168536]
+Avg Loss : 0.4646
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.8468085 0.9705882 0.6666667]
+Precision per class : [0.9170507 0.8918919 0.5151515]
+F-1 Score per class : [0.88053095 0.92957747 0.58119655]
+Avg Loss : 0.6696
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.9507389  0.         0.62711865]
+Precision per class : [0.7751004  0.         0.78723407]
+F-1 Score per class : [0.85398227 0.         0.6981132 ]
+Avg Loss : 0.5522
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.92       0.21052632 0.68292683]
+Precision per class : [0.828     1.        0.6086956]
+F-1 Score per class : [0.87157893 0.3478261  0.6436782 ]
+Avg Loss : 0.5425
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.91189426 0.425      0.6888889 ]
+Precision per class : [0.84836066 1.         0.60784316]
+F-1 Score per class : [0.87898093 0.5964913  0.6458333 ]
+Avg Loss : 0.5417
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.9087137  0.         0.64285713]
+Precision per class : [0.8081181 0.        0.5510204]
+F-1 Score per class : [0.85546875 0.         0.5934066 ]
+Avg Loss : 1.0232
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.9276018  0.31578946 0.8378378 ]
+Precision per class : [0.8649789  1.         0.65957445]
+F-1 Score per class : [0.8951965 0.48      0.7380952]
+Avg Loss : 0.4417
+===================== Training : Epoch 2 ===========================
+Epoch [2/100], Step [100/1769], Loss: 0.1708, LR: 1.05653e-05
+Epoch [2/100], Step [200/1769], Loss: 0.1653, LR: 1.11306e-05
+Epoch [2/100], Step [300/1769], Loss: 0.1786, LR: 1.16959e-05
+Epoch [2/100], Step [400/1769], Loss: 0.1827, LR: 1.22612e-05
+Epoch [2/100], Step [500/1769], Loss: 0.1836, LR: 1.28265e-05
+Epoch [2/100], Step [600/1769], Loss: 0.1756, LR: 1.33917e-05
+Epoch [2/100], Step [700/1769], Loss: 0.1849, LR: 1.3957e-05
+Epoch [2/100], Step [800/1769], Loss: 0.1771, LR: 1.45223e-05
+Epoch [2/100], Step [900/1769], Loss: 0.1726, LR: 1.50876e-05
+Epoch [2/100], Step [1000/1769], Loss: 0.1682, LR: 1.56529e-05
+Epoch [2/100], Step [1100/1769], Loss: 0.1638, LR: 1.62182e-05
+Epoch [2/100], Step [1200/1769], Loss: 0.1663, LR: 1.67835e-05
+Epoch [2/100], Step [1300/1769], Loss: 0.1612, LR: 1.73488e-05
+Epoch [2/100], Step [1400/1769], Loss: 0.1609, LR: 1.79141e-05
+Epoch [2/100], Step [1500/1769], Loss: 0.1596, LR: 1.84794e-05
+Epoch [2/100], Step [1600/1769], Loss: 0.1562, LR: 1.90447e-05
+Epoch [2/100], Step [1700/1769], Loss: 0.1582, LR: 1.96099e-05
+===================== Testing : Epoch 2 ===========================
+Test Set : Sim_Noisy_Moves_Trials_Train
+Recall per class : [0.98449904 0.87890625 0.8406305 ]
+Precision per class : [0.9833837  0.69018406 0.96385545]
+F-1 Score per class : [0.983941   0.77319586 0.8980355 ]
+Avg Loss : 0.2272

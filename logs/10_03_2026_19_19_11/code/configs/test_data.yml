@@ -1,0 +1,323 @@
+# Define TestDataSet path and how to process it
+
+# ── Local flat-path real D435 data (downloaded from server) ──────────────────
+Real_HCL_Jello_Local :
+    TrainPath : ["real_intention_data/24_06_2024_12_01_58",
+                 "real_intention_data/24_06_2024_12_04_35",
+                 "real_intention_data/24_06_2024_12_06_27",
+                 "real_intention_data/24_06_2024_12_11_34",
+                 "real_intention_data/24_06_2024_12_13_08"]
+    TestPath  : ["real_intention_data/24_06_2024_12_01_58",
+                 "real_intention_data/24_06_2024_12_04_35",
+                 "real_intention_data/24_06_2024_12_06_27",
+                 "real_intention_data/24_06_2024_12_11_34",
+                 "real_intention_data/24_06_2024_12_13_08"]
+
+Real_HCL_Jello_Local_Test :
+    TrainPath : []
+    TestPath  : ["real_intention_data/24_06_2024_12_15_02"]
+
+
+D435_intention_Real_Ego_HCL_jello_unfilled : 
+    TrainPath : ["real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_01_58",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_04_35",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_06_27",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_11_34",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_13_08"]
+    TestPath : ["real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_01_58",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_04_35",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_06_27",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_11_34",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_13_08"]
+
+D435_intention_Real_Ego_HCL_pringles_train_unfilled : 
+    TrainPath : ["real_intention_data/single_obj/pringles/ego_view/HCL_unfilled/24_06_2024_12_24_22",
+                "real_intention_data/single_obj/pringles/ego_view/HCL_unfilled/24_06_2024_12_26_20"]
+    TestPath : ["real_intention_data/single_obj/pringles/ego_view/HCL_unfilled/24_06_2024_12_24_22",
+                "real_intention_data/single_obj/pringles/ego_view/HCL_unfilled/24_06_2024_12_26_20"]
+
+D435_intention_Real_Ego_HCL_jello_test_unfilled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_15_02"]
+
+D435_intention_Real_Ego_HCL_small_jello_unfilled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/single_obj/small_jello/ego_view/HCL_unfilled/24_06_2024_12_28_22",
+                "real_intention_data/single_obj/small_jello/ego_view/HCL_unfilled/24_06_2024_12_29_47"]
+
+D435_intention_Real_Ego_HCL_campbell_unfilled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/single_obj/campbell/ego_view/HCL_unfilled/24_06_2024_12_20_10",
+                "real_intention_data/single_obj/campbell/ego_view/HCL_unfilled/24_06_2024_12_21_42"]
+
+D435_intention_Real_Ego_HCL_pringles_unfilled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/single_obj/pringles/ego_view/HCL_unfilled/24_06_2024_12_24_22",
+                "real_intention_data/single_obj/pringles/ego_view/HCL_unfilled/24_06_2024_12_26_20"]
+
+D435_intention_Real_Ego_HCL_multi_objs_unfilled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/multi_objs/multi_objs/ego_view/HCL_unfilled/24_06_2024_12_34_24",
+                "real_intention_data/multi_objs/multi_objs/ego_view/HCL_unfilled/24_06_2024_12_35_48"]
+
+D435_intention_Real_Ego_HCL_exopoly_unfilled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/gloves/exo_poly/ego_view/HCL_unfilled/24_06_2024_12_44_21",
+                "real_intention_data/gloves/exo_poly/ego_view/HCL_unfilled/24_06_2024_12_45_38"]
+
+D435_intention_Real_Ego_HCL_nametag_unfilled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/gloves/name_tag/ego_view/HCL_unfilled/24_06_2024_12_50_03",
+                "real_intention_data/gloves/name_tag/ego_view/HCL_unfilled/24_06_2024_12_51_34"]
+
+D435_intention_Real_Ego_HCL_ourglove_unfilled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/gloves/our_glove/ego_view/HCL_unfilled/24_06_2024_12_57_04",
+                "real_intention_data/gloves/our_glove/ego_view/HCL_unfilled/24_06_2024_12_58_27"]
+
+D435_intention_Real_Ego_HCL_jello_filled : 
+    TrainPath : ["real_intention_data/single_obj/jello/ego_view/HCL_filled/24_06_2024_12_01_58",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_filled/24_06_2024_12_04_35",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_filled/24_06_2024_12_06_27",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_filled/24_06_2024_12_11_34",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_filled/24_06_2024_12_13_08"]
+    TestPath : ["real_intention_data/single_obj/jello/ego_view/HCL_filled/24_06_2024_12_01_58",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_filled/24_06_2024_12_04_35",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_filled/24_06_2024_12_06_27",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_filled/24_06_2024_12_11_34",
+                 "real_intention_data/single_obj/jello/ego_view/HCL_filled/24_06_2024_12_13_08"]
+
+D435_intention_Real_Ego_HCL_jello_test_filled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/single_obj/jello/ego_view/HCL_filled/24_06_2024_12_15_02"]
+
+D435_intention_Real_Ego_HCL_small_jello_filled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/single_obj/small_jello/ego_view/HCL_filled/24_06_2024_12_28_22",
+                "real_intention_data/single_obj/small_jello/ego_view/HCL_filled/24_06_2024_12_29_47"]
+
+D435_intention_Real_Ego_HCL_campbell_filled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/single_obj/campbell/ego_view/HCL_filled/24_06_2024_12_20_10",
+                "real_intention_data/single_obj/campbell/ego_view/HCL_filled/24_06_2024_12_21_42"]
+
+D435_intention_Real_Ego_HCL_pringles_filled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/single_obj/pringles/ego_view/HCL_filled/24_06_2024_12_24_22",
+                "real_intention_data/single_obj/pringles/ego_view/HCL_filled/24_06_2024_12_26_20"]
+
+D435_intention_Real_Ego_HCL_multi_objs_filled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/multi_objs/multi_objs/ego_view/HCL_filled/24_06_2024_12_34_24",
+                "real_intention_data/multi_objs/multi_objs/ego_view/HCL_filled/24_06_2024_12_35_48"]
+
+D435_intention_Real_Ego_HCL_exopoly_filled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/gloves/exo_poly/ego_view/HCL_filled/24_06_2024_12_44_21",
+                "real_intention_data/gloves/exo_poly/ego_view/HCL_filled/24_06_2024_12_45_38"]
+
+D435_intention_Real_Ego_HCL_nametag_filled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/gloves/name_tag/ego_view/HCL_filled/24_06_2024_12_50_03",
+                "real_intention_data/gloves/name_tag/ego_view/HCL_filled/24_06_2024_12_51_34"]
+
+D435_intention_Real_Ego_HCL_ourglove_filled : 
+    TrainPath : []
+    TestPath : ["real_intention_data/gloves/our_glove/ego_view/HCL_filled/24_06_2024_12_57_04",
+                "real_intention_data/gloves/our_glove/ego_view/HCL_filled/24_06_2024_12_58_27"]
+
+Sim_intention_Stereo_Train_15cm :
+    TrainPath : ["intention_data_stereo_height_15/32",
+                 "intention_data_stereo_height_15/33",
+                 "intention_data_stereo_height_15/34",
+                 "intention_data_stereo_height_15/35",
+                 "intention_data_stereo_height_15/36",
+                 "intention_data_stereo_height_15/37",
+                 "intention_data_ejr_250721/2025-07-18_18-12-31",
+                 "intention_data_ejr_250721/2025-07-19_01-46-10",
+                 "intention_data_ejr_250721/2025-07-19_09-00-25",
+                 "intention_data_ejr_250721/2025-07-19_16-09-55",
+                 "intention_data_ejr_250721/2025-07-19_23-19-26",
+                 "intention_data_ejr_250721/2025-07-21_13-11-45",
+                 "intention_data_ejr_250721/2025-07-21_20-24-59"]
+    TestPath : ["intention_data_stereo_height_15/32",
+                 "intention_data_stereo_height_15/33",
+                 "intention_data_stereo_height_15/34",
+                 "intention_data_stereo_height_15/35",
+                 "intention_data_stereo_height_15/36",
+                 "intention_data_stereo_height_15/37",
+                 "intention_data_ejr_250721/2025-07-18_18-12-31",
+                 "intention_data_ejr_250721/2025-07-19_01-46-10",
+                 "intention_data_ejr_250721/2025-07-19_09-00-25",
+                 "intention_data_ejr_250721/2025-07-19_16-09-55",
+                 "intention_data_ejr_250721/2025-07-19_23-19-26",
+                 "intention_data_ejr_250721/2025-07-21_13-11-45",
+                 "intention_data_ejr_250721/2025-07-21_20-24-59"]
+
+Sim_intention_Stereo_Test_15cm :
+    TrainPath : []
+    TestPath : ["intention_data_stereo_height_15/38",
+                "intention_data_ejr_250721/2025-07-22_03-34-21",
+                "intention_data_ejr_250721/2025-07-22_10-43-19"]
+
+Sim_intention_Stereo_Train_15cm_Sub1 :
+    TrainPath : ["intention_data_stereo_height_15/32"]
+    TestPath : ["intention_data_stereo_height_15/32"]
+
+Sim_intention_Stereo_Test_15cm_Sub1 :
+    TrainPath : []
+    TestPath : ["intention_data_stereo_height_15/38"]
+
+Sim_Noisy_Moves_intention_Stereo_Train_15cm :
+    TrainPath : ["intention_data_stereo_height_15_noisy_moves/41",
+                 "intention_data_stereo_height_15_noisy_moves/42",
+                #  "intention_data_stereo_height_15_noisy_moves/43",
+                 "intention_data_stereo_height_15_noisy_moves/44",
+                 "intention_data_stereo_height_15_noisy_moves/45",
+                 "intention_data_stereo_height_15_noisy_moves/46",
+                 "intention_data_stereo_height_15_noisy_moves/47",
+                 "intention_data_stereo_height_15_noisy_moves/48",
+                 "intention_data_stereo_height_15_noisy_moves/49",
+                 "intention_data_stereo_height_15_noisy_moves/50",
+                 "intention_data_stereo_height_15_noisy_moves/51",
+                 "intention_data_stereo_height_15_noisy_moves/54_pringles",
+                 "intention_data_stereo_height_15_noisy_moves/55_pringles",
+                 "intention_data_stereo_height_15_noisy_moves/56_pringles",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-18_02-59-33",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-18_23-55-46",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-19_09-20-46",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-19_16-34-46",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-20_00-47-09",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-20_10-31-55",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-21_14-19-29",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-22_17-16-53",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-23_00-25-20",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-25_00-04-47",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-26_10-53-10"]
+    TestPath : ["intention_data_stereo_height_15_noisy_moves/41",
+                 "intention_data_stereo_height_15_noisy_moves/42",
+                #  "intention_data_stereo_height_15_noisy_moves/43",
+                 "intention_data_stereo_height_15_noisy_moves/44",
+                 "intention_data_stereo_height_15_noisy_moves/45",
+                 "intention_data_stereo_height_15_noisy_moves/46",
+                 "intention_data_stereo_height_15_noisy_moves/47",
+                 "intention_data_stereo_height_15_noisy_moves/48",
+                 "intention_data_stereo_height_15_noisy_moves/49",
+                 "intention_data_stereo_height_15_noisy_moves/50",
+                 "intention_data_stereo_height_15_noisy_moves/51",
+                 "intention_data_stereo_height_15_noisy_moves/54_pringles",
+                 "intention_data_stereo_height_15_noisy_moves/55_pringles",
+                 "intention_data_stereo_height_15_noisy_moves/56_pringles",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-18_02-59-33",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-18_23-55-46",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-19_09-20-46",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-19_16-34-46",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-20_00-47-09",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-20_10-31-55",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-21_14-19-29",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-22_17-16-53",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-23_00-25-20",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-25_00-04-47",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-26_10-53-10"]
+
+Sim_Noisy_Moves_intention_Stereo_Test_15cm :
+    TrainPath : []
+    TestPath : ["intention_data_stereo_height_15_noisy_moves/52",
+                "intention_data_stereo_height_15_noisy_moves/53",
+                "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-29_12-41-28",
+                "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-30_16-25-08"]
+
+Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub :
+    TrainPath : ["intention_data_stereo_height_15_noisy_moves/41",
+                 "intention_data_stereo_height_15_noisy_moves/42",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-18_23-55-46",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-19_09-20-46",]
+    TestPath : ["intention_data_stereo_height_15_noisy_moves/41",
+                 "intention_data_stereo_height_15_noisy_moves/42",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-18_23-55-46",
+                 "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-19_09-20-46",]
+
+Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub :
+    TrainPath : []
+    TestPath : ["intention_data_stereo_height_15_noisy_moves/52",
+                "intention_data_ejr_stereo_height_15_noisy_moves/2025-08-30_16-25-08"]
+
+Sim_Noisy_Moves_Pringles_intention_Stereo_Test_15cm :
+    TrainPath : []
+    TestPath : ["intention_data_stereo_height_15_noisy_moves/57_pringles"]
+
+Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1 :
+    TrainPath : ["intention_data_stereo_height_15_noisy_moves/41"]
+    TestPath : ["intention_data_stereo_height_15_noisy_moves/41"]
+    
+Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1 :
+    TrainPath : []
+    TestPath : ["intention_data_stereo_height_15_noisy_moves/52"]
+
+Sim_Noisy_Moves_Trials_Train :
+    TrainPath : ["intention_data_noisy_trials/1_trials",
+                 "intention_data_noisy_trials/2_trials",
+                 "intention_data_noisy_trials/3_trials",
+                 "intention_data_noisy_trials/4_trials",
+                 "intention_data_noisy_trials/6_trials",
+                 "intention_data_noisy_trials/7_trials",
+                #  "intention_data_noisy_trials/8_trials_gloves",
+                #  "intention_data_noisy_trials/9_trials_gloves",
+                 "intention_data_noisy_trials/11_trials_gloves",
+                 "intention_data_noisy_trials/13_trials_gloves",
+                 "intention_data_noisy_trials/2025-11-11_11-44-20",
+                 "intention_data_noisy_trials/2025-11-11_18-32-32",
+                 "intention_data_noisy_trials/2025-11-11_20-31-21",
+                 "intention_data_noisy_trials/2025-11-12_02-12-25",
+                 "intention_data_noisy_trials/2025-11-12_09-07-34",
+                 "intention_data_noisy_trials/2025-11-12_23-56-48",
+                #  "intention_data_noisy_trials/2025-11-18_20-03-58_large1",
+                #  "intention_data_noisy_trials/2025-11-19_12-24-24_large2",
+                 "intention_data_noisy_trials/2025-11-20_21-43-18_large4",
+                 "intention_data_noisy_trials/2025-11-21_15-08-46_large5",
+                 "intention_data_noisy_trials/2025-11-22_00-14-49_large6"]
+    TestPath : ["intention_data_noisy_trials/1_trials",
+                 "intention_data_noisy_trials/2_trials",
+                 "intention_data_noisy_trials/3_trials",
+                 "intention_data_noisy_trials/4_trials",
+                 "intention_data_noisy_trials/6_trials",
+                 "intention_data_noisy_trials/7_trials",
+                #  "intention_data_noisy_trials/8_trials_gloves",
+                #  "intention_data_noisy_trials/9_trials_gloves",
+                 "intention_data_noisy_trials/11_trials_gloves",
+                 "intention_data_noisy_trials/13_trials_gloves",
+                 "intention_data_noisy_trials/2025-11-11_11-44-20",
+                 "intention_data_noisy_trials/2025-11-11_18-32-32",
+                 "intention_data_noisy_trials/2025-11-11_20-31-21",
+                 "intention_data_noisy_trials/2025-11-12_02-12-25",
+                 "intention_data_noisy_trials/2025-11-12_09-07-34",
+                 "intention_data_noisy_trials/2025-11-12_23-56-48",
+                #  "intention_data_noisy_trials/2025-11-18_20-03-58_large1",
+                #  "intention_data_noisy_trials/2025-11-19_12-24-24_large2",
+                 "intention_data_noisy_trials/2025-11-20_21-43-18_large4",
+                 "intention_data_noisy_trials/2025-11-21_15-08-46_large5",
+                 "intention_data_noisy_trials/2025-11-22_00-14-49_large6"]
+
+Sim_Noisy_Moves_Trials_Test :
+    TrainPath : []
+    TestPath : ["intention_data_noisy_trials/5_trials",
+                "intention_data_noisy_trials/10_trials_gloves",
+                "intention_data_noisy_trials/2025-11-12_16-11-09",
+                "intention_data_noisy_trials/2025-11-13_12-32-44",
+                "intention_data_noisy_trials/2025-11-19_20-58-53_large3"]
+
+Sim_Noisy_Moves_Trials_Train_Sub1 :
+    TrainPath : ["intention_data_noisy_trials/1_trials"]
+    TestPath : ["intention_data_noisy_trials/1_trials"]
+
+Sim_Noisy_Moves_Trials_Test_Sub1 :
+    TrainPath : []
+    TestPath : ["intention_data_noisy_trials/5_trials"]
+'24_06_2024_12_01_58' :
+    TrainPath : ["24_06_2024_12_01_58"]
+    TestPath : ["24_06_2024_12_01_58"]
+
+Real_Ego_0219_Data:
+    TrainPath: ["real_intention_data/0219_train_data/2026_02_19_12_23_21",
+                "real_intention_data/0219_train_data/2026_02_19_16_45_18"]
+    TestPath: ["real_intention_data/0219_train_data/2026_02_19_12_23_21"]

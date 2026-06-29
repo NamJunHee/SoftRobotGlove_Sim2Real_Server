@@ -1,0 +1,26 @@
+ModelName : UNetTCN_SlowFast_Cls
+Optimizer : AdamW
+Freeze_Backbone : False
+Mask : True
+RequiredDataKeys : ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+DataSetName : Depth_Recon_Hard
+ImageSize : [224, 224]
+Layers : [64, 128, 256, 512, 1024]
+LearningRate : 0.0001
+Momentum : 0.9
+WeightDecay : 0.001
+Gaussian : 0.006
+DataAugmentation : False
+Static : False
+DropEllipses : False
+FalsePrevRatio : 0.08
+TCN_Blocks : [1, 1, 2, 3, 3]
+TCN_Kernels : [3, 3, 3]
+Seq_Len : 16
+Slow_Seq_Len : 8
+Slow_Stride : 8
+Slow_Feat_Dim : 512
+TestDataList : ['Sim_Noisy_Moves_Trials_Train']
+ExtraTestList : ['Real_Ego_0219_Data_test', 'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled', 'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled', 'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled', 'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled']
+Load_Intention : True
+log_path : ./logs/11_05_2026_11_54_27

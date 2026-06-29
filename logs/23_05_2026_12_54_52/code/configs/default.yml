@@ -1,0 +1,2330 @@
+# Define test details
+
+TestName :
+  Real_EgoView_ResNetTransformer:
+    ModelName: "ResNet_Transformer"
+    Optimizer : 'AdamW'
+    RequiredDataKeys: ['rgb', 'depth', 'label']
+    DataSetName: 'RGB_DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.00005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_unfilled']
+    ExtraTestList: ['D435_intention_Real_Ego_HCL_jello_test_unfilled']
+
+  Real_EgoView_ResNetTransformer_SGD:
+    ModelName: "ResNet_Transformer"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['rgb', 'depth', 'label']
+    DataSetName: 'RGB_DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_unfilled']
+    ExtraTestList: ['D435_intention_Real_Ego_HCL_jello_test_unfilled']
+
+  Real_EgoView_ResNetTransformer_Filled:
+    ModelName: "ResNet_Transformer"
+    Optimizer : 'AdamW'
+    RequiredDataKeys: ['rgb', 'depth', 'label']
+    DataSetName: 'RGB_DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.00005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_filled']
+    ExtraTestList: ['D435_intention_Real_Ego_HCL_jello_test_filled']
+
+  Real_EgoView_ResNetTransformer_SGD_Filled:
+    ModelName: "ResNet_Transformer"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['rgb', 'depth', 'label']
+    DataSetName: 'RGB_Depth' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_filled']
+    ExtraTestList: ['D435_intention_Real_Ego_HCL_jello_test_filled']
+
+  Sim_Noisy_Moves_EgoView_ResNetTransformer:
+    ModelName: "ResNet_Transformer"
+    Optimizer : 'AdamW'
+    RequiredDataKeys: ['rgb', 'depth', 'label']
+    DataSetName: 'RGB_DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.00005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub', 'Sim_Noisy_Moves_Pringles_intention_Stereo_Test_15cm']
+
+  Sim_Noisy_Moves_GT_EgoView_ResNetTransformer:
+    ModelName: "ResNet_Transformer"
+    Optimizer : 'AdamW'
+    RequiredDataKeys: ['rgb', 'depth', 'label']
+    DataSetName: 'RGB_Depth' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.00005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub', 'Sim_Noisy_Moves_Pringles_intention_Stereo_Test_15cm']
+
+  Real_EgoView_Depth_VideoNet:
+    ModelName: "VIDEONet"
+    Optimizer : 'AdamW'
+    RequiredDataKeys: ['depth', 'label']
+    DataSetName: 'DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.00005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_unfilled']
+    ExtraTestList: ['D435_intention_Real_Ego_HCL_jello_test_unfilled']
+
+  Real_EgoView_Depth_VideoNet_SGD:
+    ModelName: "VIDEONet"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['depth', 'label']
+    DataSetName: 'DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_unfilled']
+    ExtraTestList: ['D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Real_EgoView_Depth_Pringles_Only_VideoNet_SGD:
+    ModelName: "VIDEONet"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['depth', 'label']
+    DataSetName: 'DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_pringles_train_unfilled']
+    ExtraTestList: []
+
+  Real_EgoView_Depth_VideoNet_Filled_SGD:
+    ModelName: "VIDEONet"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['depth', 'label']
+    DataSetName: 'Depth' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_filled']
+    ExtraTestList: ['D435_intention_Real_Ego_HCL_jello_test_filled']
+
+  Sim_Noisy_Moves_EgoView_ResNetTransformerRecon:
+    ModelName: "ResNet_Transformer_Recon"
+    Optimizer : 'AdamW'
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_ResNetTransformerRecon_No_Conf_No_Mask:
+    ModelName: "ResNet_Transformer_Recon_No_Confidence"
+    Optimizer : 'AdamW'
+    Mask : False
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_ResNetTransformerRecon_No_Conf:
+    ModelName: "ResNet_Transformer_Recon_No_Confidence"
+    Optimizer : 'AdamW'
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_SwinDRNet:
+    ModelName: "SwinDRNet"
+    Optimizer : 'AdamW'
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_SwinDRNet_SwinStyleData:
+    ModelName: "SwinDRNet"
+    Optimizer : 'AdamW'
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_SwinDRNet_Style' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_UNetConvLSTM:
+    ModelName: "UNetConvLSTM"
+    Optimizer : 'AdamW'
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_UNetConvLSTM_Cls:
+    ModelName: "UNetConvLSTM_Cls"
+    Optimizer : 'AdamW'
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_UNetConvLSTM_Cls_SGD:
+    ModelName: "UNetConvLSTM_Cls"
+    Optimizer : 'SGD'
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_UNetConvLSTM_Cls_V2:
+    ModelName: "UNetConvLSTM_Cls_V2"
+    Optimizer : 'AdamW'
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_UNetConvLSTM_Cls_V2_SGD:
+    ModelName: "UNetConvLSTM_Cls_V2"
+    Optimizer : 'SGD'
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_UNetConvLSTM_Cls_V3:
+    ModelName: "UNetConvLSTM_Cls_V3"
+    Optimizer : 'AdamW'
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_UNetConvLSTM_Cls_V3_SGD:
+    ModelName: "UNetConvLSTM_Cls_V3"
+    Optimizer : 'SGD'
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_UNetConvLSTM_Cls_Only:
+    ModelName: "UNetConvLSTM_Cls_Only"
+    Optimizer : 'AdamW'
+    RequiredDataKeys: ['rgb', 'depth', 'label']
+    DataSetName: 'RGB_DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.00005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_UNetConvLSTM_Cls_Only_SGD:
+    ModelName: "UNetConvLSTM_Cls_Only"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['rgb', 'depth', 'label']
+    DataSetName: 'RGB_DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_UNetConvLSTM_Cls_V4:
+    ModelName: "UNetConvLSTM_Cls_V4"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : True
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_UNetConvLSTM_Cls_V4_Free:
+    ModelName: "UNetConvLSTM_Cls_V4"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_UNetConvLSTM_Cls_Only_V4:
+    ModelName: "UNetConvLSTM_Cls_Only_V4"
+    Optimizer : 'AdamW'
+    RequiredDataKeys: ['rgb', 'depth', 'label']
+    DataSetName: 'RGB_DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_UNetConvLSTM_Cls_V5:
+    ModelName: "UNetConvLSTM_Cls_V5"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : True
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_UNetConvLSTM_Cls_V5_Free:
+    ModelName: "UNetConvLSTM_Cls_V5"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_UNetConvLSTM_Cls_Only_V5:
+    ModelName: "UNetConvLSTM_Cls_Only_V5"
+    Optimizer : 'AdamW'
+    RequiredDataKeys: ['rgb', 'depth', 'label']
+    DataSetName: 'RGB_DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_Depth_VideoNet:
+    ModelName: "VIDEONet"
+    Optimizer : 'AdamW'
+    RequiredDataKeys: ['depth', 'label']
+    DataSetName: 'DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_Depth_VideoNet_SGD:
+    ModelName: "VIDEONet"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['depth', 'label']
+    DataSetName: 'DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_Depth_GT_VideoNet_SGD:
+    ModelName: "VIDEONet"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['depth', 'label']
+    DataSetName: 'Depth' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Sim_Noisy_Moves_EgoView_Depth_GT_Full_VideoNet_SGD:
+    ModelName: "VIDEONet"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['depth', 'label']
+    DataSetName: 'Depth' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm']
+
+  Sim_Noisy_Moves_EgoView_Depth_Full_VideoNet_SGD:
+    ModelName: "VIDEONet"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['depth', 'label']
+    DataSetName: 'DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm']
+
+  Sim_EgoView_Depth_GT_VideoNet_SGD:
+    ModelName: "VIDEONet"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['depth', 'label']
+    DataSetName: 'Depth' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_intention_Stereo_Test_15cm_Sub1']
+
+  Real_EgoView_Depth_Unfilled_VideoNet_SGD:
+    ModelName: "VIDEONet"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['depth', 'label']
+    DataSetName: 'Depth' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_unfilled']
+    ExtraTestList: ['D435_intention_Real_Ego_HCL_jello_test_unfilled']
+
+  Sim_Noisy_Moves_Trial_EgoView_UNetConvLSTM:
+    ModelName: "UNetConvLSTM"
+    Optimizer : 'AdamW'
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test_Sub1']
+
+  Sim_Noisy_Moves_Trial_EgoView_UNetTCN_Last_Depth_1:
+    ModelName: "UNetTCN_Last_Depth"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [3,3,3,3,3]
+    TCN_Kernels : [3,3,3]
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test_Sub1']
+
+  Sim_Noisy_Moves_Trial_EgoView_UNetTCN_Last_Depth_2:
+    ModelName: "UNetTCN_Last_Depth"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [2,2,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test_Sub1']
+
+  Sim_Noisy_Moves_Trial_EgoView_UNetTCN_Last_Depth_3:
+    ModelName: "UNetTCN_Last_Depth"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test_Sub1']
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Last_Depth_3:
+    ModelName: "UNetTCN_Last_Depth"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test']
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Last_Depth_3_Hard:
+    ModelName: "UNetTCN_Last_Depth"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test', 
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Last_Depth_4:
+    ModelName: "UNetTCN_Last_Depth"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,4]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test']
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Last_Depth_CA_Swin_3_Hard:
+    ModelName: "UNetTCN_Last_Depth_CA_Swin"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test', 
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Sim_Noisy_Moves_Trial_EgoView_UNetTCN_Last_Depth_Cls_Only:
+    ModelName: "UNetTCN_Last_Depth_Cls_Only"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'label']
+    DataSetName: 'RGB_DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test_Sub1']
+
+  Sim_Noisy_Moves_Trial_EgoView_UNetTCN_Last_Depth_Cls_Free:
+    ModelName: "UNetTCN_Last_Depth_Cls"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test_Sub1']
+    
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Last_Depth_Cls_Only:
+    ModelName: "UNetTCN_Last_Depth_Cls_Only"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'label']
+    DataSetName: 'RGB_DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test']
+
+  Real_EgoView_UNetTCN_Last_Depth_Cls_Only_Kaist2Seoul:
+    ModelName: "UNetTCN_Last_Depth_Cls_Only"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard' # Required for using RANSAC depths
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Real_Ego_0219_Data'] # (Kaist Real Focus)
+    ExtraTestList: [
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled'] # (Seoul Real Focus)
+
+  Sim_Noisy_Moves_EgoView_RGB_Depth_VIDEONet_SGD:
+    ModelName: "VIDEONet_RGB_Depth"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['rgb', 'depth', 'label']
+    DataSetName: 'RGB_DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+  
+  Sim_Noisy_Moves_EgoView_RGB_Depth_GT_VIDEONet_SGD:
+    ModelName: "VIDEONet_RGB_Depth"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['rgb', 'depth', 'label']
+    DataSetName: 'RGB_Depth' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_intention_Stereo_Train_15cm_Sub1']
+    ExtraTestList: ['Sim_Noisy_Moves_intention_Stereo_Test_15cm_Sub1']
+
+  Real_EgoView_RGB_Depth_VIDEONet_SGD:
+    ModelName: "VIDEONet_RGB_Depth"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['rgb', 'depth', 'label']
+    DataSetName: 'RGB_Depth' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_unfilled']
+    ExtraTestList: ['D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Real_EgoView_Depth_VideoNet_Table_Off_SGD:
+    ModelName: "VIDEONet_Table"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['depth', 'label']
+    DataSetName: 'DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_unfilled']
+    ExtraTestList: ['D435_intention_Real_Ego_HCL_jello_test_unfilled']
+
+  Real_EgoView_Depth_Pringles_VideoNet_Table_Off_SGD:
+    ModelName: "VIDEONet_Table"
+    Optimizer : 'SGD'
+    RequiredDataKeys: ['depth', 'label']
+    DataSetName: 'DepthStereo' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_pringles_train_unfilled']
+    ExtraTestList: []
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Last_Depth_Cls_Free:
+    ModelName: "UNetTCN_Last_Depth_Cls"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test']
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Last_Depth_Cls_V2_Free:
+    ModelName: "UNetTCN_Last_Depth_Cls_V2"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test', 'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Real_EgoView_UNetTCN_Last_Depth_Cls_V2_Free:
+    ModelName: "UNetTCN_Last_Depth_Cls_V2"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : True
+    Load_Intention : True
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_unfilled']
+    ExtraTestList: ['D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Last_Depth_Cls_V3_Free:
+    ModelName: "UNetTCN_Last_Depth_Cls_V3"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test', 'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Last_Depth_Cls_PrevInt_Free:
+    ModelName: "UNetTCN_Last_Depth_Cls_PrevInt"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Last_Depth_Cls_V2_PrevInt_Free:
+    ModelName: "UNetTCN_Last_Depth_Cls_V2_PrevInt"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Last_Depth_Cls_Table_Free:
+    ModelName: "UNetTCN_Last_Depth_Cls_Table"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test','D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Real_EgoView_UNetTCN_Last_Depth_Cls_Table_Free:
+    ModelName: "UNetTCN_Last_Depth_Cls_Table"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0005
+    Momentum: 0.9
+    WeightDecay: 0.0001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_unfilled']
+    ExtraTestList: ['D435_intention_Real_Ego_HCL_jello_test_unfilled']
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Full_Seq_Depth_Hard:
+    ModelName: "UNetTCN_Full_Depth"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    Temporal_Loss : False
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Full_Seq_Depth_Temporal_Hard:
+    ModelName: "UNetTCN_Full_Depth"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    Temporal_Loss : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Full_Seq_Depth_Temporal_VIDEONet:
+    ModelName: "UNetTCN_Full_Depth_VIDEONet"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : True
+    Mask : True
+    Temporal_Loss : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Full_Seq_Depth_Temporal_UNetTCN:
+    ModelName: "UNetTCN_Full_Depth_UNetTCN"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : True
+    Mask : True
+    Temporal_Loss : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Full_Seq_Depth_Temporal_VIDEONet_SGD:
+    ModelName: "UNetTCN_Full_Depth_VIDEONet"
+    Optimizer : 'SGD'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : True
+    Mask : True
+    Temporal_Loss : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Full_Seq_Depth_Temporal_UNetTCN_SGD:
+    ModelName: "UNetTCN_Full_Depth_UNetTCN"
+    Optimizer : 'SGD'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : True
+    Mask : True
+    Temporal_Loss : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.001
+    Momentum: 0.9
+    WeightDecay: 0.000001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+
+  Real_EgoView_EgoView_UNetTCN_Full_Seq_Depth_Temporal_VIDEONet:
+    ModelName: "UNetTCN_Full_Depth_VIDEONet"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : True
+    Mask : True
+    Temporal_Loss : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_unfilled']
+    ExtraTestList: [
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Full_Seq_Depth_Temporal_VIDEONet_Free:
+    ModelName: "UNetTCN_Full_Depth_VIDEONet"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    Temporal_Loss : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+
+  Sim_Noisy_Moves_Trial_Full_EgoView_UNetTCN_Full_Seq_Depth_Temporal_UNetTCN_Free:
+    ModelName: "UNetTCN_Full_Depth_UNetTCN"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : False
+    Mask : True
+    Temporal_Loss : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Real_EgoView_UNetTCN_Full_Seq_Depth_Temporal_UNetTCN_FineTune_Frozen:
+    ModelName: "UNetTCN_Full_Depth_UNetTCN"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : True
+    Load_Intention : True
+    Mask : True
+    Temporal_Loss : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_unfilled']
+    ExtraTestList: [
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+  
+  Real_EgoView_UNetTCN_Full_Seq_Depth_Temporal_UNetTCN_FineTune_Frozen_2:
+    ModelName: "UNetTCN_Full_Depth_UNetTCN"
+    Optimizer : 'AdamW'
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Freeze_Backbone : True
+    Load_Intention : True
+    Mask : True
+    Temporal_Loss : True
+    RequiredDataKeys: ['rgb', 'depth', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard' # Camera parameters are recognized in this dataset (even the real ones)
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.00005
+    Momentum: 0.9
+    WeightDecay: 0.0005
+    Gaussian : 0.006
+    DataAugmentation: True
+    Static: False
+    DropEllipses: True
+    FalsePrevRatio : 0.08
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_unfilled']
+    ExtraTestList: [
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 'D435_intention_Real_Ego_HCL_exopoly_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled', 'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+                    
+  Sim2Real_SlowFast_Train:
+    ModelName: "UNetTCN_SlowFast_Cls"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.00005
+    Momentum: 0.9
+    WeightDecay: 0.0005
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Seq_Len: 16
+    Slow_Seq_Len: 16
+    Slow_Stride: 4
+    Slow_Feat_Dim: 512
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_unfilled']
+    # TestDataList: ['Real_Ego_0219_Data']
+    ExtraTestList: ['Real_Ego_0219_Data_test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 
+                    'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 
+                    'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled',
+                    'D435_intention_Real_Ego_HCL_ourglove_unfilled']
+
+  Sim_Noisy_Moves_SlowFast_Ransac_Train:
+    ModelName: "UNetTCN_SlowFast_Cls"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.00005
+    Momentum: 0.9
+    WeightDecay: 0.0005
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Seq_Len: 16
+    Slow_Seq_Len: 16
+    Slow_Stride: 4
+    Slow_Feat_Dim: 512
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Sim_Noisy_Moves_Trials_Test',
+                    'Real_Ego_0219_Data_test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 
+                    'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 
+                    'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled',
+                    'D435_intention_Real_Ego_HCL_ourglove_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 
+                    'D435_intention_Real_Ego_HCL_exopoly_unfilled']
+    Load_Intention: True
+
+  Sim_Noisy_Moves_SlowFast_ReconRansac_Train:
+    ModelName: "UNetTCN_SlowFast_Cls"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Seq_Len: 16
+    Slow_Seq_Len: 8
+    Slow_Stride: 8
+    Slow_Feat_Dim: 512
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: [ #'Sim_Noisy_Moves_Trials_Test',
+                    'Real_Ego_0219_Data_test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 
+                    'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 
+                    'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled',
+                    'D435_intention_Real_Ego_HCL_ourglove_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 
+                    'D435_intention_Real_Ego_HCL_exopoly_unfilled'
+                    ]
+    Load_Intention: True
+
+  Sim_Noisy_Moves_SlowFast_Recon_Train:
+    ModelName: "UNetTCN_SlowFast_Cls"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Seq_Len: 16
+    Slow_Seq_Len: 8
+    Slow_Stride: 8
+    Slow_Feat_Dim: 512
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: [ #'Sim_Noisy_Moves_Trials_Test',
+                    'Real_Ego_0219_Data_test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 
+                    'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 
+                    'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled',
+                    'D435_intention_Real_Ego_HCL_ourglove_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 
+                    'D435_intention_Real_Ego_HCL_exopoly_unfilled'
+                    ]
+    Load_Intention: True
+
+  Sim_Noisy_Moves_SlowFast_Recon_Train_UNetTCN_SlowFast_Cls_new_01:
+    ModelName: "UNetTCN_SlowFast_Cls_new_01"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Seq_Len: 16
+    Slow_Seq_Len: 8
+    Slow_Stride: 8
+    Slow_Feat_Dim: 512
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: [ #'Sim_Noisy_Moves_Trials_Test',
+                    'Real_Ego_0219_Data_test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 
+                    'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 
+                    'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled',
+                    'D435_intention_Real_Ego_HCL_ourglove_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 
+                    'D435_intention_Real_Ego_HCL_exopoly_unfilled'
+                    ]
+    Load_Intention: True
+
+
+  Sim2Real_SlowFast_Train_KaistRealRansac_Finetune:
+    ModelName: "UNetTCN_SlowFast_Cls"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.00005
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TCN_Blocks : [1,1,2,3,3]
+    TCN_Kernels : [3,3,3]
+    Seq_Len: 16
+    Slow_Seq_Len: 8
+    Slow_Stride: 8
+    Slow_Feat_Dim: 512
+    TestDataList: ['D435_intention_Real_Ego_HCL_jello_unfilled']
+    ExtraTestList: ['Real_Ego_0219_Data_test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 
+                    'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 
+                    'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled',
+                    'D435_intention_Real_Ego_HCL_ourglove_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 
+                    'D435_intention_Real_Ego_HCL_exopoly_unfilled'
+                    ]
+    Load_Intention: True 
+
+  Sim_Noisy_Moves_VIDEONet_ReconRansac_Train:
+    ModelName: "VIDEONet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: [
+                    'Real_Ego_0219_Data_test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 
+                    'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 
+                    'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled',
+                    'D435_intention_Real_Ego_HCL_ourglove_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 
+                    'D435_intention_Real_Ego_HCL_exopoly_unfilled'
+                    ]
+
+  Sim_Noisy_Moves_VIDEONet_Recon_Train:
+    ModelName: "VIDEONet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224] # H, W
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: [
+                    'Real_Ego_0219_Data_test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled', 
+                    'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled', 
+                    'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled',
+                    'D435_intention_Real_Ego_HCL_ourglove_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled', 
+                    'D435_intention_Real_Ego_HCL_exopoly_unfilled'
+                    ]
+
+  # ──────────────────────────────────────────────────────────────────────────
+  # VIDEONet + Slow-stride data 입력 실험
+  #   · 모델 구조  : 기존 VIDEONet (ResNet18 + 2-layer LSTM)
+  #   · 입력 방식  : depth_slow (Slow_Seq_Len=8, Slow_Stride=8)
+  #                  → data_process(Depth_Recon_Hard)가 생성하는 slow-stride 프레임
+  #   · Recon / RANSAC 두 가지 depth 처리 방식 비교
+  # ──────────────────────────────────────────────────────────────────────────
+
+  Sim_Noisy_Moves_VIDEONet_SlowData_Recon_Train:
+    ModelName: "VIDEONet_SlowData"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 8
+    Slow_Stride: 8
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: [
+                    'Real_Ego_0219_Data_test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled',
+                    'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled',
+                    'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled',
+                    'D435_intention_Real_Ego_HCL_ourglove_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled',
+                    'D435_intention_Real_Ego_HCL_exopoly_unfilled'
+                    ]
+
+  Sim_Noisy_Moves_VIDEONet_SlowData_ReconRansac_Train:
+    ModelName: "VIDEONet_SlowData"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 8
+    Slow_Stride: 8
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: [
+                    'Real_Ego_0219_Data_test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled',
+                    'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled',
+                    'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled',
+                    'D435_intention_Real_Ego_HCL_ourglove_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled',
+                    'D435_intention_Real_Ego_HCL_exopoly_unfilled'
+                    ]
+  # ──────────────────────────────────────────────────────────────────────────
+  # VIDEONet_TemporalTF + Slow-stride data 입력 실험
+  #   · 모델 구조  : ResNet18 (backbone) + Temporal Transformer Encoder (MHSA)
+  #                  LSTM 대신 Multi-Head Self-Attention으로 8 slow frame 전체 처리
+  #                  → gradient vanishing 없음, 모든 프레임 균등 기여
+  #   · 입력 방식  : depth_slow (Slow_Seq_Len=8, Slow_Stride=8)
+  #   · 목적      : 장거리 temporal 분석에서 RANSAC depth 효과 입증
+  # ──────────────────────────────────────────────────────────────────────────
+
+  Sim_Noisy_Moves_VIDEONet_TemporalTF_Recon_Train:
+    ModelName: "VIDEONet_TemporalTF"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 8
+    Slow_Stride: 8
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: [
+                    'Real_Ego_0219_Data_test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled',
+                    'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled',
+                    'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled',
+                    'D435_intention_Real_Ego_HCL_ourglove_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled',
+                    'D435_intention_Real_Ego_HCL_exopoly_unfilled'
+                    ]
+
+  Sim_Noisy_Moves_VIDEONet_TemporalTF_ReconRansac_Train:
+    ModelName: "VIDEONet_TemporalTF"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512, 1024 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 8
+    Slow_Stride: 8
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: [
+                    'Real_Ego_0219_Data_test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled',
+                    'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled',
+                    'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled',
+                    'D435_intention_Real_Ego_HCL_ourglove_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled',
+                    'D435_intention_Real_Ego_HCL_exopoly_unfilled'
+                    ]
+
+  # ──────────────────────────────────────────────────────────────────────────
+  # SlowBranch_3DResNet + Slow-stride 입력 실험
+  #   · 모델 구조  : SlowFast Slow Branch 단독 (3D ResNet-18 + 1D TCN)
+  #                  Fast Branch 없이 slow-stride depth 만으로 분류
+  #                  3D Conv → 공간+시간을 동시에 인코딩 (2D+temporal 아님)
+  #   · 입력      : depth_slow (Slow_Seq_Len=8, Slow_Stride=8 = 64프레임 윈도우)
+  #   · 목적      : "3D 시공간 인코딩 + RANSAC → 성능 향상" 가설 검증
+  #                  SlowFast 전체 없이 Slow Branch만으로 RANSAC > Recon 재현
+  # ──────────────────────────────────────────────────────────────────────────
+
+  Sim_Noisy_Moves_SlowBranch_3DResNet_Recon_Train:
+    ModelName: "SlowBranch_3DResNet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 8
+    Slow_Stride: 8
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: [
+                    'Real_Ego_0219_Data_test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled',
+                    'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled',
+                    'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled',
+                    'D435_intention_Real_Ego_HCL_ourglove_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled',
+                    'D435_intention_Real_Ego_HCL_exopoly_unfilled'
+                    ]
+
+  Sim_Noisy_Moves_SlowBranch_3DResNet_ReconRansac_Train:
+    ModelName: "SlowBranch_3DResNet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 8
+    Slow_Stride: 8
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: [
+                    'Real_Ego_0219_Data_test',
+                    'D435_intention_Real_Ego_HCL_jello_test_unfilled',
+                    'D435_intention_Real_Ego_HCL_small_jello_unfilled',
+                    'D435_intention_Real_Ego_HCL_campbell_unfilled',
+                    'D435_intention_Real_Ego_HCL_pringles_unfilled',
+                    'D435_intention_Real_Ego_HCL_nametag_unfilled',
+                    'D435_intention_Real_Ego_HCL_ourglove_unfilled',
+                    'D435_intention_Real_Ego_HCL_multi_objs_unfilled',
+                    'D435_intention_Real_Ego_HCL_exopoly_unfilled'
+                    ]
+
+  # ── SlowBranch 3DResNet: Stride=8 Sparse 변형 ────────────────────────────
+
+  Sim_Noisy_Moves_SlowBranch_3DResNet_L2S8_Recon_Train:
+    ModelName: "SlowBranch_3DResNet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 2
+    Slow_Stride: 8
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Real_Ego_0219_Data_test','D435_intention_Real_Ego_HCL_jello_test_unfilled','D435_intention_Real_Ego_HCL_small_jello_unfilled','D435_intention_Real_Ego_HCL_campbell_unfilled','D435_intention_Real_Ego_HCL_pringles_unfilled','D435_intention_Real_Ego_HCL_nametag_unfilled','D435_intention_Real_Ego_HCL_ourglove_unfilled','D435_intention_Real_Ego_HCL_multi_objs_unfilled','D435_intention_Real_Ego_HCL_exopoly_unfilled']
+
+  Sim_Noisy_Moves_SlowBranch_3DResNet_L2S8_RANSAC_Train:
+    ModelName: "SlowBranch_3DResNet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 2
+    Slow_Stride: 8
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Real_Ego_0219_Data_test','D435_intention_Real_Ego_HCL_jello_test_unfilled','D435_intention_Real_Ego_HCL_small_jello_unfilled','D435_intention_Real_Ego_HCL_campbell_unfilled','D435_intention_Real_Ego_HCL_pringles_unfilled','D435_intention_Real_Ego_HCL_nametag_unfilled','D435_intention_Real_Ego_HCL_ourglove_unfilled','D435_intention_Real_Ego_HCL_multi_objs_unfilled','D435_intention_Real_Ego_HCL_exopoly_unfilled']
+
+  Sim_Noisy_Moves_SlowBranch_3DResNet_L4S8_Recon_Train:
+    ModelName: "SlowBranch_3DResNet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 4
+    Slow_Stride: 8
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Real_Ego_0219_Data_test','D435_intention_Real_Ego_HCL_jello_test_unfilled','D435_intention_Real_Ego_HCL_small_jello_unfilled','D435_intention_Real_Ego_HCL_campbell_unfilled','D435_intention_Real_Ego_HCL_pringles_unfilled','D435_intention_Real_Ego_HCL_nametag_unfilled','D435_intention_Real_Ego_HCL_ourglove_unfilled','D435_intention_Real_Ego_HCL_multi_objs_unfilled','D435_intention_Real_Ego_HCL_exopoly_unfilled']
+
+  Sim_Noisy_Moves_SlowBranch_3DResNet_L4S8_RANSAC_Train:
+    ModelName: "SlowBranch_3DResNet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 4
+    Slow_Stride: 8
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Real_Ego_0219_Data_test','D435_intention_Real_Ego_HCL_jello_test_unfilled','D435_intention_Real_Ego_HCL_small_jello_unfilled','D435_intention_Real_Ego_HCL_campbell_unfilled','D435_intention_Real_Ego_HCL_pringles_unfilled','D435_intention_Real_Ego_HCL_nametag_unfilled','D435_intention_Real_Ego_HCL_ourglove_unfilled','D435_intention_Real_Ego_HCL_multi_objs_unfilled','D435_intention_Real_Ego_HCL_exopoly_unfilled']
+
+  # ── SlowBranch 3DResNet: Stride=1 Dense 변형 ─────────────────────────────
+
+  Sim_Noisy_Moves_SlowBranch_3DResNet_L8S1_Recon_Train:
+    ModelName: "SlowBranch_3DResNet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 8
+    Slow_Stride: 1
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Real_Ego_0219_Data_test','D435_intention_Real_Ego_HCL_jello_test_unfilled','D435_intention_Real_Ego_HCL_small_jello_unfilled','D435_intention_Real_Ego_HCL_campbell_unfilled','D435_intention_Real_Ego_HCL_pringles_unfilled','D435_intention_Real_Ego_HCL_nametag_unfilled','D435_intention_Real_Ego_HCL_ourglove_unfilled','D435_intention_Real_Ego_HCL_multi_objs_unfilled','D435_intention_Real_Ego_HCL_exopoly_unfilled']
+
+  Sim_Noisy_Moves_SlowBranch_3DResNet_L8S1_RANSAC_Train:
+    ModelName: "SlowBranch_3DResNet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 8
+    Slow_Stride: 1
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Real_Ego_0219_Data_test','D435_intention_Real_Ego_HCL_jello_test_unfilled','D435_intention_Real_Ego_HCL_small_jello_unfilled','D435_intention_Real_Ego_HCL_campbell_unfilled','D435_intention_Real_Ego_HCL_pringles_unfilled','D435_intention_Real_Ego_HCL_nametag_unfilled','D435_intention_Real_Ego_HCL_ourglove_unfilled','D435_intention_Real_Ego_HCL_multi_objs_unfilled','D435_intention_Real_Ego_HCL_exopoly_unfilled']
+
+  Sim_Noisy_Moves_SlowBranch_3DResNet_L16S1_Recon_Train:
+    ModelName: "SlowBranch_3DResNet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 16
+    Slow_Stride: 1
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Real_Ego_0219_Data_test','D435_intention_Real_Ego_HCL_jello_test_unfilled','D435_intention_Real_Ego_HCL_small_jello_unfilled','D435_intention_Real_Ego_HCL_campbell_unfilled','D435_intention_Real_Ego_HCL_pringles_unfilled','D435_intention_Real_Ego_HCL_nametag_unfilled','D435_intention_Real_Ego_HCL_ourglove_unfilled','D435_intention_Real_Ego_HCL_multi_objs_unfilled','D435_intention_Real_Ego_HCL_exopoly_unfilled']
+
+  Sim_Noisy_Moves_SlowBranch_3DResNet_L16S1_RANSAC_Train:
+    ModelName: "SlowBranch_3DResNet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 16
+    Slow_Stride: 1
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Real_Ego_0219_Data_test','D435_intention_Real_Ego_HCL_jello_test_unfilled','D435_intention_Real_Ego_HCL_small_jello_unfilled','D435_intention_Real_Ego_HCL_campbell_unfilled','D435_intention_Real_Ego_HCL_pringles_unfilled','D435_intention_Real_Ego_HCL_nametag_unfilled','D435_intention_Real_Ego_HCL_ourglove_unfilled','D435_intention_Real_Ego_HCL_multi_objs_unfilled','D435_intention_Real_Ego_HCL_exopoly_unfilled']
+
+  Sim_Noisy_Moves_SlowBranch_3DResNet_L32S1_Recon_Train:
+    ModelName: "SlowBranch_3DResNet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 32
+    Slow_Stride: 1
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Real_Ego_0219_Data_test','D435_intention_Real_Ego_HCL_jello_test_unfilled','D435_intention_Real_Ego_HCL_small_jello_unfilled','D435_intention_Real_Ego_HCL_campbell_unfilled','D435_intention_Real_Ego_HCL_pringles_unfilled','D435_intention_Real_Ego_HCL_nametag_unfilled','D435_intention_Real_Ego_HCL_ourglove_unfilled','D435_intention_Real_Ego_HCL_multi_objs_unfilled','D435_intention_Real_Ego_HCL_exopoly_unfilled']
+
+  Sim_Noisy_Moves_SlowBranch_3DResNet_L32S1_RANSAC_Train:
+    ModelName: "SlowBranch_3DResNet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 32
+    Slow_Stride: 1
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Real_Ego_0219_Data_test','D435_intention_Real_Ego_HCL_jello_test_unfilled','D435_intention_Real_Ego_HCL_small_jello_unfilled','D435_intention_Real_Ego_HCL_campbell_unfilled','D435_intention_Real_Ego_HCL_pringles_unfilled','D435_intention_Real_Ego_HCL_nametag_unfilled','D435_intention_Real_Ego_HCL_ourglove_unfilled','D435_intention_Real_Ego_HCL_multi_objs_unfilled','D435_intention_Real_Ego_HCL_exopoly_unfilled']
+
+  Sim_Noisy_Moves_SlowBranch_3DResNet_L64S1_Recon_Train:
+    ModelName: "SlowBranch_3DResNet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 64
+    Slow_Stride: 1
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Real_Ego_0219_Data_test','D435_intention_Real_Ego_HCL_jello_test_unfilled','D435_intention_Real_Ego_HCL_small_jello_unfilled','D435_intention_Real_Ego_HCL_campbell_unfilled','D435_intention_Real_Ego_HCL_pringles_unfilled','D435_intention_Real_Ego_HCL_nametag_unfilled','D435_intention_Real_Ego_HCL_ourglove_unfilled','D435_intention_Real_Ego_HCL_multi_objs_unfilled','D435_intention_Real_Ego_HCL_exopoly_unfilled']
+
+  Sim_Noisy_Moves_SlowBranch_3DResNet_L64S1_RANSAC_Train:
+    ModelName: "SlowBranch_3DResNet"
+    Optimizer : 'AdamW'
+    Freeze_Backbone : False
+    Mask : True
+    RequiredDataKeys: ['depth', 'depth_slow', 'depth_gt', 'id', 'label']
+    DataSetName: 'Depth_Recon_Hard'
+    ImageSize : [224, 224]
+    Layers: [ 64, 128, 256, 512 ]
+    LearningRate: 0.0001
+    Momentum: 0.9
+    WeightDecay: 0.001
+    Gaussian : 0.006
+    DataAugmentation: False
+    Static: False
+    DropEllipses: False
+    FalsePrevRatio : 0.08
+    Seq_Len: 16
+    Slow_Seq_Len: 64
+    Slow_Stride: 1
+    TestDataList: ['Sim_Noisy_Moves_Trials_Train']
+    ExtraTestList: ['Real_Ego_0219_Data_test','D435_intention_Real_Ego_HCL_jello_test_unfilled','D435_intention_Real_Ego_HCL_small_jello_unfilled','D435_intention_Real_Ego_HCL_campbell_unfilled','D435_intention_Real_Ego_HCL_pringles_unfilled','D435_intention_Real_Ego_HCL_nametag_unfilled','D435_intention_Real_Ego_HCL_ourglove_unfilled','D435_intention_Real_Ego_HCL_multi_objs_unfilled','D435_intention_Real_Ego_HCL_exopoly_unfilled']

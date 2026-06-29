@@ -1,0 +1,104 @@
+/home/nmail-njh/Sim2Real_Intentions
+use random seed: 101
+Detected Linux OS
+./logs/03_03_2026_15_58_59
+Train Test split
+/home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_01_58
+Forming Data regarding on or off the table status of object
+Import data : /home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_01_58 1671
+/home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_04_35
+Forming Data regarding on or off the table status of object
+Import data : /home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_04_35 1721
+/home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_06_27
+Forming Data regarding on or off the table status of object
+Import data : /home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_06_27 1811
+/home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_11_34
+Forming Data regarding on or off the table status of object
+Import data : /home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_11_34 1751
+/home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_13_08
+Forming Data regarding on or off the table status of object
+Import data : /home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_13_08 1731
+Train Test size : 6904 1461
+--------------------------------------
+Depth are size of (H : 224, W: 224)
+D435_intention_Real_Ego_HCL_jello_unfilled
+Dataset with RGB and Stereo Depth (with Slow branch support)
+Utilizing CAM2 Parameters
+Dataset with RGB and Stereo Depth (with Slow branch support)
+Utilizing CAM2 Parameters
+  0%|          | 0/6839 [00:00<?, ?it/s]100%|██████████| 6839/6839 [00:00<00:00, 1508220.47it/s]
+Label to count : {0: 5107, 1: 831, 2: 901}
+Train Data
+Train size : 0
+Test Data
+/home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_15_02
+Forming Data regarding on or off the table status of object
+Import data : /home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/jello/ego_view/HCL_unfilled/24_06_2024_12_15_02 1721
+Test size : 1657
+Depth are size of (H : 224, W: 224)
+D435_intention_Real_Ego_HCL_jello_test_unfilled
+Dataset with RGB and Stereo Depth (with Slow branch support)
+Utilizing CAM2 Parameters
+Dataset with RGB and Stereo Depth (with Slow branch support)
+Utilizing CAM2 Parameters
+Train Data
+Train size : 0
+Test Data
+/home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/small_jello/ego_view/HCL_unfilled/24_06_2024_12_28_22
+Forming Data regarding on or off the table status of object
+Import data : /home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/small_jello/ego_view/HCL_unfilled/24_06_2024_12_28_22 1621
+/home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/small_jello/ego_view/HCL_unfilled/24_06_2024_12_29_47
+Forming Data regarding on or off the table status of object
+Import data : /home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/small_jello/ego_view/HCL_unfilled/24_06_2024_12_29_47 1651
+Test size : 3144
+Depth are size of (H : 224, W: 224)
+D435_intention_Real_Ego_HCL_small_jello_unfilled
+Dataset with RGB and Stereo Depth (with Slow branch support)
+Utilizing CAM2 Parameters
+Dataset with RGB and Stereo Depth (with Slow branch support)
+Utilizing CAM2 Parameters
+Train Data
+Train size : 0
+Test Data
+/home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/campbell/ego_view/HCL_unfilled/24_06_2024_12_20_10
+Forming Data regarding on or off the table status of object
+Import data : /home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/campbell/ego_view/HCL_unfilled/24_06_2024_12_20_10 1671
+/home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/campbell/ego_view/HCL_unfilled/24_06_2024_12_21_42
+Forming Data regarding on or off the table status of object
+Import data : /home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/campbell/ego_view/HCL_unfilled/24_06_2024_12_21_42 1741
+Test size : 3284
+Depth are size of (H : 224, W: 224)
+D435_intention_Real_Ego_HCL_campbell_unfilled
+Dataset with RGB and Stereo Depth (with Slow branch support)
+Utilizing CAM2 Parameters
+Dataset with RGB and Stereo Depth (with Slow branch support)
+Utilizing CAM2 Parameters
+Train Data
+Train size : 0
+Test Data
+/home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/pringles/ego_view/HCL_unfilled/24_06_2024_12_24_22
+Forming Data regarding on or off the table status of object
+Import data : /home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/pringles/ego_view/HCL_unfilled/24_06_2024_12_24_22 1541
+/home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/pringles/ego_view/HCL_unfilled/24_06_2024_12_26_20
+Forming Data regarding on or off the table status of object
+Import data : /home/nmail-njh/Sim2Real_Intentions/real_intention_data/single_obj/pringles/ego_view/HCL_unfilled/24_06_2024_12_26_20 1671
+Test size : 3084
+Depth are size of (H : 224, W: 224)
+D435_intention_Real_Ego_HCL_pringles_unfilled
+Dataset with RGB and Stereo Depth (with Slow branch support)
+Utilizing CAM2 Parameters
+Dataset with RGB and Stereo Depth (with Slow branch support)
+Utilizing CAM2 Parameters
+Train Data
+Train size : 0
+Test Data
+/home/nmail-njh/Sim2Real_Intentions/real_intention_data/multi_objs/multi_objs/ego_view/HCL_unfilled/24_06_2024_12_34_24
+No label file found
+Traceback (most recent call last):
+  File "/home/nmail-njh/Sim2Real_Intentions/main.py", line 554, in <module>
+    _, sep_test_genarator, _ = create_generator(args, configs, sep_test_name)
+  File "/home/nmail-njh/Sim2Real_Intentions/main.py", line 43, in create_generator
+    test_cam_dic = import_cls_file_new(test_data_path_list, max_req_len, train=False, train_test_split=False)
+  File "/home/nmail-njh/Sim2Real_Intentions/data_process/data_process_utils.py", line 866, in import_cls_file_new
+    assert False
+AssertionError

@@ -1,0 +1,281 @@
+===================== Training : Epoch 1 ===========================
+Epoch [1/100], Step [100/8851], Loss: 1.1356, LR: 2.25963e-07
+Epoch [1/100], Step [200/8851], Loss: 1.1037, LR: 4.51926e-07
+Epoch [1/100], Step [300/8851], Loss: 1.0563, LR: 6.7789e-07
+Epoch [1/100], Step [400/8851], Loss: 1.0022, LR: 9.03853e-07
+Epoch [1/100], Step [500/8851], Loss: 0.9435, LR: 1.12982e-06
+Epoch [1/100], Step [600/8851], Loss: 0.8933, LR: 1.35578e-06
+Epoch [1/100], Step [700/8851], Loss: 0.8440, LR: 1.58174e-06
+Epoch [1/100], Step [800/8851], Loss: 0.8003, LR: 1.80771e-06
+Epoch [1/100], Step [900/8851], Loss: 0.7592, LR: 2.03367e-06
+Epoch [1/100], Step [1000/8851], Loss: 0.7255, LR: 2.25963e-06
+Epoch [1/100], Step [1100/8851], Loss: 0.6928, LR: 2.48559e-06
+Epoch [1/100], Step [1200/8851], Loss: 0.6653, LR: 2.71156e-06
+Epoch [1/100], Step [1300/8851], Loss: 0.6417, LR: 2.93752e-06
+Epoch [1/100], Step [1400/8851], Loss: 0.6189, LR: 3.16348e-06
+Epoch [1/100], Step [1500/8851], Loss: 0.5968, LR: 3.38945e-06
+Epoch [1/100], Step [1600/8851], Loss: 0.5782, LR: 3.61541e-06
+Epoch [1/100], Step [1700/8851], Loss: 0.5608, LR: 3.84137e-06
+Epoch [1/100], Step [1800/8851], Loss: 0.5431, LR: 4.06734e-06
+Epoch [1/100], Step [1900/8851], Loss: 0.5274, LR: 4.2933e-06
+Epoch [1/100], Step [2000/8851], Loss: 0.5133, LR: 4.51926e-06
+Epoch [1/100], Step [2100/8851], Loss: 0.5004, LR: 4.74523e-06
+Epoch [1/100], Step [2200/8851], Loss: 0.4884, LR: 4.97119e-06
+Epoch [1/100], Step [2300/8851], Loss: 0.4762, LR: 5.19715e-06
+Epoch [1/100], Step [2400/8851], Loss: 0.4644, LR: 5.42312e-06
+Epoch [1/100], Step [2500/8851], Loss: 0.4536, LR: 5.64908e-06
+Epoch [1/100], Step [2600/8851], Loss: 0.4437, LR: 5.87504e-06
+Epoch [1/100], Step [2700/8851], Loss: 0.4343, LR: 6.10101e-06
+Epoch [1/100], Step [2800/8851], Loss: 0.4254, LR: 6.32697e-06
+Epoch [1/100], Step [2900/8851], Loss: 0.4169, LR: 6.55293e-06
+Epoch [1/100], Step [3000/8851], Loss: 0.4087, LR: 6.7789e-06
+Epoch [1/100], Step [3100/8851], Loss: 0.4000, LR: 7.00486e-06
+Epoch [1/100], Step [3200/8851], Loss: 0.3925, LR: 7.23082e-06
+Epoch [1/100], Step [3300/8851], Loss: 0.3851, LR: 7.45678e-06
+Epoch [1/100], Step [3400/8851], Loss: 0.3777, LR: 7.68275e-06
+Epoch [1/100], Step [3500/8851], Loss: 0.3712, LR: 7.90871e-06
+Epoch [1/100], Step [3600/8851], Loss: 0.3651, LR: 8.13467e-06
+Epoch [1/100], Step [3700/8851], Loss: 0.3585, LR: 8.36064e-06
+Epoch [1/100], Step [3800/8851], Loss: 0.3524, LR: 8.5866e-06
+Epoch [1/100], Step [3900/8851], Loss: 0.3467, LR: 8.81256e-06
+Epoch [1/100], Step [4000/8851], Loss: 0.3414, LR: 9.03853e-06
+Epoch [1/100], Step [4100/8851], Loss: 0.3356, LR: 9.26449e-06
+Epoch [1/100], Step [4200/8851], Loss: 0.3305, LR: 9.49045e-06
+Epoch [1/100], Step [4300/8851], Loss: 0.3253, LR: 9.71642e-06
+Epoch [1/100], Step [4400/8851], Loss: 0.3203, LR: 9.94238e-06
+Epoch [1/100], Step [4500/8851], Loss: 0.3157, LR: 1.01683e-05
+Epoch [1/100], Step [4600/8851], Loss: 0.3111, LR: 1.03943e-05
+Epoch [1/100], Step [4700/8851], Loss: 0.3064, LR: 1.06203e-05
+Epoch [1/100], Step [4800/8851], Loss: 0.3020, LR: 1.08462e-05
+Epoch [1/100], Step [4900/8851], Loss: 0.2978, LR: 1.10722e-05
+Epoch [1/100], Step [5000/8851], Loss: 0.2936, LR: 1.12982e-05
+Epoch [1/100], Step [5100/8851], Loss: 0.2896, LR: 1.15241e-05
+Epoch [1/100], Step [5200/8851], Loss: 0.2856, LR: 1.17501e-05
+Epoch [1/100], Step [5300/8851], Loss: 0.2817, LR: 1.1976e-05
+Epoch [1/100], Step [5400/8851], Loss: 0.2785, LR: 1.2202e-05
+Epoch [1/100], Step [5500/8851], Loss: 0.2747, LR: 1.2428e-05
+Epoch [1/100], Step [5600/8851], Loss: 0.2716, LR: 1.26539e-05
+Epoch [1/100], Step [5700/8851], Loss: 0.2684, LR: 1.28799e-05
+Epoch [1/100], Step [5800/8851], Loss: 0.2653, LR: 1.31059e-05
+Epoch [1/100], Step [5900/8851], Loss: 0.2620, LR: 1.33318e-05
+Epoch [1/100], Step [6000/8851], Loss: 0.2589, LR: 1.35578e-05
+Epoch [1/100], Step [6100/8851], Loss: 0.2558, LR: 1.37838e-05
+Epoch [1/100], Step [6200/8851], Loss: 0.2529, LR: 1.40097e-05
+Epoch [1/100], Step [6300/8851], Loss: 0.2503, LR: 1.42357e-05
+Epoch [1/100], Step [6400/8851], Loss: 0.2479, LR: 1.44616e-05
+Epoch [1/100], Step [6500/8851], Loss: 0.2454, LR: 1.46876e-05
+Epoch [1/100], Step [6600/8851], Loss: 0.2426, LR: 1.49136e-05
+Epoch [1/100], Step [6700/8851], Loss: 0.2404, LR: 1.51395e-05
+Epoch [1/100], Step [6800/8851], Loss: 0.2376, LR: 1.53655e-05
+Epoch [1/100], Step [6900/8851], Loss: 0.2351, LR: 1.55915e-05
+Epoch [1/100], Step [7000/8851], Loss: 0.2327, LR: 1.58174e-05
+Epoch [1/100], Step [7100/8851], Loss: 0.2303, LR: 1.60434e-05
+Epoch [1/100], Step [7200/8851], Loss: 0.2281, LR: 1.62693e-05
+Epoch [1/100], Step [7300/8851], Loss: 0.2260, LR: 1.64953e-05
+Epoch [1/100], Step [7400/8851], Loss: 0.2237, LR: 1.67213e-05
+Epoch [1/100], Step [7500/8851], Loss: 0.2215, LR: 1.69472e-05
+Epoch [1/100], Step [7600/8851], Loss: 0.2196, LR: 1.71732e-05
+Epoch [1/100], Step [7700/8851], Loss: 0.2176, LR: 1.73992e-05
+Epoch [1/100], Step [7800/8851], Loss: 0.2156, LR: 1.76251e-05
+Epoch [1/100], Step [7900/8851], Loss: 0.2138, LR: 1.78511e-05
+Epoch [1/100], Step [8000/8851], Loss: 0.2119, LR: 1.80771e-05
+Epoch [1/100], Step [8100/8851], Loss: 0.2101, LR: 1.8303e-05
+Epoch [1/100], Step [8200/8851], Loss: 0.2082, LR: 1.8529e-05
+Epoch [1/100], Step [8300/8851], Loss: 0.2064, LR: 1.87549e-05
+Epoch [1/100], Step [8400/8851], Loss: 0.2049, LR: 1.89809e-05
+Epoch [1/100], Step [8500/8851], Loss: 0.2032, LR: 1.92069e-05
+Epoch [1/100], Step [8600/8851], Loss: 0.2016, LR: 1.94328e-05
+Epoch [1/100], Step [8700/8851], Loss: 0.1999, LR: 1.96588e-05
+Epoch [1/100], Step [8800/8851], Loss: 0.1983, LR: 1.98848e-05
+===================== Testing : Epoch 1 ===========================
+Test Set : Sim_Noisy_Moves_Trials_Train
+Recall per class : [0.8994158 0.9980738 0.9993958]
+Precision per class : [0.99962544 0.6832967  0.79942   ]
+F-1 Score per class : [0.9468767 0.8112198 0.8882922]
+Avg Loss : 0.1889
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.7810167 0.4214112 0.5750729]
+Precision per class : [0.64617646 0.8326923  0.43833333]
+F-1 Score per class : [0.70722675 0.5596123  0.49747792]
+Avg Loss : 2.0718
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.6583748  0.4450262  0.85106385]
+Precision per class : [0.94299287 0.85       0.28985506]
+F-1 Score per class : [0.7753906  0.58419245 0.43243238]
+Avg Loss : 1.6258
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.620587   0.40469208 0.8714953 ]
+Precision per class : [0.9406834  0.9139073  0.26304653]
+F-1 Score per class : [0.74782157 0.5609756  0.404117  ]
+Avg Loss : 1.9245
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.67675096 0.5684754  0.8125    ]
+Precision per class : [0.93101484 0.88353413 0.29896906]
+F-1 Score per class : [0.78377736 0.69182384 0.43710145]
+Avg Loss : 1.5636
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.67469877 0.18926553 0.9436009 ]
+Precision per class : [0.9539432  0.8375     0.31272465]
+F-1 Score per class : [0.7903816  0.30875576 0.4697624 ]
+Avg Loss : 1.4807
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.6789428  0.55647385 0.88387096]
+Precision per class : [0.9417067  0.88209605 0.33065164]
+F-1 Score per class : [0.78902316 0.6824324  0.48126462]
+Avg Loss : 1.4170
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.67748827 0.62739724 0.8933054 ]
+Precision per class : [0.95830816 0.8267148  0.34105432]
+F-1 Score per class : [0.7937938  0.71339566 0.49364164]
+Avg Loss : 1.2225
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.5943857  0.35416666 0.907489  ]
+Precision per class : [0.95615184 0.9127517  0.25447807]
+F-1 Score per class : [0.7330657  0.51031893 0.39749157]
+Avg Loss : 1.7892
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.63818425 0.60053617 0.95132744]
+Precision per class : [0.94342107 0.85171103 0.33359194]
+F-1 Score per class : [0.76134855 0.7044025  0.49396896]
+Avg Loss : 1.2863
+===================== Training : Epoch 2 ===========================
+Epoch [2/100], Step [100/8851], Loss: 0.0742, LR: 2.0226e-05
+Epoch [2/100], Step [200/8851], Loss: 0.0666, LR: 2.04519e-05
+Epoch [2/100], Step [300/8851], Loss: 0.0638, LR: 2.06779e-05
+Epoch [2/100], Step [400/8851], Loss: 0.0634, LR: 2.09039e-05
+Epoch [2/100], Step [500/8851], Loss: 0.0628, LR: 2.11298e-05
+Epoch [2/100], Step [600/8851], Loss: 0.0614, LR: 2.13558e-05
+Epoch [2/100], Step [700/8851], Loss: 0.0620, LR: 2.15817e-05
+Epoch [2/100], Step [800/8851], Loss: 0.0585, LR: 2.18077e-05
+Epoch [2/100], Step [900/8851], Loss: 0.0607, LR: 2.20337e-05
+Epoch [2/100], Step [1000/8851], Loss: 0.0598, LR: 2.22596e-05
+Epoch [2/100], Step [1100/8851], Loss: 0.0611, LR: 2.24856e-05
+Epoch [2/100], Step [1200/8851], Loss: 0.0612, LR: 2.27116e-05
+Epoch [2/100], Step [1300/8851], Loss: 0.0604, LR: 2.29375e-05
+Epoch [2/100], Step [1400/8851], Loss: 0.0602, LR: 2.31635e-05
+Epoch [2/100], Step [1500/8851], Loss: 0.0623, LR: 2.33894e-05
+Epoch [2/100], Step [1600/8851], Loss: 0.0619, LR: 2.36154e-05
+Epoch [2/100], Step [1700/8851], Loss: 0.0612, LR: 2.38414e-05
+Epoch [2/100], Step [1800/8851], Loss: 0.0604, LR: 2.40673e-05
+Epoch [2/100], Step [1900/8851], Loss: 0.0605, LR: 2.42933e-05
+Epoch [2/100], Step [2000/8851], Loss: 0.0610, LR: 2.45193e-05
+Epoch [2/100], Step [2100/8851], Loss: 0.0610, LR: 2.47452e-05
+Epoch [2/100], Step [2200/8851], Loss: 0.0609, LR: 2.49712e-05
+Epoch [2/100], Step [2300/8851], Loss: 0.0610, LR: 2.51972e-05
+Epoch [2/100], Step [2400/8851], Loss: 0.0610, LR: 2.54231e-05
+Epoch [2/100], Step [2500/8851], Loss: 0.0604, LR: 2.56491e-05
+Epoch [2/100], Step [2600/8851], Loss: 0.0600, LR: 2.5875e-05
+Epoch [2/100], Step [2700/8851], Loss: 0.0594, LR: 2.6101e-05
+Epoch [2/100], Step [2800/8851], Loss: 0.0589, LR: 2.6327e-05
+Epoch [2/100], Step [2900/8851], Loss: 0.0580, LR: 2.65529e-05
+Epoch [2/100], Step [3000/8851], Loss: 0.0583, LR: 2.67789e-05
+Epoch [2/100], Step [3100/8851], Loss: 0.0583, LR: 2.70049e-05
+Epoch [2/100], Step [3200/8851], Loss: 0.0585, LR: 2.72308e-05
+Epoch [2/100], Step [3300/8851], Loss: 0.0584, LR: 2.74568e-05
+Epoch [2/100], Step [3400/8851], Loss: 0.0577, LR: 2.76827e-05
+Epoch [2/100], Step [3500/8851], Loss: 0.0574, LR: 2.79087e-05
+Epoch [2/100], Step [3600/8851], Loss: 0.0575, LR: 2.81347e-05
+Epoch [2/100], Step [3700/8851], Loss: 0.0570, LR: 2.83606e-05
+Epoch [2/100], Step [3800/8851], Loss: 0.0571, LR: 2.85866e-05
+Epoch [2/100], Step [3900/8851], Loss: 0.0564, LR: 2.88126e-05
+Epoch [2/100], Step [4000/8851], Loss: 0.0567, LR: 2.90385e-05
+Epoch [2/100], Step [4100/8851], Loss: 0.0563, LR: 2.92645e-05
+Epoch [2/100], Step [4200/8851], Loss: 0.0561, LR: 2.94905e-05
+Epoch [2/100], Step [4300/8851], Loss: 0.0566, LR: 2.97164e-05
+Epoch [2/100], Step [4400/8851], Loss: 0.0564, LR: 2.99424e-05
+Epoch [2/100], Step [4500/8851], Loss: 0.0563, LR: 3.01683e-05
+Epoch [2/100], Step [4600/8851], Loss: 0.0568, LR: 3.03943e-05
+Epoch [2/100], Step [4700/8851], Loss: 0.0565, LR: 3.06203e-05
+Epoch [2/100], Step [4800/8851], Loss: 0.0564, LR: 3.08462e-05
+Epoch [2/100], Step [4900/8851], Loss: 0.0561, LR: 3.10722e-05
+Epoch [2/100], Step [5000/8851], Loss: 0.0558, LR: 3.12982e-05
+Epoch [2/100], Step [5100/8851], Loss: 0.0560, LR: 3.15241e-05
+Epoch [2/100], Step [5200/8851], Loss: 0.0558, LR: 3.17501e-05
+Epoch [2/100], Step [5300/8851], Loss: 0.0560, LR: 3.1976e-05
+Epoch [2/100], Step [5400/8851], Loss: 0.0559, LR: 3.2202e-05
+Epoch [2/100], Step [5500/8851], Loss: 0.0560, LR: 3.2428e-05
+Epoch [2/100], Step [5600/8851], Loss: 0.0556, LR: 3.26539e-05
+Epoch [2/100], Step [5700/8851], Loss: 0.0557, LR: 3.28799e-05
+Epoch [2/100], Step [5800/8851], Loss: 0.0556, LR: 3.31059e-05
+Epoch [2/100], Step [5900/8851], Loss: 0.0557, LR: 3.33318e-05
+Epoch [2/100], Step [6000/8851], Loss: 0.0555, LR: 3.35578e-05
+Epoch [2/100], Step [6100/8851], Loss: 0.0553, LR: 3.37838e-05
+Epoch [2/100], Step [6200/8851], Loss: 0.0552, LR: 3.40097e-05
+Epoch [2/100], Step [6300/8851], Loss: 0.0553, LR: 3.42357e-05
+Epoch [2/100], Step [6400/8851], Loss: 0.0556, LR: 3.44616e-05
+Epoch [2/100], Step [6500/8851], Loss: 0.0551, LR: 3.46876e-05
+Epoch [2/100], Step [6600/8851], Loss: 0.0555, LR: 3.49136e-05
+Epoch [2/100], Step [6700/8851], Loss: 0.0554, LR: 3.51395e-05
+Epoch [2/100], Step [6800/8851], Loss: 0.0556, LR: 3.53655e-05
+Epoch [2/100], Step [6900/8851], Loss: 0.0555, LR: 3.55915e-05
+Epoch [2/100], Step [7000/8851], Loss: 0.0552, LR: 3.58174e-05
+Epoch [2/100], Step [7100/8851], Loss: 0.0548, LR: 3.60434e-05
+Epoch [2/100], Step [7200/8851], Loss: 0.0547, LR: 3.62693e-05
+Epoch [2/100], Step [7300/8851], Loss: 0.0547, LR: 3.64953e-05
+Epoch [2/100], Step [7400/8851], Loss: 0.0547, LR: 3.67213e-05
+Epoch [2/100], Step [7500/8851], Loss: 0.0546, LR: 3.69472e-05
+Epoch [2/100], Step [7600/8851], Loss: 0.0546, LR: 3.71732e-05
+Epoch [2/100], Step [7700/8851], Loss: 0.0546, LR: 3.73992e-05
+Epoch [2/100], Step [7800/8851], Loss: 0.0547, LR: 3.76251e-05
+Epoch [2/100], Step [7900/8851], Loss: 0.0546, LR: 3.78511e-05
+Epoch [2/100], Step [8000/8851], Loss: 0.0543, LR: 3.80771e-05
+Epoch [2/100], Step [8100/8851], Loss: 0.0541, LR: 3.8303e-05
+Epoch [2/100], Step [8200/8851], Loss: 0.0538, LR: 3.8529e-05
+Epoch [2/100], Step [8300/8851], Loss: 0.0539, LR: 3.87549e-05
+Epoch [2/100], Step [8400/8851], Loss: 0.0536, LR: 3.89809e-05
+Epoch [2/100], Step [8500/8851], Loss: 0.0534, LR: 3.92069e-05
+Epoch [2/100], Step [8600/8851], Loss: 0.0532, LR: 3.94328e-05
+Epoch [2/100], Step [8700/8851], Loss: 0.0531, LR: 3.96588e-05
+Epoch [2/100], Step [8800/8851], Loss: 0.0529, LR: 3.98848e-05
+===================== Testing : Epoch 2 ===========================
+Test Set : Sim_Noisy_Moves_Trials_Train
+Recall per class : [0.95296586 0.9987159  0.992145  ]
+Precision per class : [0.9983131  0.7804817  0.92820805]
+F-1 Score per class : [0.97511256 0.8762146  0.95911217]
+Avg Loss : 0.1001
+Test Set : Real_Ego_0219_Data_test
+Recall per class : [0.88588697 0.4861314  0.54227406]
+Precision per class : [0.69960696 0.8911686  0.477842  ]
+F-1 Score per class : [0.7818039  0.62909317 0.5080232 ]
+Avg Loss : 2.2040
+Test Set : D435_intention_Real_Ego_HCL_jello_test_unfilled
+Recall per class : [0.7835821 0.6492147 0.7489362]
+Precision per class : [0.9174757  0.8794326  0.38177875]
+F-1 Score per class : [0.8452594  0.74698794 0.50574714]
+Avg Loss : 1.0433
+Test Set : D435_intention_Real_Ego_HCL_small_jello_unfilled
+Recall per class : [0.8064653  0.54545456 0.79672897]
+Precision per class : [0.91949564 0.8899522  0.401649  ]
+F-1 Score per class : [0.8592794 0.6763637 0.5340642]
+Avg Loss : 1.2700
+Test Set : D435_intention_Real_Ego_HCL_campbell_unfilled
+Recall per class : [0.8126813  0.72868216 0.6853448 ]
+Precision per class : [0.9210897  0.85714287 0.39454094]
+F-1 Score per class : [0.8634962  0.78770953 0.50078744]
+Avg Loss : 1.3603
+Test Set : D435_intention_Real_Ego_HCL_pringles_unfilled
+Recall per class : [0.80142796 0.47740114 0.8221258 ]
+Precision per class : [0.9320187  0.87564766 0.40491453]
+F-1 Score per class : [0.8618043  0.61791587 0.5425913 ]
+Avg Loss : 1.0032
+Test Set : D435_intention_Real_Ego_HCL_nametag_unfilled
+Recall per class : [0.82928944 0.60881543 0.75698924]
+Precision per class : [0.9096958  0.85658914 0.45478037]
+F-1 Score per class : [0.8676337 0.7117553 0.5682002]
+Avg Loss : 1.1584
+Test Set : D435_intention_Real_Ego_HCL_ourglove_unfilled
+Recall per class : [0.8389577  0.6958904  0.75941426]
+Precision per class : [0.91647226 0.8410596  0.49120432]
+F-1 Score per class : [0.8760036 0.7616192 0.5965489]
+Avg Loss : 0.9778
+Test Set : D435_intention_Real_Ego_HCL_multi_objs_unfilled
+Recall per class : [0.8291294  0.39583334 0.6255507 ]
+Precision per class : [0.88995636 0.9101796  0.3384982 ]
+F-1 Score per class : [0.8584668  0.55172414 0.43928847]
+Avg Loss : 1.8190
+Test Set : D435_intention_Real_Ego_HCL_exopoly_unfilled
+Recall per class : [0.8406765  0.56568366 0.75      ]
+Precision per class : [0.88894117 0.84063745 0.48706895]
+F-1 Score per class : [0.86413544 0.67628205 0.5905924 ]
+Avg Loss : 1.2042
+===================== Training : Epoch 3 ===========================
